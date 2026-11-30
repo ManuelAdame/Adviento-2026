@@ -16,7 +16,7 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 - Casillas en disposición de mosaico, con orden y tamaños variados.
 - Desbloqueo diario automático y modo de prueba para preparar contenido.
 - Progreso y casillas abiertas guardados en el navegador.
-- Cuento ilustrado de tres dobles páginas alternas para el día 1, con espacio reservado para el juego.
+- Cuento ilustrado de tres dobles páginas y un juego de cinco vídeos para el día 1.
 - Diseño adaptable a pantallas pequeñas y grandes.
 - No necesita backend, dependencias ni proceso de compilación.
 
@@ -28,6 +28,10 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   ├── content/
 │   │   └── days/
 │   │       └── day-01.json  # Cuento y datos del juego del día 1
+│   ├── games/
+│   │   └── day-01.js        # Mecánica de los cinco vídeos
+│   ├── videos/
+│   │   └── day-01/          # Archivos MP4 del juego del día 1
 │   ├── index.html            # Estructura de las pantallas
 │   ├── script.js             # Calendario, desbloqueo y navegación
 │   └── styles.css            # Diseño y estilos adaptables
@@ -39,11 +43,20 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 Cada día se añade solo cuando esté preparado; no hay que crear de antemano archivos vacíos para los 24 días.
 
 - **Cuento y datos del juego:** edita `public/content/days/day-XX.json`. El día 1 ya está en `day-01.json`; para el siguiente, crea `day-02.json` siguiendo su estructura. Cada elemento de `pages` representa una doble página del libro: escribe el texto en `paragraphs` y elige una escena (`window`, `lantern` o `stars`) y su `caption`. También puedes crear `public/images/days/`, guardar allí una imagen y poner su ruta relativa en el campo `image` de esa página.
-- **Nombre y descripción del juego:** están en el objeto `game` del mismo JSON. De momento todos los juegos están marcados como `coming-soon`.
-- **Mecánica del juego:** cuando vayamos a implementar un juego, su código irá separado en `public/games/` (por ejemplo, `public/games/day-01.js`). Crearemos esa carpeta al añadir el primer juego; `public/script.js` se mantiene para la lógica común del calendario.
+- **Nombre, vídeos y preguntas del juego:** están en el objeto `game` del mismo JSON. En el día 1, reemplaza la pregunta de cada vídeo por la que quieras.
+- **Respuestas correctas:** añade o cambia `acceptedAnswers` en cada vídeo de `public/content/days/day-01.json`. Es una lista para admitir varias formas válidas, por ejemplo `"acceptedAnswers": ["Ana María", "Ana"]`. Al continuar, el juego indica si acertó; la comparación ignora mayúsculas, tildes y espacios repetidos.
+- **Archivos de vídeo del día 1:** colócalos en `public/videos/day-01/` con estos nombres: `video-01.mp4`, `video-02.mp4`, `video-03.mp4`, `video-04.mp4` y `video-05.mp4`. Usa vídeos MP4 con H.264 para una compatibilidad amplia.
+- **Cómo funciona el juego:** tras el cuento, se muestra un vídeo cada vez. Escribe el instante como `3:29` (o `1:03:29` para horas), pulsa **Ver este instante** y el vídeo se pausa en ese fotograma. Después responde a la pregunta y continúa. Se recomiendan vídeos MP4 con H.264. Si el servidor no permite saltar directamente a un instante, el juego descarga ese vídeo para poder buscarlo; las respuestas se mantienen solo mientras el juego está abierto y no se guardan.
+- **Mecánica del juego:** el juego del día 1 está en `public/games/day-01.js`. Los juegos de otros días pueden tener su propio módulo, mientras `public/script.js` mantiene la lógica común del calendario.
 - **Diseño compartido del libro o del calendario:** edita `public/styles.css`; el HTML común está en `public/index.html`.
 
 El JSON del día 1 sirve de plantilla para los siguientes. Los días sin archivo de contenido siguen mostrando el aviso de “próximamente” y no suman progreso al abrirlos.
+
+### Privacidad de los vídeos
+
+Los vídeos guardados dentro de `public/` forman parte del sitio público: cualquier persona que conozca la URL puede abrirlos o descargarlos, aunque el repositorio de GitHub sea privado. No incluyas vídeos que necesiten protección real. Protegerlos requiere alojarlos en un servicio privado con enlaces temporales y añadir un backend que controle el acceso; un sitio estático de Render no puede hacerlo por sí solo. Comprime los clips antes de subirlos para no hacer pesada la descarga ni el despliegue.
+
+Como el sitio es estático, las respuestas correctas del JSON también se pueden ver en los archivos publicados; esta comprobación es para dar feedback, no para ocultar las respuestas.
 
 ## Abrir en local
 
