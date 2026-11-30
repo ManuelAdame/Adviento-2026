@@ -23,12 +23,17 @@ const storyTitle = document.querySelector("#story-title");
 const storyDayLabel = document.querySelector("#story-day-label");
 const gameTitle = document.querySelector("#game-title");
 const gameDescription = document.querySelector("#game-description");
+const gameStartButton = document.querySelector("#game-start-button");
+const gameComingSoon = document.querySelector("#game-coming-soon");
+const dayGamePanel = document.querySelector("#day-game-panel");
 
 const STORAGE_KEY = "diciembre-contigo-opened-days";
 const testMode = true;
 const calendarYear = 2026;
 const supportedScenes = new Set(["window", "lantern", "stars"]);
 let currentDayContent;
+let activeGameCleanup;
+let dayGameStarted = false;
 
 function showStorageNotice(message) {
   storageNotice.textContent = message;
@@ -121,11 +126,34 @@ function validateDayContent(content, day) {
       && typeof page.caption === "string"
     ));
   const hasValidGame = content.game
-    && content.game.status === "coming-soon"
+    && ["coming-soon", "ready"].includes(content.game.status)
     && typeof content.game.title === "string"
     && typeof content.game.description === "string";
+  const hasValidGameModule = content.game?.status !== "ready"
+    || (
+      typeof content.game.module === "string"
+      && !content.game.module.startsWith("/")
+      && !/^[a-z][a-z\d+.-]*:/i.test(content.game.module)
+      && !content.game.module.includes("\\")
+      && !content.game.module.split("/").includes("..")
+      && Array.isArray(content.game.videos)
+      && content.game.videos.length > 0
+      && content.game.videos.every((video) => (
+        video
+        && typeof video.title === "string"
+        && typeof video.src === "string"
+        && !video.src.startsWith("/")
+        && !/^[a-z][a-z\d+.-]*:/i.test(video.src)
+        && !video.src.split("/").includes("..")
+        && !video.src.includes("\\")
+        && typeof video.question === "string"
+        && Array.isArray(video.acceptedAnswers)
+        && video.acceptedAnswers.length > 0
+        && video.acceptedAnswers.every((answer) => typeof answer === "string" && answer.trim())
+      ))
+    );
 
-  if (typeof content.title !== "string" || !hasValidPages || !hasValidGame) {
+  if (typeof content.title !== "string" || !hasValidPages || !hasValidGame || !hasValidGameModule) {
     throw new Error(`El contenido del día ${day} no cumple el formato esperado.`);
   }
 
@@ -231,7 +259,55 @@ function renderStoryPage() {
   const isLastPage = currentStoryPage === currentDayContent.pages.length - 1;
   storyNextButton.textContent = isLastPage ? "Cuento completo" : "Siguiente →";
   storyNextButton.disabled = isLastPage;
-  gamePlaceholder.hidden = !isLastPage;
+  gamePlaceholder.hidden = !isLastPage || dayGameStarted;
+  gameStartButton.hidden = currentDayContent.game.status !== "ready";
+  gameComingSoon.hidden = currentDayContent.game.status !== "coming-soon";
+  dayGamePanel.hidden = !isLastPage || !dayGameStarted;
+}
+
+function resetDayGame() {
+  if (activeGameCleanup) {
+    activeGameCleanup();
+    activeGameCleanup = undefined;
+  }
+  dayGameStarted = false;
+  dayGamePanel.replaceChildren();
+  dayGamePanel.hidden = true;
+  gamePlaceholder.hidden = true;
+}
+
+async function startDayGame() {
+  dayGameStarted = true;
+  gameStartButton.disabled = true;
+  gameStartButton.textContent = "Preparando el juego…";
+  dayGamePanel.replaceChildren();
+  dayGamePanel.hidden = false;
+  gamePlaceholder.hidden = true;
+
+  try {
+    const moduleUrl = new URL(currentDayContent.game.module, document.baseURI);
+    const gameModule = await import(moduleUrl.href);
+    if (typeof gameModule.mountGame !== "function") {
+      throw new Error("El módulo del juego no exporta mountGame().");
+    }
+
+    activeGameCleanup = await gameModule.mountGame(dayGamePanel, currentDayContent.game);
+  } catch (error) {
+    console.error("No se pudo iniciar el juego del día.", error);
+    const errorMessage = document.createElement("p");
+    errorMessage.className = "game-load-error";
+    errorMessage.setAttribute("role", "alert");
+    errorMessage.textContent = "No se pudo iniciar el juego. Comprueba el módulo de este día e inténtalo de nuevo.";
+    const retryButton = document.createElement("button");
+    retryButton.className = "game-start-button";
+    retryButton.type = "button";
+    retryButton.textContent = "Volver a intentarlo";
+    retryButton.addEventListener("click", startDayGame, { once: true });
+    dayGamePanel.append(errorMessage, retryButton);
+  } finally {
+    gameStartButton.disabled = false;
+    gameStartButton.textContent = "Empezar el juego →";
+  }
 }
 
 async function openDay(day, button) {
@@ -245,6 +321,7 @@ async function openDay(day, button) {
     }
 
     currentDayContent = dayContent;
+    resetDayGame();
     storyTitle.textContent = dayContent.title;
     storyDayLabel.textContent = `${day} DE DICIEMBRE · UN CUENTO PARA TI`;
     gameTitle.textContent = dayContent.game.title;
@@ -348,6 +425,8 @@ storyPreviousButton.addEventListener("click", () => {
     renderStoryPage();
   }
 });
+gameStartButton.addEventListener("click", startDayGame);
+storyDialog.addEventListener("close", resetDayGame);
 storyNextButton.addEventListener("click", () => {
   if (currentDayContent && currentStoryPage < currentDayContent.pages.length - 1) {
     currentStoryPage += 1;

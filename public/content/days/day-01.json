@@ -3,32 +3,65 @@
   "pages": [
     {
       "paragraphs": [
-        "La noche del 1 de diciembre, el invierno dejó una lucecita encendida junto a la ventana.",
-        "Era pequeña, cálida y un poco tímida. Nadie sabía de dónde había venido, pero parecía estar esperando a alguien."
+        "Érase una vez, una zanahoria aventurera y un gordito excursionero, una pareja incomiable. Sin saberlo, ambos se iban a embarcar en un viaje directo a la Navidad con un sinfín de sorpresas y alegrías.",
+        "Ambos llevaban un largo tiempo sin poder verse, por culpa de organizaciones furtivas que solo buscan hacer perder el tiempo a sus simpatizantes(ej. Loyola), pero, sin quererlo, estaban fabricando una espera que se convertiría instantáneamente en ilusión duradera."
       ],
       "scene": "window",
-      "caption": "La primera noche de diciembre"
+      "caption": "El comienzo del camino"
     },
     {
       "paragraphs": [
-        "Al otro lado del cristal, la nieve cubría los tejados y el pueblo dormía bajo una manta blanca.",
-        "La lucecita brilló un poquito más. Sabía que los mejores regalos no siempre vienen envueltos: a veces son momentos, palabras y personas que hacen que todo se sienta como en casa."
+        "Nuestra zanahoria estaba pasando momentos complicados, donde su tallo y su raíz estaban a punto de colapsar, pero ni la más brava hortaliza conoce la palabra 'rendición'. El gordito estaba deseando por fin ver a su zanahoria y recordar aquellos momentos de felicidad intensa con ella.",
+        "No todo sería fácil, pero no es la primera vez que pasan por esta situación, teniendo que vivir a base de enviarse cartas mediante palomas(llamadas por la noche) y fotitos de las mascotas de nuestra zanahoria. Pero cuanto más larga y dura es la espera, más valiente y vivo salen los héroes de ella."
       ],
       "scene": "lantern",
-      "caption": "Una luz en la nieve"
+      "caption": "Una parada en el trayecto"
     },
     {
       "paragraphs": [
-        "Y así empezó diciembre: con veinticuatro días por descubrir y una sorpresa guardada detrás de cada uno.",
-        "Esta primera lucecita es para ti. Gracias por llenar de magia hasta los días más normales."
+        "La última vez que pudieron estar juntos fueron a comer junto a un caballo que estaba loco, o algo así, y donde había algún canguro salvaje suelto vestido en pijama todavía, costumbres familiares suyas.",
+        "Pero por suerte ya podrían vivir en un bosque sin peligro de ver a ningún estafador rojo por ahí gracias a que habían venido a echarlos unos productores de una serie un poco extraña llamada 'Anotop At', o algo así también, la verdad que el bosque tiene telita. Sea como fuere, estamos en el comienzo de un trayecto de ilusión, ganas y asombro, directo hacia el valle de la alegría, donde hay una sorpresa nueva cada día."
       ],
       "scene": "stars",
       "caption": "Veinticuatro pequeñas sorpresas"
     }
   ],
   "game": {
-    "status": "coming-soon",
-    "title": "Un pequeño juego",
-    "description": "Este espacio queda reservado para el juego del día. Pronto podremos añadirlo aquí."
+    "status": "ready",
+    "module": "games/day-01.js",
+    "title": "Un instante, un recuerdo de 2026",
+    "description": "Elige un momento de cada vídeo y responde a la pregunta que lo acompaña.",
+    "videos": [
+      {
+        "title": "Vídeo 1",
+        "src": "videos/day-01/VID-20260402-WA0005.mp4",
+        "question": "¿Quién grabó este vídeo?",
+        "acceptedAnswers": ["Eladio", "Ela", "Steve", "Eladio Maqueda","eladio", "ela"]
+      },
+      {
+        "title": "Vídeo 2",
+        "src": "videos/day-01/20260419_212521.mp4",
+        "question": "¿En qué municipio se grabó este vídeo?",
+        "acceptedAnswers": ["Cazorla", "cazorla"]
+      },
+      {
+        "title": "Vídeo 3",
+        "src": "videos/day-01/20261105_230046.mp4",
+        "question": "¿Dónde cenamos ese día(Tenía que meter una complicada)?",
+        "acceptedAnswers": ["La choza de manuela", "La Choza de Manuela", "La choza de Manuela", "La choza", "La Choza", "la choza de manuela", "la choza de Manuela", "La Choza De Manuela"]
+      },
+      {
+        "title": "Vídeo 4",
+        "src": "videos/day-01/VID-20260425-WA0006.mp4",
+        "question": "¿Que estaban haciendo que daba vergüenza ajena?",
+        "acceptedAnswers": ["Tocar las palmas", "Tocar mal las palmas", "tocar las palmas", "Aprender a tocar las palmas", "aprender a tocar las palmas"]
+      },
+      {
+        "title": "Vídeo 5",
+        "src": "videos/day-01/VID-20260906-WA0019.mp4",
+        "question": "¿A quién felicitamos con este vídeo?",
+        "acceptedAnswers": ["Ana", "ana", "Ani", "ani", "Ana Adame"]
+      }
+    ]
   }
 }
