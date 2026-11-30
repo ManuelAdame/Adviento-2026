@@ -82,7 +82,7 @@ También puedes abrir `public/index.html` directamente, aunque el servidor local
 
 ## Desbloqueo, progreso y datos guardados
 
-En `public/script.js`, `testMode` está temporalmente en `true`, por lo que el día 1 se puede probar antes de diciembre. Antes de publicar el calendario, cambia ese valor a `false`. A partir de entonces se desbloquearán los días automáticamente del 1 al 24 de diciembre de 2026, según la fecha local del dispositivo. Puedes cambiar `calendarYear` si preparas el calendario para otro año.
+El calendario ya está en modo definitivo (`testMode = false`). Los días se desbloquean automáticamente del 1 al 24 de diciembre de 2026, según la fecha local del dispositivo; antes del 1 de diciembre no se abre ningún día. Si necesitas probar contenido antes de esa fecha, cambia temporalmente `testMode` a `true` en `public/script.js` y vuelve a ponerlo en `false` antes de publicar. Puedes cambiar `calendarYear` si preparas el calendario para otro año.
 
 Al abrir un día por primera vez, queda marcado y suma una sola vez a la barra de progreso. Se puede volver a abrir. El estado se guarda en `localStorage` del navegador y dispositivo actuales; borrar sus datos del sitio lo reinicia.
 
