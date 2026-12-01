@@ -75,7 +75,7 @@ function saveOpenedDays() {
 
 function getUnlockedDay() {
   if (testMode) {
-    return 1;
+    return 24;
   }
 
   const today = new Date();
@@ -136,21 +136,6 @@ function validateDayContent(content, day) {
       && !/^[a-z][a-z\d+.-]*:/i.test(content.game.module)
       && !content.game.module.includes("\\")
       && !content.game.module.split("/").includes("..")
-      && Array.isArray(content.game.videos)
-      && content.game.videos.length > 0
-      && content.game.videos.every((video) => (
-        video
-        && typeof video.title === "string"
-        && typeof video.src === "string"
-        && !video.src.startsWith("/")
-        && !/^[a-z][a-z\d+.-]*:/i.test(video.src)
-        && !video.src.split("/").includes("..")
-        && !video.src.includes("\\")
-        && typeof video.question === "string"
-        && Array.isArray(video.acceptedAnswers)
-        && video.acceptedAnswers.length > 0
-        && video.acceptedAnswers.every((answer) => typeof answer === "string" && answer.trim())
-      ))
     );
 
   if (typeof content.title !== "string" || !hasValidPages || !hasValidGame || !hasValidGameModule) {

@@ -27,9 +27,13 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 ├── public/
 │   ├── content/
 │   │   └── days/
-│   │       └── day-01.json  # Cuento y datos del juego del día 1
+│   │       ├── day-01.json  # Cuento y datos del juego del día 1
+│   │       └── day-02.json  # Cuento y datos del juego del día 2
 │   ├── games/
-│   │   └── day-01.js        # Mecánica de los cinco vídeos
+│   │   ├── day-01.js        # Mecánica de los cinco vídeos
+│   │   └── day-02.js        # Juego de cuadrícula de sílabas
+│   ├── images/
+│   │   └── day-02/          # Ilustraciones del cuento del día 2
 │   ├── videos/
 │   │   └── day-01/          # Archivos MP4 del juego del día 1
 │   ├── index.html            # Estructura de las pantallas
@@ -42,15 +46,16 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 
 Cada día se añade solo cuando esté preparado; no hay que crear de antemano archivos vacíos para los 24 días.
 
-- **Cuento y datos del juego:** edita `public/content/days/day-XX.json`. El día 1 ya está en `day-01.json`; para el siguiente, crea `day-02.json` siguiendo su estructura. Cada elemento de `pages` representa una doble página del libro: escribe el texto en `paragraphs` y elige una escena (`window`, `lantern` o `stars`) y su `caption`. También puedes crear `public/images/days/`, guardar allí una imagen y poner su ruta relativa en el campo `image` de esa página.
+- **Cuento y datos del juego:** edita `public/content/days/day-XX.json`. El día 1 ya está en `day-01.json`; para el siguiente, crea `day-02.json` siguiendo su estructura. Cada elemento de `pages` representa una doble página del libro: escribe el texto en `paragraphs` y elige una escena (`window`, `lantern` o `stars`) y su `caption`. Para una imagen propia, guárdala en `public/images/day-XX/` y pon su ruta relativa desde `public/` en el campo `image`, por ejemplo `images/day-02/baltasar.jpg`.
 - **Nombre, vídeos y preguntas del juego:** están en el objeto `game` del mismo JSON. En el día 1, reemplaza la pregunta de cada vídeo por la que quieras.
 - **Respuestas correctas:** añade o cambia `acceptedAnswers` en cada vídeo de `public/content/days/day-01.json`. Es una lista para admitir varias formas válidas, por ejemplo `"acceptedAnswers": ["Ana María", "Ana"]`. Al continuar, el juego indica si acertó; la comparación ignora mayúsculas, tildes y espacios repetidos.
 - **Archivos de vídeo del día 1:** colócalos en `public/videos/day-01/` con estos nombres: `video-01.mp4`, `video-02.mp4`, `video-03.mp4`, `video-04.mp4` y `video-05.mp4`. Usa vídeos MP4 con H.264 para una compatibilidad amplia.
 - **Cómo funciona el juego:** tras el cuento, se muestra un vídeo cada vez. Escribe el instante como `3:29` (o `1:03:29` para horas), pulsa **Ver este instante** y el vídeo se pausa en ese fotograma. Después responde a la pregunta y continúa. Se recomiendan vídeos MP4 con H.264. Si el servidor no permite saltar directamente a un instante, el juego descarga ese vídeo para poder buscarlo; las respuestas se mantienen solo mientras el juego está abierto y no se guardan.
 - **Mecánica del juego:** el juego del día 1 está en `public/games/day-01.js`. Los juegos de otros días pueden tener su propio módulo, mientras `public/script.js` mantiene la lógica común del calendario.
+- **Juego del día 2:** cada una de las dos cuadrículas tiene cuatro preguntas. Las respuestas pueden tener distinta cantidad de sílabas. Al acertar una palabra, sus casillas desaparecen y no se pueden volver a elegir. Para editarlo, cambia las preguntas, las 16 sílabas y las posiciones ordenadas de cada respuesta en `public/content/days/day-02.json`. Las posiciones van de `0` a `15` leyendo de izquierda a derecha y de arriba abajo; las cuatro respuestas de cada cuadrícula, sumadas, deben usar cada posición una sola vez. La lógica está en `public/games/day-02.js`.
 - **Diseño compartido del libro o del calendario:** edita `public/styles.css`; el HTML común está en `public/index.html`.
 
-El JSON del día 1 sirve de plantilla para los siguientes. Los días sin archivo de contenido siguen mostrando el aviso de “próximamente” y no suman progreso al abrirlos.
+Cada día se carga automáticamente desde `public/content/days/day-XX.json`; no hace falta añadirlo a `index.html` ni a la lista de días de `public/script.js`. Copia el formato de un JSON existente para el cuento y configura en él el juego y su módulo (`public/games/day-XX.js`). El día 2 ya usa la cuadrícula de sílabas como ejemplo. Los días sin archivo de contenido muestran el aviso de “próximamente” y no suman progreso al abrirlos.
 
 ### Privacidad de los vídeos
 
@@ -82,7 +87,7 @@ También puedes abrir `public/index.html` directamente, aunque el servidor local
 
 ## Desbloqueo, progreso y datos guardados
 
-El calendario ya está en modo definitivo (`testMode = false`). Los días se desbloquean automáticamente del 1 al 24 de diciembre de 2026, según la fecha local del dispositivo; antes del 1 de diciembre no se abre ningún día. Si necesitas probar contenido antes de esa fecha, cambia temporalmente `testMode` a `true` en `public/script.js` y vuelve a ponerlo en `false` antes de publicar. Puedes cambiar `calendarYear` si preparas el calendario para otro año.
+El calendario está temporalmente en modo de prueba (`testMode = true`): permite pulsar cualquier fecha para probar los días que ya tengan su JSON; los que todavía no tengan contenido muestran el aviso de “próximamente”. Antes de publicar el calendario, cambia `testMode` a `false` en `public/script.js`. Entonces los días se desbloquearán automáticamente del 1 al 24 de diciembre de 2026, según la fecha local del dispositivo. Puedes cambiar `calendarYear` si preparas el calendario para otro año.
 
 Al abrir un día por primera vez, queda marcado y suma una sola vez a la barra de progreso. Se puede volver a abrir. El estado se guarda en `localStorage` del navegador y dispositivo actuales; borrar sus datos del sitio lo reinicia.
 
