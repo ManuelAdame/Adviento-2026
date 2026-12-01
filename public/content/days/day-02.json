@@ -1,0 +1,89 @@
+{
+  "title": "La pausa en la tormenta",
+  "pages": [
+    {
+      "paragraphs": [
+        "Cuanto más se acerca la Navidad, más se dejan ver y sentir los Reyes Magos de Oriente, fuertes y valientes, siempre de espíritu presente y los ídolos de la gente. Tanto se hacen notar, que este año, han anunciado que por seguridad han contratado varios guardaespaldas para el tercero de ellos, supuestamente por amenazas indirectas de organizaciones a nivel nacional",
+        "Tan vil noticia despertó el temor de perder a uno de los favoritos de los fans, pero 'don Baltasar, el negro' ha aparecido mediáticamente para tranquilizar a todos los niños del mundo, demostrando que los Reyes Magos son dignos de portar ese nombre." 
+      ],
+      "image": "images/day-02/baltasar.jpg",
+      "caption": "Una noticia inesperada"
+    },
+    {
+      "paragraphs": [
+        "Si bien no es la única noticia sugerente de la jornada, no hay nada que se le parezca, pues quien pudiera olvidar las aportaciones de 'don Balti' a las causas sin ánimo de lucro de nuestra zanahoria y nuestro gordito, regalando a estas ONGs varias cajas de zapatos con sorpresas dentro, firmadas por el mismo Rey de Oriente.",
+        "Nuestra zanahoria, estupefacta por la noticia, que escuchó mientras comía quezitos y lomo, no pudo parar de descojonarse. Sin duda, un momento de relajación y antiestrés ante las jornadas venideras. Cada vez faltaba menos para el comienzo del final de una aventura más dañina que favorecedora como era la bruja mala 'Loyola'."
+      ],
+      "image": "images/day-02/queso.png",
+      "caption": "Quezitos y lomo"
+    },
+    {
+      "paragraphs": [
+        "Nunca es fácil combatir el mal por si sola, pero nuestra zanahoria no carece precisamente de honradez ni pulcritud, habiendo luchado muchas batallas a lo largo de la historia y siendo condecorada con la medalla del pueblo, obteniendo el mote de 'Mi valiente guerrera', jiji zi ;).",
+        "Conforme pasa el tiempo, no solo se acerca el nubarrón, sino que se deja ver el premio tras la tormenta, siendo esta vez el máximo posible y hasta la fecha no capturado por nadie, cosa que cambiará dentro de poco..."
+      ],
+      "image": "images/day-02/medalla.png",
+      "caption": "Un premio a la vista"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-02.js",
+    "title": "El reto de las sílabas",
+    "description": "Resuelve las preguntas de cada cuadrícula. Cuando aciertes, esas sílabas desaparecerán y no podrás volver a usarlas.",
+    "boards": [
+      {
+        "syllables": [
+          "BA", "CO", "RIA", "NAL",
+          "PA", "ZA", "EL", "SO",
+          "CU", "NO", "MA", "CA",
+          "PI", "TRON", "SUR", "PLA"
+        ],
+        "questions": [
+          {
+            "question": "¿Nombre de la estrella de la ilusión de Alcalá de Guadaira 2025?",
+            "answerCells": [10, 2, 13, 1, 7]
+          },
+          {
+            "question": "¿De qué iba disfrazado Joaquín en la party de la cabalgata 2024?",
+            "answerCells": [4, 12, 9, 6]
+          },
+          {
+            "question": "¿En qué parada de metro nos bajamos siempre en Navidad?",
+            "answerCells": [15, 5, 8, 0]
+          },
+          {
+            "question": "¿Cadena donde se fue la luz durante las uvas?",
+            "answerCells": [11, 3, 14]
+          }
+        ]
+      },
+      {
+        "syllables": [
+          "A", "LA", "E", "SAN",
+          "NA", "PA", "TA", "SUN",
+          "TIO", "VI", "SAR", "BO",
+          "DAD", "CION", "LOY", "BAL"
+        ],
+        "questions": [
+          {
+            "question": "¿Restaurante donde vimos por primera vez a Selu-Clara?",
+            "answerCells": [5, 8, 3, 2, 14]
+          },
+          {
+            "question": "¿Rey que se fumó un piti y nos enseñó la manguera?",
+            "answerCells": [15, 6, 10]
+          },
+          {
+            "question": "¿Calle de Sevilla con el mejor ambiente de cabalgata?",
+            "answerCells": [0, 7, 13]
+          },
+          {
+            "question": "¿Regalo a tu mamá en el sitio con el baño más espectacular del mundo?",
+            "answerCells": [11, 1, 4, 9, 12]
+          }
+        ]
+      }
+    ]
+  }
+}
