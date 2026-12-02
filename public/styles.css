@@ -1665,6 +1665,88 @@ h1 em {
   margin-top: 8px;
 }
 
+.song-game {
+  padding: 20px;
+  border: 1px solid rgba(53, 88, 71, 0.18);
+  background: rgba(251, 248, 240, 0.92);
+  text-align: center;
+}
+
+.song-game-header {
+  margin-bottom: 18px;
+}
+
+.song-game-title {
+  margin: 0;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.song-game-description {
+  margin: 5px 0 0;
+  color: #747a70;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.song-game-progress {
+  margin: 14px 0 0;
+  color: var(--red);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.song-game-audio-controls,
+.song-game-answer-controls {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.song-game-status,
+.song-game-feedback {
+  min-height: 18px;
+  margin: 12px 0;
+  color: #66745e;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.song-game-status--error,
+.song-game-feedback--incorrect {
+  color: #9c453e;
+}
+
+.song-game-answer-form {
+  max-width: 430px;
+  margin: 20px auto 0;
+  text-align: left;
+}
+
+.song-game-answer-controls {
+  margin-top: 7px;
+}
+
+.song-game-answer-controls .video-game-input {
+  flex: 1 1 auto;
+}
+
+.song-game-feedback--correct {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.song-game-completion {
+  padding: 28px 10px;
+}
+
+.song-game-completion .song-game-description {
+  margin-top: 8px;
+}
+
 .game-load-error {
   margin: 8px 0;
   font-size: 11px;
@@ -1803,6 +1885,20 @@ h1 em {
   }
 
   .syllable-game-controls .video-game-button {
+    width: 100%;
+  }
+
+  .song-game {
+    padding: 17px 12px;
+  }
+
+  .song-game-audio-controls,
+  .song-game-answer-controls {
+    flex-direction: column;
+  }
+
+  .song-game-audio-controls .video-game-button,
+  .song-game-answer-controls .video-game-button {
     width: 100%;
   }
 
