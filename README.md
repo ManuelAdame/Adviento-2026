@@ -1,6 +1,6 @@
 # Adviento 2026
 
-Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. El día 1 incluye un cuento y un espacio reservado para un juego.
+Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. Los tres primeros días incluyen un cuento y un juego distinto.
 
 ## Contenido
 
@@ -28,12 +28,16 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   ├── content/
 │   │   └── days/
 │   │       ├── day-01.json  # Cuento y datos del juego del día 1
-│   │       └── day-02.json  # Cuento y datos del juego del día 2
+│   │       ├── day-02.json  # Cuento y datos del juego del día 2
+│   │       └── day-03.json  # Cuento y datos del juego del día 3
 │   ├── games/
 │   │   ├── day-01.js        # Mecánica de los cinco vídeos
-│   │   └── day-02.js        # Juego de cuadrícula de sílabas
+│   │   ├── day-02.js        # Juego de cuadrícula de sílabas
+│   │   └── day-03.js        # Juego de adivinar canciones
 │   ├── images/
 │   │   └── day-02/          # Ilustraciones del cuento del día 2
+│   ├── audio/
+│   │   └── day-03/          # Canciones del juego del día 3
 │   ├── videos/
 │   │   └── day-01/          # Archivos MP4 del juego del día 1
 │   ├── index.html            # Estructura de las pantallas
@@ -50,9 +54,11 @@ Cada día se añade solo cuando esté preparado; no hay que crear de antemano ar
 - **Nombre, vídeos y preguntas del juego:** están en el objeto `game` del mismo JSON. En el día 1, reemplaza la pregunta de cada vídeo por la que quieras.
 - **Respuestas correctas:** añade o cambia `acceptedAnswers` en cada vídeo de `public/content/days/day-01.json`. Es una lista para admitir varias formas válidas, por ejemplo `"acceptedAnswers": ["Ana María", "Ana"]`. Al continuar, el juego indica si acertó; la comparación ignora mayúsculas, tildes y espacios repetidos.
 - **Archivos de vídeo del día 1:** colócalos en `public/videos/day-01/` con estos nombres: `video-01.mp4`, `video-02.mp4`, `video-03.mp4`, `video-04.mp4` y `video-05.mp4`. Usa vídeos MP4 con H.264 para una compatibilidad amplia.
+- **Archivos de audio del día 3:** colócalos en `public/audio/day-03/` con los nombres indicados. MP3 es el formato recomendado para compatibilidad; M4A y OGG también pueden funcionar según el navegador.
 - **Cómo funciona el juego:** tras el cuento, se muestra un vídeo cada vez. Escribe el instante como `3:29` (o `1:03:29` para horas), pulsa **Ver este instante** y el vídeo se pausa en ese fotograma. Después responde a la pregunta y continúa. Se recomiendan vídeos MP4 con H.264. Si el servidor no permite saltar directamente a un instante, el juego descarga ese vídeo para poder buscarlo; las respuestas se mantienen solo mientras el juego está abierto y no se guardan.
 - **Mecánica del juego:** el juego del día 1 está en `public/games/day-01.js`. Los juegos de otros días pueden tener su propio módulo, mientras `public/script.js` mantiene la lógica común del calendario.
 - **Juego del día 2:** cada una de las dos cuadrículas tiene cuatro preguntas. Las respuestas pueden tener distinta cantidad de sílabas. Al acertar una palabra, sus casillas desaparecen y no se pueden volver a elegir. Para editarlo, cambia las preguntas, las 16 sílabas y las posiciones ordenadas de cada respuesta en `public/content/days/day-02.json`. Las posiciones van de `0` a `15` leyendo de izquierda a derecha y de arriba abajo; las cuatro respuestas de cada cuadrícula, sumadas, deben usar cada posición una sola vez. La lógica está en `public/games/day-02.js`.
+- **Juego del día 3:** edita los títulos aceptados en `acceptedAnswers` en `public/content/days/day-03.json`. Coloca las cinco canciones como `song-01.mp3` hasta `song-05.mp3` dentro de `public/audio/day-03/`. Cada ronda reproduce un segundo aleatorio; se puede repetir ese fragmento y pedir una pista, que reproduce otro segundo de una zona distinta. Se aceptan varias respuestas por canción y se ignoran mayúsculas y tildes.
 - **Diseño compartido del libro o del calendario:** edita `public/styles.css`; el HTML común está en `public/index.html`.
 
 Cada día se carga automáticamente desde `public/content/days/day-XX.json`; no hace falta añadirlo a `index.html` ni a la lista de días de `public/script.js`. Copia el formato de un JSON existente para el cuento y configura en él el juego y su módulo (`public/games/day-XX.js`). El día 2 ya usa la cuadrícula de sílabas como ejemplo. Los días sin archivo de contenido muestran el aviso de “próximamente” y no suman progreso al abrirlos.
@@ -60,6 +66,8 @@ Cada día se carga automáticamente desde `public/content/days/day-XX.json`; no 
 ### Privacidad de los vídeos
 
 Los vídeos guardados dentro de `public/` forman parte del sitio público: cualquier persona que conozca la URL puede abrirlos o descargarlos, aunque el repositorio de GitHub sea privado. No incluyas vídeos que necesiten protección real. Protegerlos requiere alojarlos en un servicio privado con enlaces temporales y añadir un backend que controle el acceso; un sitio estático de Render no puede hacerlo por sí solo. Comprime los clips antes de subirlos para no hacer pesada la descarga ni el despliegue.
+
+Los audios guardados en `public/audio/` también serán archivos públicos al desplegar el sitio. Añade solo música que tengas derecho a usar y ten en cuenta el tamaño de los archivos.
 
 Como el sitio es estático, las respuestas correctas del JSON también se pueden ver en los archivos publicados; esta comprobación es para dar feedback, no para ocultar las respuestas.
 

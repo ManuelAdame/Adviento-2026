@@ -1,0 +1,57 @@
+{
+  "title": "Montañas y valles",
+  "pages": [
+    {
+      "paragraphs": [
+        "Que sería de la alegría si no hubiera tristeza, que sería de la ilusión si no hubiera espera, que sería del premio si no hubiera obstáculos. Cada uno conserva su propio objetivo para seguir adelante, el cual es la fuente de energía para poder superar cualquier bache que se ponga por delante.",
+        "Después de días, semanas, meses, años, lustros, décadas (bueno no tanto tampoco) llenos de agobios, nuestra queridísima zanahoria ha comenzado lo que es sin duda la mayor prueba vista hasta la fecha, tener que combatir a las pruebas de la bruja mala 'Poyola'. Y desde el comienzo, ya le va sacando ventaja a la bruja. Ole ahí tu, guapa." 
+      ],
+      "image": "images/day-03/alex.png",
+      "caption": "El comienzo de la lucha"
+    },
+    {
+      "paragraphs": [
+        "Muchas veces, cuando miras atrás, no valoras suficiente el tiempo transcurrido subiendo montañas, y solo recuerdas los momentos en el tranquilo y relajante valle junto a la naturaleza, pero, si bien nuestra zanahoria se está convirtiendo en la reina de las hortalizas, es por esos períodos de subidas descomunales a montañas y baches.",
+        "Ya, por fin, se puede decir que ha superado(o parece haber superado, no confirmo por si acaso, pero seguro que si porque eres la mejor) las dos primeras pruebas en el camino, como Dora la Exploradora cuando salía Swiper y luego tenía que ayudar a la iguana esa. Doria la zanahoria, más o menos."
+      ],
+      "image": "images/day-03/iguana.png",
+      "caption": "Las batallas de los Dioses"
+    },
+    {
+      "paragraphs": [
+        "No queda nada, para que por fin se puedan juntar de nuevo nuestro gordito y su zanahoria, que pese a llevar mucho tiempo sin verse y tener unas ganas tremendas, seguro que no sabrán donde ir a cenar, y al final se pondrán nerviosos e irán a cualquier sitio.",
+        "Por mi poder superpoder superheredado, he confiado en el azar de una ruleta online y dictamino, que según el poder otorgado, le tocará elegir donde cenar a nuestro gord..., no perdón, a la zanahoria. Jiji que mona. Guapa. Te quiero, si quieres elijo yo, me da igual, te quiero guapa."
+      ],
+      "image": "images/day-03/reunion.png",
+      "caption": "Un dilema universal"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-03.js",
+    "title": "¿Qué canción es?",
+    "description": "Escucha cinco fragmentos sorpresa de un segundo. Si necesitas una pista, podrás oír otro segundo de otra parte de la canción.",
+    "songs": [
+      {
+        "src": "audio/day-03/song-01.mp3",
+        "acceptedAnswers": ["Tanto la Quería", "Tanto la quería", "tanto la quería", "Tanto la Queria", "Tanto la queria", "tanto la queria"]
+      },
+      {
+        "src": "audio/day-03/song-02.mp3",
+        "acceptedAnswers": ["Colgando en tus manos", "colgando en tus manos", "Colgando en tus Manos", "Carlos Baute"]
+      },
+      {
+        "src": "audio/day-03/song-03.mp3",
+        "acceptedAnswers": ["Santorini", "santorini"]
+      },
+      {
+        "src": "audio/day-03/song-04.mp3",
+        "acceptedAnswers": ["Vagabundo", "vagabundo", "El vagabundo", "El Vagabundo", "el vagabundo"]
+      },
+      {
+        "src": "audio/day-03/song-05.mp3",
+        "acceptedAnswers": ["Mi error", "mi error", "Mi Error"]
+      }
+    ]
+  }
+}
