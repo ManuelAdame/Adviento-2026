@@ -136,7 +136,7 @@ export async function mountGame(container, game) {
   completion.append(
     createElement("span", "video-game-completion-star", "✦"),
     createElement("h4", "crossword-game-title", "¡Crucigrama completado!"),
-    createElement("p", "crossword-game-description", "Has resuelto todas las palabras. ¡Qué bien!")
+    createElement("p", "crossword-game-description", "Has resuelto todas las palabras, no estabas tan dormida todavía. ¡Descansa ahora mailof!")
   );
 
   acrossClues.append(acrossHeading, acrossList);
