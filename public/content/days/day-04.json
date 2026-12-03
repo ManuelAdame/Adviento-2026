@@ -1,0 +1,95 @@
+{
+  "title": "Vida de rico",
+  "pages": [
+    {
+      "paragraphs": [
+        "Sonaba el despertador en casa de las hortalizas, y a los 5 minutos ya teníamos a nuestra zanahoria lista en el autocar para ir a combatir de nuevo a la bruja (No veas si es pesada). Hoy tocaba ni más ni menos, que hablar delante de 30 lechugas mustias a punto de caducar, mejor eso a que llegue una bruja pancha y utilice su superpoder llamado 'sarcasmo' para reirse de ti.",
+        "Como siempre, nuestra zanahoria, activa y sin nada de sueño, se ofrecía a acompañar en el viaje a la patata bri'ish Isabela, que anda que no le gusta que le acompañe la zanahoria pero weno, ratilla. Pero nada importaba ya, porque nuestra zanahoria, vivita y coleando, ole ahí, estaba a escasas horas de por fin reunirse de nuevo con el gordito. OLeee que ilusión." 
+      ],
+      "image": "images/day-04/patata.png",
+      "caption": "Rutina de una exitosa"
+    },
+    {
+      "paragraphs": [
+        "Hoy, nuestro gordito, tenaz y pelaíto, estaba tranquilito porque sabía que no le iba a tocar elegir donde cenar(bueno seguramente sí, en el cuento de mañana lo sabremos), pero sobre todo, estaba nama de contentito porque le habían aceptado el proyectito de su zanahoria, que invierte siempre más tiempo y esfuerzo en los demás que en ella.",
+        "Sin duda, nuestro gordito estaba feliz pero ansioso, no por empezar a hacer el trabajo, sino por poner en la primera fila de agradecimientos el nombre de su zanahoria. Y encima, hoy se veían, que cosa más bonita."
+      ],
+      "image": "images/day-04/zana.png",
+      "caption": "El esfuerzo hecho ilusión"
+    },
+    {
+      "paragraphs": [
+        "Ya se iban a acabar los 'Rosío me está escuchando?' y los 'Perdona tu eres amiga de Lucía Gonzalez?', ya se iban a acabar los agobios y las siestas sin dormir, además de las alarmas a las 5 de la mañana, y todo gracias al esfuerzo inhumano de nuestra zanahoria, que algún día mirará atrás y dirá: 'Soy la leche tío'. jiji.",
+        "En el momento de redacción de esta fábula, todavía no se habrán visto nuestros protagonistas pero intuiré que fueron a comer a la Choza o al sushi del carrefour, me quedo con la choza, habré adivinado... Lo veremos en el siguiente capítulo, Stay tuned Folks! te quiero guapa."
+      ],
+      "image": "images/day-04/choza.png",
+      "caption": "Un dilema universal"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-04.js",
+    "title": "Un crucigrama para ti",
+    "description": "Resuelve las pistas del cuento y completa las palabras que se cruzan.",
+    "rows": 12,
+    "columns": 20,
+    "entries": [
+      {
+        "direction": "down",
+        "row": 0,
+        "column": 4,
+        "answer": "EZPELETA",
+        "clue": "¿Apellido de marido de chonaca?"
+      },
+      {
+        "direction": "across",
+        "row": 2,
+        "column": 0,
+        "answer": "PINGPONG",
+        "clue": "¿Deporte prácticamente impracticable en Manilva porque lo ocupan bandas armadas de niños guiris?"
+      },
+      {
+        "direction": "down",
+        "row": 1,
+        "column": 15,
+        "answer": "TRIANA",
+        "clue": "¿Banda tributada en concierto asistido por nosotros?"
+      },
+      {
+        "direction": "down",
+        "row": 2,
+        "column": 9,
+        "answer": "PALOMARES",
+        "clue": "¿Equipo de baloncesto que parece que juega en un barrio chunguele pero con techo chuli?"
+      },
+      {
+        "direction": "across",
+        "row": 3,
+        "column": 8,
+        "answer": "LANGOSTINOS",
+        "clue": "¿Plato innovador que conquistó el paladar de Presiousi este verano en el chino: ... fritos?"
+      },
+      {
+        "direction": "down",
+        "row": 3,
+        "column": 11,
+        "answer": "GARBANZOS",
+        "clue": "¿Comida por excelencia de la burra de Zafra?"
+      },
+      {
+        "direction": "across",
+        "row": 7,
+        "column": 3,
+        "answer": "MANILVA",
+        "clue": "¿Municipio vacacional destino de los titos de Manolito?"
+      },
+      {
+        "direction": "across",
+        "row": 8,
+        "column": 11,
+        "answer": "NUEVAYORK",
+        "clue": "¿Lugar repleto de franceses que se volvieron tristes tras un partido de fuchibol JA?"
+      }
+    ]
+  }
+}
