@@ -1,0 +1,58 @@
+{
+  "title": "No fahlo Portugueish",
+  "pages": [
+    {
+      "paragraphs": [
+        "Bom día a todos nuestros potatinhos portugesinhos, que son como los catalanes pero en vez de acortar palabras añaden un inho. Tierra de Hristiano Honahdu y de una nueva acampada defendiendo los derechos de Mari Carmen, efectivamente, aquí también se ha forrado el decathlon a base de tiendas de campaña.",
+        "Día de la bandera blanca y verde (no verdiblanca, beti no), y en vez de disfrutar el día, tenemos a los líderes del bosque discutiendo como mosquitos trompeteros e, incluso, porculeros, sobre si el día pertenece a alguien u a otro, que pereza, como resumen 'Viva Andalucía Libre', y así concluimos el noticiero particular." 
+      ],
+      "image": "images/day-05/cris.png",
+      "caption": "Gol Mikel Merino"
+    },
+    {
+      "paragraphs": [
+        "Hoy, no sabemos mucho de nuestra zanahorinha, pero seguro que ha tenido su típico día lleno de aventuras y sorpresas, combatiendo dragones y usurpando mazmorras. Si tuviera que apostar, diría que ha tenido su mini-siesta particular junto a sus amiguitos Galinha y Benitinho jiji.",
+        "Sin embargo, si sabemos que nuestro gordito está deseando reencontrarse con su zanahorinha y revivir momentos arduos, pero como ya hemos dicho muchas veces, qué sería de la ilusión si no hubiera espera. Ya cada vez falta menos para volver a juntar a nuestros protagonistas en un nuevo capítulo para el calendario de adviento."
+      ],
+      "image": "images/day-05/gaw.png",
+      "caption": "Vida exitosa"
+    },
+    {
+      "paragraphs": [
+        "Lo prometido es deuda, y para todos nuestros telespectadores confirmaremos que, en efecto, sin más dilación, en consecuencia, etc... nuestros protagonistas fueron a comer finalmente a... 'LA CHOZAAAA!!!!!'. No se como, pero lo dije en el último capítulo, jiji, que pro (2). (Es como hacer el gesto del 2)",
+        "Además, ya podemos decir con firmeza que nuestra zanahorinha ha pasado su primer día post bruja mala 'Poiola'. OLEEEEE. Se acabaron las lechugas mustias y las patatinhas aprovechadas, pero Stay Tuned para conocer los enfrentamientos de nuestra queridísima contra la bruja. Os esperamos..."
+      ],
+      "image": "images/day-05/abr.png",
+      "caption": "Sin más preámbulos, preambulof"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-05.js",
+    "title": "Wordle: cinco palabras",
+    "description": "Adivina las cinco palabras. Cada una tiene cinco letras y seis intentos; puedes pedir una pista cuando la necesites.",
+    "maxAttempts": 6,
+    "words": [
+      {
+        "answer": "merin",
+        "hint": "Ela"
+      },
+      {
+        "answer": "ocean",
+        "hint": "Gamba"
+      },
+      {
+        "answer": "betis",
+        "hint": "Tito Iván"
+      },
+      {
+        "answer": "choza",
+        "hint": "Carol"
+      },
+      {
+        "answer": "vater",
+        "hint": "Sitio Fav Lolo"
+      }
+    ]
+  }
+}
