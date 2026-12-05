@@ -16,7 +16,7 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 - Casillas en disposición de mosaico, con orden y tamaños variados.
 - Desbloqueo diario automático y modo de prueba para preparar contenido.
 - Progreso y casillas abiertas guardados en el navegador.
-- Cuentos ilustrados y juegos interactivos para los primeros cinco días.
+- Cuentos ilustrados y juegos interactivos para los primeros seis días.
 - Diseño adaptable a pantallas pequeñas y grandes.
 - No necesita backend, dependencias ni proceso de compilación.
 
@@ -31,13 +31,15 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │       ├── day-02.json  # Cuento y datos del juego del día 2
 │   │       ├── day-03.json  # Cuento y datos del juego del día 3
 │   │       ├── day-04.json  # Cuento y datos del crucigrama del día 4
-│   │       └── day-05.json  # Cuento y datos del Wordle del día 5
+│   │       ├── day-05.json  # Cuento y datos del Wordle del día 5
+│   │       └── day-06.json  # Cuento y datos de Pointless del día 6
 │   ├── games/
 │   │   ├── day-01.js        # Mecánica de los cinco vídeos
 │   │   ├── day-02.js        # Juego de cuadrícula de sílabas
 │   │   ├── day-03.js        # Juego de adivinar canciones
 │   │   ├── day-04.js        # Juego del crucigrama
-│   │   └── day-05.js        # Wordle de cinco palabras
+│   │   ├── day-05.js        # Wordle de cinco palabras
+│   │   └── day-06.js        # Juego Pointless
 │   ├── images/
 │   │   ├── day-02/          # Ilustraciones del cuento del día 2
 │   │   ├── day-04/          # Ilustraciones del cuento del día 4
@@ -67,6 +69,7 @@ Cada día se añade solo cuando esté preparado; no hay que crear de antemano ar
 - **Juego del día 3:** edita los títulos aceptados en `acceptedAnswers` en `public/content/days/day-03.json`. Coloca las cinco canciones como `song-01.mp3` hasta `song-05.mp3` dentro de `public/audio/day-03/`. Cada ronda reproduce un segundo aleatorio; se puede repetir ese fragmento y pedir una pista, que reproduce otro segundo de una zona distinta. Se aceptan varias respuestas por canción y se ignoran mayúsculas y tildes.
 - **Juego del día 4:** edita las pistas y respuestas en `public/content/days/day-04.json`, dentro de `game.entries`. Cada entrada indica su dirección (`across` o `down`), la fila y la columna iniciales (empezando desde `0`), la respuesta y su pista. Las palabras deben caber dentro de las dimensiones `rows` y `columns`, y las letras de los cruces tienen que coincidir. La mecánica y la cuadrícula interactiva están en `public/games/day-04.js`.
 - **Juego del día 5:** edita las cinco respuestas y pistas en `public/content/days/day-05.json`, dentro de `game.words`. Cada ronda permite hasta seis intentos; la pista aparece al pulsar **Pedir pista**. Se puede jugar con el teclado de la pantalla o con el teclado físico. La lógica está en `public/games/day-05.js`.
+- **Juego del día 6:** edita las cinco preguntas y sus respuestas en `public/content/days/day-06.json`, dentro de `game.questions`. Cada respuesta tiene una puntuación entre 0 y 100; deja exactamente una respuesta con `points: 0` en cada pregunta. La persona escribe su respuesta: si coincide con una válida, se revelan todas las respuestas y sus puntos; si no, puede intentarlo de nuevo sin sumar puntos. Al final se muestra el total acumulado. La lógica está en `public/games/day-06.js`.
 - **Diseño compartido del libro o del calendario:** edita `public/styles.css`; el HTML común está en `public/index.html`.
 
 Cada día se carga automáticamente desde `public/content/days/day-XX.json`; no hace falta añadirlo a `index.html` ni a la lista de días de `public/script.js`. Copia el formato de un JSON existente para el cuento y configura en él el juego y su módulo (`public/games/day-XX.js`). El día 2 ya usa la cuadrícula de sílabas como ejemplo. Los días sin archivo de contenido muestran el aviso de “próximamente” y no suman progreso al abrirlos.

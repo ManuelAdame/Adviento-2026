@@ -1,0 +1,111 @@
+{
+  "title": "Eu fahlo un poco Portugueish",
+  "pages": [
+    {
+      "paragraphs": [
+        "Bom día de nuevo a todos nuestros patatinhos, eu sonno Maüe(bueno eso es un poco italianish pero weno), y hoy nuestro gordito ha conseguido su número de pasos del reloj en un santiamén(Mezcla de santi y almendra), porque no vea la palisilla entre cuesta para arriba y cuesta para abajo, parece Cazorla joe.",
+        "Pero todo parece estar correcto y cada hueso sigue encajando, por lo menos por ahora, en el cuento de mañana actualizaremos sobre la situación socioeconómica del personal. La francesinha aque le recomendó un amigo a nuestro gorditinho(también gordito el amigo) es un mejunje art attack que no es necesario volver a comer la vd." 
+      ],
+      "image": "images/day-06/ela.jpeg",
+      "caption": "Que Ela no me recomiende más cosas"
+    },
+    {
+      "paragraphs": [
+        "No podemos seguir esperando, queremos que llegue ya por fin el día de ir al estanco, comprar el 'Hola' y ver una noticia de Manuel Machuca con nuestra queridísima Zanahorinha, en un artículo junto a la Patiño y la Terelu. Ole mi ninha guapa, enhorabuena otra vez.",
+        "No hay muchos avances del día de nuestra zanahorinha, pero se confirma el pronóstico de ayer, se encuentra rumbo a Lyoko a combatir el mal con su Oshawott a bordo de su Kia Stonic tuneado de forma que se silencia el tubo de escape para no asustar a nuestros amiguinhos los animalinhos."
+      ],
+      "image": "images/day-06/pati.png",
+      "caption": "Modelito de revista"
+    },
+    {
+      "paragraphs": [
+        "Se llena el cajón de chismes para descargar la próxima vez que se junten nuestros protagonistas, o eso esperamos por parte de nuestra zanahorinha, porque nuestro gorditinho no está consiguiendo recavar mucha información. Mal por su parte, pero esperemos que doña Laguinha sea capaz de comprender su situación, te quiero mucho guapizima.",
+        "Seguimos avanzando en nuestro camino de ilusión y risas que va coloreando el camino a la Navidad de naranja. En un plis plas estamos de vacaciones oficiales, tomando un rel lave (uuuuuuuu un rel laveeee) y riendonos de Lucía, Isabela y compañía que se estarán preparando los exámenes de Enero. Jiji que ratillas zomos ;)."
+      ],
+      "image": "images/day-06/gin.png",
+      "caption": "Tren de chismes"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-06.js",
+    "title": "Pointless: la respuesta inesperada",
+    "description": "Escribe la respuesta más extraña a cada pregunta para intentar sumar la menor cantidad de puntos. Si está entre las respuestas válidas, se revelarán todas sus puntuaciones y se sumarán los puntos obtenidos. Al final verás el total.",
+    "questions": [
+      {
+        "question": "¿En qué provincias de España hemos estado juntos?",
+        "answers": [
+            { "text": "Segovia", "points": 0 },
+          { "text": "Burgos", "points": 3 },
+          { "text": "Asturias", "points": 10 },
+          { "text": "Córdoba", "points": 20 },
+          { "text": "Cádiz", "points": 40 },
+          { "text": "Huelva", "points": 75 },
+          { "text": "Málaga", "points": 90 },
+          { "text": "Sevilla", "points": 99 }
+        ]
+      },
+      {
+        "question": "¿En qué bar/restaurante de Tomares hemos comido juntos(En el local)?",
+        "answers": [
+          { "text": "Puerto Tomares", "points": 0 },
+          { "text": "La Locura", "points":  1},
+          { "text": "Adriano", "points": 6 },
+          { "text": "Sibuya", "points": 9 },
+          { "text": "La de Arriba", "points": 12 },
+          { "text": "El americano", "points": 23 },
+          { "text": "Makana", "points": 40 },
+          { "text": "Bacanal", "points": 50 },
+          { "text": "100 Montaditos", "points": 63 },
+          { "text": "Kebab Auténtico", "points": 68 },
+          { "text": "Sushi Boulevard", "points": 82 },
+          { "text": "El Lolo", "points": 95 }
+          
+        ]
+      },
+      {
+        "question": "¿Nombre de un jugador del equipo provincial de Gines(nombre más común, Mesa es Mesa no Jorge)?",
+        "answers": [
+          { "text": "Héctor", "points": 0 },
+          { "text": "Enrique", "points": 4 },
+          { "text": "Jorge", "points": 9 },
+          { "text": "Dani", "points": 17 },
+          { "text": "Copi", "points": 19 },
+          { "text": "Vera", "points": 23 },
+          { "text": "Bobby", "points": 29 },
+          { "text": "Joaquín", "points": 37 },
+          { "text": "Diego", "points": 48 },
+          { "text": "Cletus", "points": 50 },
+          { "text": "City", "points": 56 },
+          { "text": "Adri", "points": 64 },
+          { "text": "Mori", "points": 71 },
+          { "text": "Victor", "points": 80 },
+          { "text": "Mesa", "points": 86 },
+          { "text": "Lolo", "points": 99 }
+        ]
+      },
+      {
+        "question": "¿Cantante del día 1 del Puro Latino 2025(El que fuimos solo el primer día)?",
+        "answers": [
+          { "text": "Omar Montes", "points": 0 },
+          { "text": "Luar la L", "points": 8 },
+          { "text": "Morad", "points": 31 },
+          { "text": "RVFV", "points": 48 },
+          { "text": "De la Rose", "points": 61 },
+          { "text": "Beéle", "points": 79 },
+          { "text": "Eladio Carrión", "points": 96 }
+        ]
+      },
+      {
+        "question": "¿Nombre(solo nombre) de persona en el grupo de WhatsApp 'MARRAKECHHH'?",
+        "answers": [
+          { "text": "Blanca", "points": 0 },
+          { "text": "Gonzalo", "points": 20 },
+          { "text": "Ángela", "points": 40 },
+          { "text": "Lolo", "points": 65 },
+          { "text": "Rousi", "points": 90 }
+        ]
+      }
+    ]
+  }
+}
