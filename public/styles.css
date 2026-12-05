@@ -2096,6 +2096,164 @@ h1 em {
   margin-top: 8px;
 }
 
+.pointless-game {
+  padding: 20px;
+  border: 1px solid rgba(53, 88, 71, 0.18);
+  background: rgba(251, 248, 240, 0.92);
+  text-align: center;
+}
+
+.pointless-game-header {
+  margin-bottom: 18px;
+}
+
+.pointless-game-title {
+  margin: 0;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.pointless-game-description {
+  margin: 5px 0 0;
+  color: #747a70;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.pointless-game-progress {
+  margin: 14px 0 0;
+  color: var(--red);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.pointless-question {
+  max-width: 600px;
+  margin: 18px auto;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.pointless-answer-form {
+  display: flex;
+  width: min(100%, 560px);
+  gap: 8px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.pointless-answer-label {
+  flex: 1 1 auto;
+  color: #747a70;
+  font-size: 10px;
+}
+
+.pointless-answer-label .video-game-input {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+.pointless-answer-form > .video-game-button {
+  align-self: end;
+}
+
+.pointless-valid-answers {
+  width: min(100%, 560px);
+  margin: 18px auto 0;
+  text-align: left;
+}
+
+.pointless-valid-answers-heading {
+  margin: 0 0 8px;
+  color: var(--green-dark);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.pointless-answer-list {
+  display: grid;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pointless-answer {
+  padding: 8px 10px;
+  border: 1px solid rgba(53, 88, 71, 0.18);
+  border-radius: 3px;
+  color: var(--ink);
+  background: #fffdf7;
+  font-size: 11px;
+  line-height: 1.4;
+}
+
+.pointless-answer--pointless {
+  border-color: rgba(82, 122, 87, 0.5);
+  background: #e8f0e5;
+}
+
+.pointless-answer--matched {
+  box-shadow: inset 3px 0 var(--green);
+  font-weight: 700;
+}
+
+.pointless-feedback {
+  min-height: 20px;
+  margin: 14px 0 10px;
+  color: #66745e;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.pointless-feedback--success {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.pointless-feedback--points {
+  color: #8c7132;
+  font-weight: 700;
+}
+
+.pointless-controls {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+.pointless-total-score {
+  margin: 12px 0 18px;
+  color: var(--green);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.pointless-completion {
+  padding: 22px 10px 8px;
+}
+
+.pointless-summary {
+  display: grid;
+  width: min(100%, 460px);
+  gap: 8px;
+  margin: 0 auto;
+  padding-left: 24px;
+  color: var(--ink);
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: left;
+}
+
 .game-load-error {
   margin: 8px 0;
   font-size: 11px;
@@ -2296,6 +2454,36 @@ h1 em {
   }
 
   .wordle-hint-controls .video-game-button {
+    width: 100%;
+  }
+
+  .pointless-game {
+    padding: 17px 12px;
+  }
+
+  .pointless-answer-form {
+    flex-direction: column;
+  }
+
+  .pointless-answer-form > .video-game-button {
+    align-self: stretch;
+    width: 100%;
+  }
+
+  .pointless-question {
+    margin: 14px auto;
+    font-size: 18px;
+  }
+
+  .pointless-answer {
+    min-height: 42px;
+  }
+
+  .pointless-controls {
+    flex-direction: column;
+  }
+
+  .pointless-controls .video-game-button {
     width: 100%;
   }
 
