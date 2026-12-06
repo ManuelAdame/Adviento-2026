@@ -1,0 +1,92 @@
+{
+  "title": "Eu fahlo Portugueish perfeitamenchi",
+  "pages": [
+    {
+      "paragraphs": [
+        "Bom día de nuevo a todos nuestros patatinhos, ultimos días en la república bananera de Hristiano Honahdu, único portugués que no parece moro o pancho, que cosa más rara. Hoy ha sido día de infartitos en el puente Luis I, puente más alto del mundo con un arco o no se qué, y la senhora mamá de nuestro gordito cogiendo el móvil con dos deditos y con el pulso de nuestro gordito comiendo, oju.",
+        "Día de la Constitución Española, y lo primero que pongo al prender mi senhora tele es al Salvador Illa hablando en catalán; esperemos que el dios de la alopecia le bendiga porque no vea vaya triángulo obtusángulo en la esquina de la cabeza. Tiene la cara de Phineas insertada en la suya." 
+      ],
+      "image": "images/day-07/phi.png",
+      "caption": "No mais protugueish"
+    },
+    {
+      "paragraphs": [
+        "Trash la arrivada de la notishia de la aparisión de nuestra zanahorinha en la revista, se han recibido el mayor número de reservas de revistas desde la que daba la crema esa de 40 euros. De hecho, reabre la sección de revistas del Corte Inglés de San Juan del Aznalfarache en Sevilla para este gran evento, Ole.",
+        "Nuestra zanahorinha no ha testificado públicamente debido a que hoy se encuentra camino a casa de Tom Nook a pagar el alquiler, que no se libra nadie, y de camino se ha cruzado con Al que le ha pedido ir a pescar un congrio para que coma con Paca, a lo que se suma que Canelita ha estado media hora intentando comunicarse con ella pero no se le entiende ni con Google, vaya chavala."
+      ],
+      "image": "images/day-07/tom.png",
+      "caption": "El camino de la hortaliza"
+    },
+    {
+      "paragraphs": [
+        "Ya no queda nada para poder conocer de toda la barbaridad de chismes que nos trae nuestra zanahorinha, que debe estar a punto de reventar de historias apasionantes, la mayoría sobre la vida de sus profesores y como haría heces sobre ellos. Todo esto después de que su Teacher 'Irene'(creo) les tranquilizara admitiendo la sencillez de su examen.",
+        "Sea como fuere, la vida es más bonita cuando hay luces colgando en las calles y se ven árboles iluminados a lo largo de la ciudad, no es el destino, es el camino, y no hay mejor camino que aquel que se recorre con mi zanahorinha al lado muerta de frío. Te quiero guapa ;)."
+      ],
+      "image": "images/day-07/dog.png",
+      "caption": "Luces, bolas y magia"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-07.js",
+    "title": "¿Quién soy?",
+    "description": "Adivina los cinco personajes. Cada pista que pidas reduce un punto lo que puedes ganar. Se aceptan motes, o, nombre y apellido",
+    "characters": [
+      {
+        "answer": "Lucirupi",
+        "acceptedAnswers": ["Lucía Ruiz"],
+        "clues": [
+          "Pese a mi edad, he trabajado en varias empresas y varios países.",
+          "Me he mudado recientemente de hogar.",
+          "Soy la mayor de mis hermanos/as.",
+          "Mi pareja ha trabajado en muchos más sitios que yo pero yo cobro ahora más que él.",
+          "Me gusta el pádel y el tartar de salmón. "
+        ]
+      },
+      {
+        "answer": "Arenita",
+        "acceptedAnswers": ["Arenita Mejillas", "Sandy Cheeks"],
+        "clues": [
+          "Soy un dibujito animado que vive sola en su casa.",
+          "Canto muy bien, pero echo de menos mi hogar.",
+          "Soy la primera de mi especie en vivir en este pueblo pero tengo dos grandes amigos.",
+          "Mi nombre es un diminutivo y siempre llevo casco a todos lados, menos en mi casa.",
+          "Me encanta el karate y a mis amigos les gusta pescar medusas."
+        ]
+      },
+      {
+        "answer": "Nicolás",
+        "acceptedAnswers": ["Nicolás Díaz", "Herr Nikolaus"],
+        "clues": [
+          "Soy ultra fan del Sevilla Fc y llevos muchos años en mi profesión.",
+          "Mi mujer tiene mi misma profesión.",
+          "Tengo poco pelo desde hace muchos años, una pena para mi imagen personal, pero sigo luchando, poco, pero lucho",
+          "Me encanta una buena cerveza y cada año que pasa trato en mi trabajo con nuevas generaciones.",
+          "Voy con mis 'clientes' de viaje cada año y me despido de ellos cada año."
+        ]
+      },
+      {
+        "answer": "Paula Pérez",
+        "acceptedAnswers": ["pipi", "pp", "paula"],
+        "clues": [
+          "Estoy ahora mismo de viaje.",
+          "Ya he terminado mis estudios y son en un campo parecido al de nuestra zanahorinha, pero no igual.",
+          "Mi pareja y yo llevamos sobre 7/8 años juntos.",
+          "Voy a ver a mi pareja en su deporte siempre que puedo, y hago amiguis en las gradas",
+          "Llevo brackets, o llevaba hace 2 años."
+        ]
+      },
+      {
+        "answer": "Juan",
+        "acceptedAnswers": ["Chino Juan"],
+        "clues": [
+          "Tengo un cochazo y he salido en un periódico.",
+          "Mi familia y yo trabajamos en la misma profesión.",
+          "Tengo miedo con Vox.",
+          "Soy empresario exitoso y tengo varios locales.",
+          "Me encanta que venga la zanahorinha a mi local y le gusta el agua de manzana."
+        ]
+      }
+    ]
+  }
+}
