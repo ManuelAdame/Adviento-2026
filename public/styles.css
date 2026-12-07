@@ -2390,6 +2390,167 @@ h1 em {
   text-align: left;
 }
 
+.logic-game {
+  padding: 20px;
+  border: 1px solid rgba(53, 88, 71, 0.18);
+  background: rgba(251, 248, 240, 0.92);
+  text-align: center;
+}
+
+.logic-game-header {
+  margin-bottom: 16px;
+}
+
+.logic-game-title {
+  margin: 0;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.logic-game-description {
+  max-width: 520px;
+  margin: 6px auto 0;
+  color: #747a70;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.logic-game-status {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 0 0 12px;
+}
+
+.logic-game-lives,
+.logic-game-progress {
+  margin: 0;
+  color: var(--red);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.logic-game-board {
+  display: grid;
+  width: min(100%, 620px);
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0 auto;
+}
+
+.logic-game-cell {
+  display: flex;
+  min-width: 0;
+  min-height: 76px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 7px 5px;
+  border: 1px solid rgba(53, 88, 71, 0.24);
+  border-radius: 2px;
+  color: var(--green-dark);
+  background: rgba(255, 253, 247, 0.9);
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease;
+}
+
+.logic-game-cell:hover:not(:disabled),
+.logic-game-cell--selected {
+  border-color: var(--green);
+  background: rgba(220, 232, 216, 0.55);
+}
+
+.logic-game-cell:disabled {
+  cursor: default;
+}
+
+.logic-game-cell-number {
+  color: var(--red);
+  font-size: 9px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.logic-game-cell-clue {
+  font-size: 9px;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.logic-game-cell--solved {
+  border-color: rgba(53, 88, 71, 0.38);
+  background: rgba(220, 232, 216, 0.72);
+}
+
+.logic-game-cell--pre-solved {
+  border: 2px solid var(--green);
+  background: rgba(220, 232, 216, 0.92);
+}
+
+.logic-game-cell--solved .logic-game-cell-number {
+  color: var(--green);
+}
+
+.logic-game-setup {
+  max-width: 480px;
+  margin: 0 auto 14px;
+  color: #9c453e;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.logic-game-answer-panel {
+  width: min(100%, 470px);
+  margin: 16px auto 0;
+  padding: 14px;
+  border: 1px solid rgba(53, 88, 71, 0.16);
+  background: rgba(255, 253, 247, 0.72);
+}
+
+.logic-game-selected {
+  margin: 0 0 10px;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.logic-game-answer-form {
+  display: flex;
+  gap: 8px;
+}
+
+.logic-game-answer-form .video-game-input {
+  flex: 1 1 auto;
+}
+
+.logic-game-feedback {
+  min-height: 17px;
+  margin: 10px 0 0;
+  color: #66745e;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.logic-game-feedback--error {
+  color: #9c453e;
+}
+
+.logic-game-feedback--success {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.logic-game-answer-panel > .video-game-button {
+  margin-top: 10px;
+}
+
 .game-load-error {
   margin: 8px 0;
   font-size: 11px;
@@ -2625,6 +2786,36 @@ h1 em {
 
   .who-am-i-game {
     padding: 17px 12px;
+  }
+
+  .logic-game {
+    padding: 17px 12px;
+  }
+
+  .logic-game-board {
+    gap: 4px;
+  }
+
+  .logic-game-cell {
+    min-height: 68px;
+    padding: 5px 3px;
+  }
+
+  .logic-game-cell-clue {
+    font-size: 8px;
+  }
+
+  .logic-game-status {
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .logic-game-answer-form {
+    flex-direction: column;
+  }
+
+  .logic-game-answer-form .video-game-button {
+    width: 100%;
   }
 
   .who-am-i-clue p {
