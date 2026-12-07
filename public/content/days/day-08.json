@@ -1,0 +1,62 @@
+{
+  "title": "Ya vuelvo a usar la ñ, jeje",
+  "pages": [
+    {
+      "paragraphs": [
+        "Muy buenas tardes, amigos y amigas, ya está nuestro gordito de fuera del exilio y por fin vuelve a estar dentro del prefijo +34. Día de carretera y manta, más bien de mini infartitos en el coche de los abuelitos, mientras su hermana la rana no pronunciaba una sola palabra y se dedicaba a ver videos de vestidos del zara, ole tu, hija.",
+        "Día puente del festivo de la Inmaculada, día de poner el árbol, aunque mami zanahoria ya se había adelantado a todas las demás hortalizas, a demostrar quien manda. Pero si hay alguien que sabe lo de poner árboles es el pueblo de Benacazón, que se han quedado sin la grúa por una avería y la parte de arriba del árbol de la plaza principal no se ha podido poner, tenemos un árbol partido, pero muy shuli, parece un playmobil discapacitado." 
+      ],
+      "image": "images/day-08/cla.png",
+      "caption": "Ameisin roudtripp"
+    },
+    {
+      "paragraphs": [
+        "Cuentan noticias ancestrales, que cantos angelicales denotarán la denominación de la salvadora de la humanidad. Hasta la fecha, nuestra zanahoria solo ha sido conmovida con el porculo de una tuna nocturna dirigida por el takeshi gouda de Tomares: 'Adel el Gafa'. Queda claro que de ahí solo puede ir subiendo el nivel.",
+        "Hoy ha sido un día de traslación y transición para nuestra zanahoria, pero que no ha parado a descansar en su aventura contra la bruja 'Polola', pues hoy ha llegado a un pueblo llamado 'Villa pereza', donde se ha cruzado con un monitor de crossfit, con uno que parecía Mateo Herrasti, con una que parecía la del mundo de Rosi y con uno que llevaba el traje de Blas de barrio sésamo, vaya banda."
+      ],
+      "image": "images/day-08/Raj.png",
+      "caption": "El continuo camino de la hortaliza"
+    },
+    {
+      "paragraphs": [
+        "Se acabaron por fin los sinsudores de no saber si te habían pinchado las 4 ruedas aleatoriamente, o si la pancha 'Julieta' había cambiado la clase del seminario/conferencia por la cara; pero si algo vamos a hechar de menos, es a Óscar equivocándose con la talla de su coche y pareciendo, sin exagerar, una albóndiga con acondroplasia, ole tu chava",
+        "Hoy vuelven las cartas por paloma(llamadas) y el oir las respiraciones y ronquidos de nuestra zanahoria y nuestro gordito. La ausencia de cartas por paloma no hace sino aumentar las ganas por que llegue la oportunidad de volver a escuchar sus voces, sus risas y sus historias chulis.(Apuesto a que nuestra zanahoria está envuelta como una cocretilla y enviando el sticker del perro to feliz en las sábanas jiji. Encima nueva de pelitos, uuuuuiiiii, jeje)"
+      ],
+      "image": "images/day-08/per.png",
+      "caption": "Lluvia de albóndigas 3"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-08.js",
+    "title": "Logic Game: conecta las pistas",
+    "description": "Resuelve las 25 casillas del tablero. Cada respuesta correcta descubre una pista que te ayudará con las demás. Tienes tres vidas.",
+    "cells": [
+      { "id": 1, "answer": "Paula Gómez", "acceptedAnswers": [], "clue": "Mi amor que me ha rechazado está en la casilla 21, gafa cabrón. Además, en la tercera fila hay una pareja juntita." },
+      { "id": 2, "answer": "Marina González", "acceptedAnswers": ["Marina"], "clue": "Alguien de la cuarta fila veranea casi en La Antilla y al lado mía hay la pareja de una estrella de ilusión. " },
+      { "id": 3, "answer": "Andrés", "acceptedAnswers": ["Andresito"], "clue": "Mailof no está por aquí por bajita, una pena" },
+      { "id": 4, "answer": "Tito Iván", "acceptedAnswers": ["Ivan"], "clue": "Partidazo del beti ayer" },
+      { "id": 5, "answer": "Nota", "acceptedAnswers": [], "clue": "OLEEE TE QUIEROOOOO" },
+      { "id": 6, "answer": "Carlos de Luis", "acceptedAnswers": ["carlos"], "clue": "En esta columna hay alguien subiendo una foto de la casilla 25 haciendo el gamba." },
+      { "id": 7, "answer": "María Soriano", "acceptedAnswers": ["meris sorian", "maria"], "clue": "Esta columna es de girls y solo los de esta fila se han ido de Erasmus." },
+      { "id": 8, "answer": "León Sobrio", "acceptedAnswers": ["leon"], "clue": "Me tocan las supernenas excepto Pétalo." },
+      { "id": 9, "answer": "María Moreno", "acceptedAnswers": ["Meris moren", "maria"], "clue": "En la primera fila está la pareja de la casilla 19 y en la última columna una se quedó en casa de Rousi en la feria." },
+      { "id": 10, "answer": "Aníbal González", "acceptedAnswers": ["Aníbal"], "clue": "Hay 2 mujeres en la primera fila." },
+      { "id": 11, "answer": "Carlos Pascual", "acceptedAnswers": ["carlos"], "clue": "En la tercera columna alguien fue al Adriano con nuestros protas y en la última columna alguién conoció a Juan Beato." },
+      { "id": 12, "answer": "Claudia Bélgica", "acceptedAnswers": ["Claudia"], "clue": "La casilla de arriba mía tiene un mejor amigo gei y alguien en la cuarta fila chocó el coche de su progenitor." },
+      { "id": 13, "answer": "Eladio Maqueda", "acceptedAnswers": ["ela", "eladio"], "clue": "Los de esta fila veraneamos en La Antilla y en algún sitio de la segunda columna hay una compañera de camarera de barra." },
+      { "id": 14, "answer": "Marta Milla", "acceptedAnswers": ["marta"], "clue": "Al final de esta columna está el marido de alguien que tiene la agenda ocupada hasta 2028." },
+      { "id": 15, "answer": "Marina Maqueda", "acceptedAnswers": ["merin"], "clue": "La última compañera de camarero de barra está en la casilla 25 y hay 2 mujeres en la última fila." },
+      { "id": 16, "answer": "Lucía Gonzalez", "acceptedAnswers": ["lucía"], "clue": "En la cuarta columna hay alguien que comparte caseta de feria con la casilla 25." },
+      { "id": 17, "answer": "Celia", "acceptedAnswers": ["celi"], "clue": "Estoy bastante chill ahora mismo, no se como ayudarte jiji" },
+      { "id": 18, "answer": "Lolo", "acceptedAnswers": ["lolito", "loli", "loul"], "clue": "Al lado mía hay un compi del baloncesto y al otro alguien con un ojo vaguillo." },
+      { "id": 19, "answer": "Jorge Mesa", "acceptedAnswers": ["mesa"], "clue": "En la primera columna hay un intento de tiktoker y ha salido en una noticia." },
+      { "id": 20, "answer": "Sole", "acceptedAnswers": ["claudia", "soledad"], "clue": "Arriba mía hay una viejoven." },
+      { "id": 21, "answer": "Luis Frutos", "acceptedAnswers": ["luis"], "clue": "En la casilla 13 hay un cojonero y en esta columna hay un vasco." },
+      { "id": 22, "answer": "Claudia Lag", "acceptedAnswers": ["clau", "clauu", "claudia"], "clue": "Estoy preparándome para salir de casa, me queda un rato, no tengo pista." },
+      { "id": 23, "answer": "Perico", "acceptedAnswers": ["peric", "petra"], "clue": "En la casilla 4 está el más bético de la familia de la casilla 22, y a su lado la canción de la casilla 18 y 25. Te quiero mucho, guapizima ;)." },
+      { "id": 24, "answer": "Gonzalo", "acceptedAnswers": ["gon"], "clue": "A mi lado está otro jugador de pádel, pero que no le ha ganado a la casilla de mi otro lado." },
+      { "id": 25, "answer": "Rousi Lag", "acceptedAnswers": ["rousi", "rous", "rosi"], "clue": "Vivo pared con pared con alguien en esta fila y mailof está jugando al billar con su amigo, que está arriba suya." }
+    ]
+  }
+}
