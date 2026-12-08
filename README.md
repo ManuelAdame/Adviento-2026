@@ -1,6 +1,6 @@
 # Adviento 2026
 
-Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. Los primeros ocho días incluyen un cuento y un juego distinto.
+Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. Los primeros nueve días incluyen un cuento y un juego distinto.
 
 ## Contenido
 
@@ -16,7 +16,7 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 - Casillas en disposición de mosaico, con orden y tamaños variados.
 - Desbloqueo diario automático y modo de prueba para preparar contenido.
 - Progreso y casillas abiertas guardados en el navegador.
-- Cuentos ilustrados y juegos interactivos para los primeros ocho días.
+- Cuentos ilustrados y juegos interactivos para los primeros nueve días.
 - Diseño adaptable a pantallas pequeñas y grandes.
 - No necesita backend, dependencias ni proceso de compilación.
 
@@ -34,7 +34,8 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │       ├── day-05.json  # Cuento y datos del Wordle del día 5
 │   │       ├── day-06.json  # Cuento y datos de Pointless del día 6
 │   │       ├── day-07.json  # Cuento y datos de ¿Quién soy? del día 7
-│   │       └── day-08.json  # Cuento y datos del Logic Game del día 8
+│   │       ├── day-08.json  # Cuento y datos del Logic Game del día 8
+│   │       └── day-09.json  # Cuento y datos del juego de logos del día 9
 │   ├── games/
 │   │   ├── day-01.js        # Mecánica de los cinco vídeos
 │   │   ├── day-02.js        # Juego de cuadrícula de sílabas
@@ -43,13 +44,17 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │   ├── day-05.js        # Wordle de cinco palabras
 │   │   ├── day-06.js        # Juego Pointless
 │   │   ├── day-07.js        # Juego ¿Quién soy?
-│   │   └── day-08.js        # Logic Game de 5 por 5
+│   │   ├── day-08.js        # Logic Game de 5 por 5
+│   │   └── day-09.js        # Juego de adivinar logos
 │   ├── images/
 │   │   ├── day-02/          # Ilustraciones del cuento del día 2
 │   │   ├── day-04/          # Ilustraciones del cuento del día 4
 │   │   ├── day-05/          # Ilustraciones del cuento del día 5
 │   │   ├── day-07/          # Ilustraciones del cuento del día 7
-│   │   └── day-08/          # Ilustraciones del cuento del día 8
+│   │   ├── day-08/          # Ilustraciones del cuento del día 8
+│   │   └── day-09/
+│   │       ├── game/        # Logos sin letras (logo-01.png a logo-10.png)
+│   │       └── res/         # Imágenes originales (logo-01.png a logo-10.png)
 │   ├── audio/
 │   │   └── day-03/          # Canciones del juego del día 3
 │   ├── videos/
@@ -78,6 +83,7 @@ Cada día se añade solo cuando esté preparado; no hay que crear de antemano ar
 - **Juego del día 6:** edita las cinco preguntas y sus respuestas en `public/content/days/day-06.json`, dentro de `game.questions`. Cada respuesta tiene una puntuación entre 0 y 100; deja exactamente una respuesta con `points: 0` en cada pregunta. La persona escribe su respuesta: si coincide con una válida, se revelan todas las respuestas y sus puntos; si no, puede intentarlo de nuevo sin sumar puntos. Al final se muestra el total acumulado. La lógica está en `public/games/day-06.js`.
 - **Juego del día 7:** edita los cinco personajes en `public/content/days/day-07.json`, dentro de `game.characters`. Para cada uno, completa `answer`, añade formas alternativas válidas en `acceptedAnswers` si las necesitas y sustituye los cinco textos de ejemplo en `clues`. Resolver con la primera pista da 5 puntos; cada pista posterior reduce el premio en un punto. Una respuesta incorrecta o pasar muestra la siguiente pista; si se falla o se pasa la quinta, la respuesta se revela y esa ronda suma 0. La comparación ignora mayúsculas y tildes. La lógica está en `public/games/day-07.js`.
 - **Juego del día 8:** completa las 25 entradas de `game.cells` en `public/content/days/day-08.json`; cada una tiene `answer` y `clue`, y puede incluir `acceptedAnswers` para sinónimos. La casilla 1 empieza resuelta y muestra su pista. La persona elige otra casilla y escribe su respuesta: si acierta, descubre esa pista; si falla, pierde una de las tres vidas. Al quedarse sin vidas, puede reiniciar la partida y la casilla 1 permanece resuelta. Se ignoran mayúsculas y tildes. La lógica está en `public/games/day-08.js`.
+- **Juego del día 9:** añade los diez logos sin letras en `public/images/day-09/game/` y sus originales en `public/images/day-09/res/`, con nombres `logo-01.png` hasta `logo-10.png`. En `public/content/days/day-09.json`, completa `answer` y, si quieres admitir sinónimos, añade alternativas en `acceptedAnswers` para cada elemento de `game.logos`. Se muestra un solo logo cada vez. Tras escribir una respuesta, acertada o no, se revela su imagen original y se puede avanzar al siguiente; al final se muestra el total de aciertos. Se ignoran mayúsculas y tildes. La lógica está en `public/games/day-09.js`.
 - **Diseño compartido del libro o del calendario:** edita `public/styles.css`; el HTML común está en `public/index.html`.
 
 Cada día se carga automáticamente desde `public/content/days/day-XX.json`; no hace falta añadirlo a `index.html` ni a la lista de días de `public/script.js`. Copia el formato de un JSON existente para el cuento y configura en él el juego y su módulo (`public/games/day-XX.js`). El día 2 ya usa la cuadrícula de sílabas como ejemplo. Los días sin archivo de contenido muestran el aviso de “próximamente” y no suman progreso al abrirlos.
