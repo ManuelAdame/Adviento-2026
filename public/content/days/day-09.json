@@ -1,0 +1,47 @@
+{
+  "title": "Ya huele a crisma",
+  "pages": [
+    {
+      "paragraphs": [
+        "La vida es una lenteja, o la tomas o se te caen las cejas, como espero que se le caigan a los guisantes pasaos que estuvieron ayer cantando coplas hasta las 4 de la mañana al lado de la casa de nuestro gordito, jopetinas. Tal aglomeración de tumultos ha provocado una parálisis temporal del sueño a nuestro gordito que le ha permitido conmoverse por los mini ronquidos de su zanahoria, que mona.",
+        "Día de vuelta del puente para los españoles desplazados, día de atascos y de noticias sobre retenciones en carreteras de Madrid, que ya ves tú lo que le importa a un chavalín de Villanueva del Ariscal mismamente. Vaya tela. Sin embargo, no todo es malo, pues por fin nuestro gordito ha puesto su árbol, oleeeee, en vd no, se ha quedado dormido por la mañana y luego a estuddiar, jopetinas otra vez." 
+      ],
+      "image": "images/day-09/bras.png",
+      "caption": "Roberto Brasero time"
+    },
+    {
+      "paragraphs": [
+        "Como anunciábamos ayer, cantos angelicales denominarían a la salvadora de la humanidad, y tenemos avances, pues nuestra zanahoria ha subido el nivel, OLEEEEE, ahora es acompañada por los retumbes del afilaor, que no contento con demostrar su valía, volvió para seguir apaciguando y amenizando el estudio de nuestra zanahoria, que afortunada!!",
+        "Nuevo pasaje de las aventuras de nuestra zanahoria, cada vez más cerca de llegar al castillo de la bruja mala 'Tolola'. Hoy, se le ha avistado cerca del área de los 3 estados, junto con un ornitorrinco con sombrero y un señor en bata con más chepa que el Nane. Según cuentan transehúntes, iban discutiendo algo sobre una playa en un jardín y Alvin y las ardillas en unos leggings, lo más normal vaya."
+      ],
+      "image": "images/day-09/dr.png",
+      "caption": "La agente J"
+    },
+    {
+      "paragraphs": [
+        "Cada vez estamos más metidos de lleno en la época de nuestra zanahoria de llevar bufanda y andar de brazos cruzados mientras está temblando, todo ello concluyendo en indicios de hipotermia cuando las manos frías de nuestro gordito le tocan la piel. Igualmente, nada de esto importaría si lleva los pies calentitos, el único problema es que seguramente se ponga unas convers rotas o unas zapatillas blanditas y se cal3 hasta el tobillo; por estas cosas queremos a nuestra prota :)). ",
+        "Día 9 de diciembre, no queda nada para el tan marcado en el candelario día 18, día de vacaciones y relax, pero mientras tanto, el camino de nuestra guerrera sigue dando y dando aventuras. Además, se rumorea que ayer le estalló una neurona por una actividad interactiva que le pilló con las defensas bajas, pero nuestra valiente guerrera se llama así por algo. Ole ahí la reina, god bless mai rous!"
+      ],
+      "image": "images/day-09/image.png",
+      "caption": "Ta Helao"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-09.js",
+    "title": "¿Reconoces estos logos?",
+    "description": "Adivina qué marca se esconde detrás de cada logo. Tras responder, acertada o no, se revelará su imagen original y podrás pasar al siguiente.",
+    "logos": [
+      { "id": 1, "image": "images/day-09/game/sus.png", "revealImage": "images/day-09/res/01.png", "answer": "He Sushi", "acceptedAnswers": ["sushi", "sushi he", "sushi carrefour"] },
+      { "id": 2, "image": "images/day-09/game/02.png", "revealImage": "images/day-09/res/02.png", "answer": "Aquarina", "acceptedAnswers": ["Pizzeria juan", "aquarina pizzeria"] },
+      { "id": 3, "image": "images/day-09/game/03.png", "revealImage": "images/day-09/res/03.png", "answer": "Metro Sevilla", "acceptedAnswers": ["metro", "sevilla metro", "metro junta"] },
+      { "id": 4, "image": "images/day-09/game/04.png", "revealImage": "images/day-09/res/04.png", "answer": "Ocean Sushi", "acceptedAnswers": ["ocean", "sushi ocean"] },
+      { "id": 5, "image": "images/day-09/game/05.png", "revealImage": "images/day-09/res/05.png", "answer": "Poyola", "acceptedAnswers": ["loyola", "loyola sevilla", "tolola", "poiola", "polola"] },
+      { "id": 6, "image": "images/day-09/game/06.jpg", "revealImage": "images/day-09/res/06.png", "answer": "Victoria secret", "acceptedAnswers": [] },
+      { "id": 7, "image": "images/day-09/game/07.png", "revealImage": "images/day-09/res/07.png", "answer": "Mininook", "acceptedAnswers": ["Boutique nook", "tienda tendo y nendo", "tienda nendo y tendo", "tendo y nendo", "nendo y tendo"] },
+      { "id": 8, "image": "images/day-09/game/08.png", "revealImage": "images/day-09/res/08.png", "answer": "Hogwarts", "acceptedAnswers": ["hogwart", "hoguart", "hogwart's"] },
+      { "id": 9, "image": "images/day-09/game/09.png", "revealImage": "images/day-09/res/09.png", "answer": "Elephant rooms", "acceptedAnswers": ["elephant"] },
+      { "id": 10, "image": "images/day-09/game/10.png", "revealImage": "images/day-09/res/10.png", "answer": "Hospital San Juan de Dios", "acceptedAnswers": ["san juan de dios", "san juan", "hospital san juan"] }
+    ]
+  }
+}
