@@ -2689,6 +2689,145 @@ h1 em {
   text-align: center;
 }
 
+.exact-game {
+  padding: 20px;
+  border: 1px solid rgba(53, 88, 71, 0.18);
+  background: rgba(251, 248, 240, 0.92);
+  text-align: center;
+}
+
+.exact-game-header {
+  margin-bottom: 18px;
+}
+
+.exact-game-title {
+  margin: 0;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.exact-game-description {
+  max-width: 560px;
+  margin: 6px auto 0;
+  color: #747a70;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.exact-game-progress {
+  margin: 14px 0 0;
+  color: var(--red);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+.exact-game-setup {
+  max-width: 560px;
+  margin: 14px auto;
+  padding: 13px;
+  border: 1px solid rgba(156, 69, 62, 0.2);
+  color: #82504a;
+  background: rgba(156, 69, 62, 0.05);
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.exact-game-question {
+  max-width: 600px;
+  margin: 20px auto 10px;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 21px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.exact-game-target {
+  margin: 0 0 16px;
+  color: var(--red);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.exact-game-answer-form {
+  display: flex;
+  width: min(100%, 520px);
+  gap: 8px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.exact-game-answer-form .video-game-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  color: #747a70;
+  font-size: 10px;
+}
+
+.exact-game-answer-form .video-game-input {
+  display: block;
+  margin-top: 5px;
+}
+
+.exact-game-answer-form > .video-game-button {
+  align-self: end;
+}
+
+.exact-game-feedback {
+  max-width: 560px;
+  min-height: 20px;
+  margin: 15px auto 10px;
+  color: #66745e;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.exact-game-feedback--error {
+  color: #9c453e;
+}
+
+.exact-game-feedback--success {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.exact-game-feedback--points {
+  color: #8c7132;
+  font-weight: 700;
+}
+
+.exact-game-score {
+  margin: 14px 0;
+  color: var(--green);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.exact-game-final-score {
+  margin: 14px 0 18px;
+  color: var(--green);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.exact-game-summary {
+  display: grid;
+  width: min(100%, 500px);
+  gap: 8px;
+  margin: 0 auto;
+  padding-left: 24px;
+  color: var(--ink);
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: left;
+}
+
 .game-load-error {
   margin: 8px 0;
   font-size: 11px;
@@ -2949,6 +3088,23 @@ h1 em {
 
   .logo-game-answer-form .video-game-button {
     width: 100%;
+  }
+
+  .exact-game {
+    padding: 17px 12px;
+  }
+
+  .exact-game-answer-form {
+    flex-direction: column;
+  }
+
+  .exact-game-answer-form > .video-game-button {
+    align-self: stretch;
+    width: 100%;
+  }
+
+  .exact-game-question {
+    font-size: 19px;
   }
 
   .logic-game-board {

@@ -1,0 +1,42 @@
+{
+  "title": "",
+  "pages": [
+    {
+      "paragraphs": [
+        "Aquí estamos de nuevo, vivitos y coleando, pese a que nuestro gordito haya querido sabotear el sistema y provocar un apagón, pero gracias a la fortaleza mental de nuestra zanahoria y su apoyo incondicional a nuestro gordito, sigue vivo el candelario. ",
+        "Día de Betis, día de carreteras paralizadas porque juega Bellerín, día del pajarito del vecino callaito, que no vea mi colega como larga. No todo es malo, pues hemos confirmado que poquito a poco nuestra zanahoria va restaurando el tejido plásmico de la neurona estallada hace un par de días, de hecho, ha solicitado el alta voluntaria para dormir en casa con su sábana de pelitos." 
+      ],
+      "image": "images/day-10/adb.png",
+      "caption": "Un bedito cadiño"
+    },
+    {
+      "paragraphs": [
+        "Hoy nuestra zanahoria, en su aventura para derrotar a la bruja mala 'Crayola', se ha encontrado con un súbdito de la brujilla, una sarcástica serpiente llamada 'Airini'. No ha sido una batalla fácil, pero desde luego que no ha temblado en el tipo test, mejor perder que no intentarlo. Deberían enseñar este acto en todas las escuelas del distrito, increíble.",
+        "Nuestro corresponsal José Ángel Abad nos adelanta que hoy se han podido ver las caras nuestra zanahoria y nuestro gordito gracias a una nueva tecnología llamada 'llamada', donde se han tratado temas de prioridad nacional, como qué era la olla del logo de 'Aquarina' o si el hospital San Juan de Dios tenía esa cruz arriba. Sin duda, estamos ante una de las reuniones del G7 que pueden cambiar el curso de la historia moderna."
+      ],
+      "image": "images/day-10/pat.png",
+      "caption": "Prioridad nacional"
+    },
+    {
+      "paragraphs": [
+        "Ya vienen los Reyes Magos, y hoy hemos sabido, que este año los Reyes no cometeran los actos fatídicos de años anteriores, enseñando sus pistolitas a los transehúntes de un barrio tranquilo de Sevilla y haciendo apología al tabaco. Vaya piti se fumó el tito Balti. Pero esa es la magia de la navidad, fomentar que todos somos iguales y tenemos defectos, pero siempre habrá un rey mago que se solidarice con cualquier grupo social, incluídos yonquis e indigentes. ",
+        "Han pasado 10 días de Diciembre, lo que hace que hoy estemos a 10 de diciembre, ni más ni menos, o como diría Rosario Flores: 'Ni más ni menos, ni más ni menos'. Sin darnos cuenta, nuestra zanahoria ya ha avanzado gran cantidad en su aventura, da miedo recordar lo que ya ha pasado, pero, en cambio, mirar hacia delante debe dar esa sensación de ganas y furor por que acabe. Esto significaría, que, por fin, nuestra zanahoria pueda dormir sus siestas en la raja del sofá, siempre boca arriba y roncando como una nutria.(en vd no, era por exagerar, jiji)"
+      ],
+      "image": "images/day-10/oso.png",
+      "caption": "Ta Helao"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-10.js",
+    "title": "El exacto, pero no el de Cifras y Letras",
+    "description": "Responde a cinco preguntas sobre listas ordenadas. Cuanto más cerca estés de la posición exacta, menos puntos sumas. ¡El objetivo es acabar con la puntuación más baja!",
+    "questions": [
+      { "question": "Cuál es el 15º bar/restaurante de Tomares con mejor valoración en Google Maps?", "targetPosition": 15, "items": ["La Nuestra Abacería", "El Tenedor del Mono", "Yours Burger & Tacos", "Avareo", "Selva Negra Tapas", "Delacruz", "Tekila Tomares", "Restaurante Kaori", "La Pejiguera Smash Tomares", "Casa Alta", "Casa Esteban", "Restaurante Jaramillo", "La Grama", "Mesón Casa Eugenio", "Tomaré Tapas", "La Tasca del Asador", "Puerto Tomares", "Bar Tipitín", "Asador de Tomares", "Restaurante La Tapería de Kino", "tasQuero Tomares", "Bar La Caponata", "El Rincón de Tomares", "La Toscana", "Fusion Restaurante & Tapas", "La Mafia se sienta a la mesa", "Cafetería-Bar Al Andalus", "Bodega La Esquinita", "Bar El Pitu", "Cervecería La Calita"] },
+      { "question": "Cuál es el 19º nombre más común en Sevilla(juntando hombres y mujeres)?", "targetPosition": 19, "items": ["Manuel", "Antonio", "María del Carmen", "José", "María", "Carmen", "Francisco", "Francisco Javier", "Rafael", "José Manuel", "José Antonio", "Juan", "María Dolores", "Alejandro", "Ana", "María José", "David", "Isabel", "Carlos", "Dolores", "Daniel", "Laura", "Jesús", "Rocío", "Miguel Ángel", "Ana María", "María Ángeles", "Javier", "Josefa", "Cristina"] },
+      { "question": "Cuál es el 22º destino(ciudad) más frecuente desde el aeropuerto de Sevilla?", "targetPosition": 22, "items": ["Barcelona", "Madrid", "París", "Palma de Mallorca", "Tenerife", "Las Palmas de Gran Canaria", "Londres", "Roma", "Valencia", "Bilbao", "Milán", "Ámsterdam", "Santiago de Compostela", "Lisboa", "Bruselas", "Ibiza", "Lanzarote", "Dublín", "Asturias", "Fráncfort", "Fuerteventura", "Marrakech", "Casablanca", "Bolonia", "Oporto", "Venecia", "Eindhoven", "Santander", "Almería", "Ginebra"] },
+      { "question": "Cuál es el 6º ángel de Victoria Secret con más apariciones en el desfile?", "targetPosition": 6, "items": ["Adriana Lima", "Alessandra Ambrosio", "Candice Swanepoel", "Behati Prinsloo", "Izabel Goulart", "Heidi Klum", "Doutzen Kroes", "Lily Aldridge", "Tyra Banks", "Jasmine Tookes", "Elsa Hosk", "Karolína Kurková", "Lindsay Ellingson", "Lais Ribeiro", "Gisele Bündchen", "Josephine Skriver", "Selita Ebanks", "Grace Elizabeth", "Erin Heatherton", "Taylor Hill", "Martha Hunt", "Rosie Huntington-Whiteley", "Miranda Kerr", "Stella Maxwell", "Sara Sampaio", "Stephanie Seymour", "Karlie Kloss", "Karen Mulder", "Barbara Palvin", "Romee Strijd"] },
+      { "question": "Cuál es la 20º serie más vista en Prime Video en 2026?", "targetPosition": 20, "items": ["El señor de los anillos: Los anillos de poder", "Off Campus", "Reacher", "The Boys", "Fallout", "Blade Runner 2099", "Sterling Point", "Carrie", "The Chosen", "El joven Sherlock", "Spider-Noir", "Invencible", "Neagley", "Cross", "El infiltrado", "La lista terminal", "Campus Drivers", "Cómplices hasta el final", "Panchayat", "Maxton Hall", "El verano en que me enamoré", "La granja de Clarkson", "La casa de los espíritus", "El robo", "56 Days", "Batman: El cruzado enmascarado", "La leyenda de Vox Machina", "De viaje con los Derbez", "Mirzapur", "Yo soy Betty, la fea"] }
+    ]
+  }
+}
