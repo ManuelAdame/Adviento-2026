@@ -1,0 +1,67 @@
+{
+  "title": "Zzzzz",
+  "pages": [
+    {
+      "paragraphs": [
+        "Miiil y una noshe tu y yooooo. Ole ahí como la ha cantado la zanahoria. Deberían crear un Got Talent 'Sevilla' para poder descubrir talento oculto del cante, como lo es nuestra zanahoria. De jurado, se rumoreó una vez que querían contar con la Ruth, con Antonio Pinto y con Toñi Moreno, un trío que le hubiera dado muy poca vidilla la vd.",
+        "Cabe destacar las últimas declaraciones de la Ruth donde agradecía el cariño de sus seguidores por el éxito de sus vídeos, que tenían pocos 'me gusta' pero muchos compartidos(la pobre no capta muy bien el mensaje). El programa podría retransmitirse los domingos a la 1 de la tarde, para hacer hueco entre los toros y ya las noticias del día, franja horaria liderada exclusivamente por la tercera edad." 
+      ],
+      "image": "images/day-12/rut.png",
+      "caption": "Tu sí que vales"
+    },
+    {
+      "paragraphs": [
+        "FIESTA, capatasi capatasi cata FIESTA!!, lo que debe sonar en la cabeza de nuestra zanahoria al superar con éxito rotundo a Pili, la secuaz de la bruja 'Lola'. Sí, CON ÉXITO ROTUNDO. No hay nada que pare a nuestra zanahoria en su aventura y ahora tendrá un trayecto de varios días hasta alcanzar la última prueba definitiva, un camino no apto para cardíacos, pero sí para no cardíacos. Avisados quedan.",
+        "Tras luchar contra la secuaz Pili, se ha avistado a nuestra zanahoria entrando a la tienda 'Colchones Lo Monaco'. Según cuentan fuentes internas, podríamos estar hablando de que nuestra prota ha conseguido por fin dormir una siesta en condiciones. No hablamos de un descanso, sino una parada obligatoria para coger más impulso; más impulso hacia otra parada obligatoria lo antes posible, jiji."
+      ],
+      "image": "images/day-12/rou.png",
+      "caption": "Eslip taigt"
+    },
+    {
+      "paragraphs": [
+        "Hermanos y hermanas, hoy estamos aquí reunidos para ofrecer a 'Papa Dios' unas humildes ofrendas para que nos adelante un poquillo este mes de Diciembre hasta el día 18. No obstante, no hay que olvidarse del camino, pues hoy, día 12, se podrán ver nuestros protas por fin, y degustar cualquier manjar que se les antoje, muy probablemente tratándose de arro y zarmon, el junte de la felicidad.",
+        "Coooorasooon latiiino, de sangre caliente pegado a tu pieel, turutu turu. URGENTE URGENTE, un pajarito nos ha comentado que para haber superado con éxito los 3 últimos juegos, nuestra zanahoria usó el comodín de la llamada, MAIGOT, aunque le sirvió de poco, porque nuestro gordito, al otro lado de la llamada, estaba un poco sosillo con las ayudas. Vaya tela Maüe, jiji."
+      ],
+      "image": "images/day-12/fale.png",
+      "caption": "Notisia de urtima hora"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-12.js",
+    "title": "Conecta los 5",
+    "description": "Mira la imagen, elige uno de los cinco números y encuentra qué relación tiene con ella.",
+    "puzzles": [
+      {
+        "image": "images/day-12/game/01.png",
+        "items": [
+          { "id": 1, "number": "39", "answer": "Edad", "acceptedAnswers": ["años"] },
+          { "id": 2, "number": "185", "answer": "Seguidores en Instagram", "acceptedAnswers": ["seguidores", "seguidores en insta", "instagram", "insta"] },
+          { "id": 3, "number": "9", "answer": "Años en el Colegio Europa", "acceptedAnswers": ["años en el colegio", "años trabajando en el colegio", "años en el colegio", "años trabajando en el colegio europa"] },
+          { "id": 4, "number": "1", "answer": "Hijo", "acceptedAnswers": ["hija", "niño", "niña"] },
+          { "id": 5, "number": "98", "answer": "Publicaciones en Instagram", "acceptedAnswers": ["publicaciones en insta", "fotos en insta", "fotos en instagram", "publicaciones", "fotos"] }
+        ]
+      },
+      {
+        "image": "images/day-12/game/02.png",
+        "items": [
+          { "id": 1, "number": "110", "answer": "Número caseta", "acceptedAnswers": ["caseta de la feria", "caseta feria", "caseta"] },
+          { "id": 2, "number": "19", "answer": "Número camiseta Tomares", "acceptedAnswers": ["número camiseta", "dorsal", "camiseta", "equipación"] },
+          { "id": 3, "number": "22", "answer": "Edad", "acceptedAnswers": ["años"] },
+          { "id": 4, "number": "2", "answer": "Hermanos", "acceptedAnswers": [] },
+          { "id": 5, "number": "823", "answer": "Seguidos en Instagram", "acceptedAnswers": ["seguidos", "seguidos insta", "seguidos instagram", "seguidos en insta"] }
+        ]
+      },
+      {
+        "image": "images/day-12/game/03.png",
+        "items": [
+          { "id": 1, "number": "1", "answer": "Grammy", "acceptedAnswers": ["Número de grammys"] },
+          { "id": 2, "number": "7", "answer": "Álbumes", "acceptedAnswers": ["Número de álbumes", "álbumes sacados"] },
+          { "id": 3, "number": "32", "answer": "Edad", "acceptedAnswers": ["Años"] },
+          { "id": 4, "number": "2020", "answer": "Año de su primer álbum", "acceptedAnswers": ["año album", "año primer album", "año del primer album"] },
+          { "id": 5, "number": "2", "answer": "Hijos", "acceptedAnswers": ["niños", "niñas", "hijas"] }
+        ]
+      }
+    ]
+  }
+}

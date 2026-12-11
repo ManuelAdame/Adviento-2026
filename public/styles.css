@@ -2551,6 +2551,280 @@ h1 em {
   margin-top: 10px;
 }
 
+.connect-five-game {
+  padding: 20px;
+  border: 1px solid rgba(53, 88, 71, 0.18);
+  background: rgba(251, 248, 240, 0.92);
+  text-align: center;
+}
+
+.connect-five-header {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.connect-five-title {
+  margin: 0;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.connect-five-description {
+  max-width: 560px;
+  margin: 6px auto 0;
+  color: #747a70;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.connect-five-progress {
+  margin: 14px 0 0;
+  color: var(--red);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.connect-five-palito-control {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.connect-five-palito-count {
+  color: #747a70;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.connect-five-palito-button {
+  padding: 5px 9px;
+  border: 1px solid rgba(156, 69, 62, 0.28);
+  border-radius: 2px;
+  color: #82504a;
+  background: rgba(156, 69, 62, 0.05);
+  font: inherit;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.connect-five-palito-button:hover {
+  border-color: var(--red);
+  background: rgba(156, 69, 62, 0.1);
+}
+
+.connect-five-palito-button:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.connect-five-setup {
+  max-width: 560px;
+  margin: 14px auto;
+  padding: 13px;
+  border: 1px solid rgba(156, 69, 62, 0.2);
+  color: #82504a;
+  background: rgba(156, 69, 62, 0.05);
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.connect-five-board {
+  position: relative;
+  width: min(100%, 560px);
+  min-height: 350px;
+  margin: 0 auto;
+}
+
+.connect-five-image-frame {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  display: grid;
+  width: 58%;
+  height: 74%;
+  place-items: center;
+  overflow: hidden;
+  transform: translate(-50%, -50%);
+  border: 1px solid rgba(53, 88, 71, 0.2);
+  background: rgba(255, 253, 247, 0.9);
+}
+
+.connect-five-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.connect-five-image[hidden],
+.connect-five-image-fallback[hidden] {
+  display: none;
+}
+
+.connect-five-image-fallback {
+  margin: 0;
+  padding: 12px;
+  color: #747a70;
+  font-size: 10px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.connect-five-number {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  width: 76px;
+  min-height: 58px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  padding: 6px;
+  border: 1px solid rgba(53, 88, 71, 0.3);
+  border-radius: 50%;
+  color: var(--green-dark);
+  background: rgba(255, 253, 247, 0.97);
+  cursor: pointer;
+  transition: background 150ms ease, border-color 150ms ease, transform 150ms ease;
+}
+
+.connect-five-number:hover:not(:disabled),
+.connect-five-number--selected {
+  border-color: var(--green);
+  background: rgba(220, 232, 216, 0.98);
+  transform: scale(1.05);
+}
+
+.connect-five-number:disabled {
+  cursor: default;
+}
+
+.connect-five-number--1 {
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.connect-five-number--1:hover:not(:disabled),
+.connect-five-number--1.connect-five-number--selected {
+  transform: translateX(-50%) scale(1.05);
+}
+
+.connect-five-number--2 {
+  top: 22%;
+  right: 2%;
+}
+
+.connect-five-number--3 {
+  right: 10%;
+  bottom: 1%;
+}
+
+.connect-five-number--4 {
+  bottom: 1%;
+  left: 10%;
+}
+
+.connect-five-number--5 {
+  top: 22%;
+  left: 2%;
+}
+
+.connect-five-number-label {
+  color: var(--red);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.1;
+  overflow-wrap: anywhere;
+}
+
+.connect-five-answer-reveal {
+  max-width: 100%;
+  color: var(--green);
+  font-size: 8px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.connect-five-number--solved {
+  border-color: var(--green);
+  background: rgba(220, 232, 216, 0.98);
+}
+
+.connect-five-number--revealed {
+  border-color: #9c453e;
+  background: rgba(255, 239, 230, 0.98);
+}
+
+.connect-five-answer-panel {
+  width: min(100%, 470px);
+  margin: 12px auto 0;
+  padding: 14px;
+  border: 1px solid rgba(53, 88, 71, 0.16);
+  background: rgba(255, 253, 247, 0.72);
+}
+
+.connect-five-selected {
+  margin: 0 0 10px;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.connect-five-answer-form {
+  display: flex;
+  gap: 8px;
+}
+
+.connect-five-answer-form .video-game-input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.connect-five-feedback {
+  min-height: 17px;
+  margin: 10px 0 0;
+  color: #66745e;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.connect-five-feedback--error {
+  color: #9c453e;
+}
+
+.connect-five-feedback--success {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.connect-five-completion {
+  padding: 24px 12px;
+  color: var(--green);
+  text-align: center;
+}
+
+.connect-five-completion .connect-five-palito-control {
+  position: static;
+  justify-content: center;
+  margin: 16px auto 0;
+}
+
+.connect-five-final-score {
+  margin: 10px 0 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 18px;
+}
+
 .logo-game {
   padding: 20px;
   border: 1px solid rgba(53, 88, 71, 0.18);
@@ -3256,6 +3530,60 @@ h1 em {
 
   .logic-game {
     padding: 17px 12px;
+  }
+
+  .connect-five-game {
+    padding: 17px 12px;
+  }
+
+  .connect-five-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .connect-five-header .connect-five-palito-control {
+    position: static;
+    align-self: flex-end;
+    order: 2;
+    margin-top: 8px;
+  }
+
+  .connect-five-board {
+    min-height: 290px;
+  }
+
+  .connect-five-image-frame {
+    width: 58%;
+    height: 68%;
+  }
+
+  .connect-five-number {
+    width: 62px;
+    min-height: 50px;
+    padding: 5px;
+  }
+
+  .connect-five-number--2,
+  .connect-five-number--5 {
+    top: 20%;
+  }
+
+  .connect-five-number--3,
+  .connect-five-number--4 {
+    bottom: 1%;
+  }
+
+  .connect-five-number-label {
+    font-size: 14px;
+  }
+
+  .connect-five-answer-form {
+    flex-direction: column;
+  }
+
+  .connect-five-answer-form .video-game-button {
+    width: 100%;
   }
 
   .logo-game {

@@ -1,6 +1,6 @@
 # Adviento 2026
 
-Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. Los primeros once días incluyen un cuento y un juego distinto.
+Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. Los primeros doce días incluyen un cuento y un juego distinto.
 
 ## Contenido
 
@@ -16,7 +16,7 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 - Casillas en disposición de mosaico, con orden y tamaños variados.
 - Desbloqueo diario automático y modo de prueba para preparar contenido.
 - Progreso y casillas abiertas guardados en el navegador.
-- Cuentos ilustrados y juegos interactivos para los primeros once días.
+- Cuentos ilustrados y juegos interactivos para los primeros doce días.
 - Diseño adaptable a pantallas pequeñas y grandes.
 - No necesita backend, dependencias ni proceso de compilación.
 
@@ -37,7 +37,8 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │       ├── day-08.json  # Cuento y datos del Logic Game del día 8
 │   │       ├── day-09.json  # Cuento y datos del juego de logos del día 9
 │   │       ├── day-10.json  # Cuento y datos de El exacto
-│   │       └── day-11.json  # Cuento y datos de Higher or Lower
+│   │       ├── day-11.json  # Cuento y datos de Higher or Lower
+│   │       └── day-12.json  # Cuento y datos de Conecta los 5
 │   ├── games/
 │   │   ├── day-01.js        # Mecánica de los cinco vídeos
 │   │   ├── day-02.js        # Juego de cuadrícula de sílabas
@@ -49,7 +50,8 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │   ├── day-08.js        # Logic Game de 5 por 5
 │   │   ├── day-09.js        # Juego de adivinar logos
 │   │   ├── day-10.js        # Juego El exacto
-│   │   └── day-11.js        # Juego Higher or Lower
+│   │   ├── day-11.js        # Juego Higher or Lower
+│   │   └── day-12.js        # Juego Conecta los 5
 │   ├── images/
 │   │   ├── day-02/          # Ilustraciones del cuento del día 2
 │   │   ├── day-04/          # Ilustraciones del cuento del día 4
@@ -57,10 +59,12 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │   ├── day-07/          # Ilustraciones del cuento del día 7
 │   │   ├── day-08/          # Ilustraciones del cuento del día 8
 │   │   ├── day-09/
-│   │       │   ├── game/        # Logos sin letras (logo-01.png a logo-10.png)
-│   │       │   └── res/         # Imágenes originales (logo-01.png a logo-10.png)
-│   │   └── day-11/
-│   │           └── game/        # Fondos de las 20 opciones de Higher or Lower
+│   │   │   ├── game/        # Logos sin letras (logo-01.png a logo-10.png)
+│   │   │   └── res/         # Imágenes originales (logo-01.png a logo-10.png)
+│   │   ├── day-11/
+│   │   │   └── game/        # Fondos de las 20 opciones de Higher or Lower
+│   │       └── day-12/
+│   │       └── game/        # Las tres imágenes de Conecta los 5
 │   ├── audio/
 │   │   └── day-03/          # Canciones del juego del día 3
 │   ├── videos/
@@ -92,6 +96,7 @@ Cada día se añade solo cuando esté preparado; no hay que crear de antemano ar
 - **Juego del día 9:** añade los diez logos sin letras en `public/images/day-09/game/` y sus originales en `public/images/day-09/res/`, con nombres `logo-01.png` hasta `logo-10.png`. En `public/content/days/day-09.json`, completa `answer` y, si quieres admitir sinónimos, añade alternativas en `acceptedAnswers` para cada elemento de `game.logos`. Se muestra un solo logo cada vez. Tras escribir una respuesta, acertada o no, se revela su imagen original y se puede avanzar al siguiente; al final se muestra el total de aciertos. Se ignoran mayúsculas y tildes. La lógica está en `public/games/day-09.js`.
 - **Juego del día 10, El exacto:** edita las cinco preguntas en `public/content/days/day-10.json`. Cada pregunta lleva el enunciado, la posición que se debe adivinar (`targetPosition`, empezando desde 1) y una lista `items` ordenada desde la posición 1. Añade entre 20 y 30 elementos como texto sencillo, por ejemplo `"Nombre"`, o como objetos con variantes: `{ "answer": "Nombre", "acceptedAnswers": ["Variante"] }`. Una respuesta de la lista suma la distancia absoluta entre su posición y la posición objetivo; una respuesta fuera de la lista suma 30. El objetivo es obtener la puntuación total más baja. Se ignoran mayúsculas, tildes y diferencias de puntuación. La lógica está en `public/games/day-10.js`.
 - **Juego del día 11, Higher or Lower:** en `public/content/days/day-11.json`, completa los 20 objetos de `options` con `text`, `value` e `image`; `question` es opcional, porque cada opción ya puede describir su propio dato. Coloca las fotos en `public/images/day-11/game/` o cambia la ruta `image` de cada opción para usar otros nombres o formatos. La primera comparación enfrenta las opciones 1 y 2; después la opción de la derecha pasa a ser la referencia y entra una nueva. Se elige si la segunda opción tiene un valor más alto o más bajo y se revela el valor de ambas. Al final se muestra el total de aciertos. La lógica está en `public/games/day-11.js`.
+- **Juego del día 12, Conecta los 5:** en `public/content/days/day-12.json`, configura tres objetos en `game.puzzles`. Cada uno tiene una imagen y cinco elementos en `items`; edita el número, la respuesta y, opcionalmente, sus variantes en `acceptedAnswers`. Añade las imágenes como `01.png`, `02.png` y `03.png` dentro de `public/images/day-12/game/`, o actualiza cada ruta `image`. Se muestra una imagen cada vez: se selecciona un número y se escribe la relación; las respuestas ignoran mayúsculas, tildes y espacios repetidos. Cada imagen tiene tres vidas. Si se agotan, se revelan las respuestas pendientes y se pasa a la siguiente; si se resuelven los cinco números, también se puede avanzar. El botón **Palito** suma un palito cada vez que se pulsa, incluso en la pantalla final, donde se muestra junto a los aciertos. La lógica está en `public/games/day-12.js`.
 - **Diseño compartido del libro o del calendario:** edita `public/styles.css`; el HTML común está en `public/index.html`.
 
 Cada día se carga automáticamente desde `public/content/days/day-XX.json`; no hace falta añadirlo a `index.html` ni a la lista de días de `public/script.js`. Copia el formato de un JSON existente para el cuento y configura en él el juego y su módulo (`public/games/day-XX.js`). El día 2 ya usa la cuadrícula de sílabas como ejemplo. Los días sin archivo de contenido muestran el aviso de “próximamente” y no suman progreso al abrirlos.
