@@ -1,0 +1,58 @@
+{
+  "title": "Pili, Mili y Trini",
+  "pages": [
+    {
+      "paragraphs": [
+        "Eran 1, 2 y 3, los famosos mosqueperros, los cuales se manifiestan como versiones humanas de serpientes arrogantes bajo el mandato de la bruja 'Lochota'. Dos de ellos ya han sido abatidos(Julieta y Helen) pero Pili, ay Pili, Pili sigue todavía vivita, a falta de que nuestra queridísima zanahoria aventurera le restrigue el examencito en la cara mientras se descojona porque por fin podrá dormir su siestecita tan deseada.",
+        "Nuestra corresponsal Claudia Lag nos trae información relevante: 'Pues sí compañero, he podido extraer de fuentes internas que nuestra zanahoria no ha descansado ni 3 horas en su aventura, muchos creen que está intentando cobrar una nómina de horas extra con plus por nocturnidad, pero viene a ser porque estaba entrenando su herramienta principal(el cerebelo izquierdo) para la tan experado lucha contra Pili, devolvemos la conexión.'" 
+      ],
+      "image": "images/day-11/tot.png",
+      "caption": "Pili pon"
+    },
+    {
+      "paragraphs": [
+        "Día 11 del 12, casi como el cupón, y mi marido en el centro penitenciario, ¿por qué?, pues EAAa. Nuestro gordito, sin embargo, hoy descansó feliz, pues pudo ver a su ídolo de la infancia, Garfield, acompañando a nuestra zanahoria en su aventura, además de ayudarla a encontrar el exacto en el último juego, solo que a veces le daba la paranoia y no entendía muy bien el juego, pero para eso estaban los palitos, jiji.",
+        "Mee lo paró, er tacsi, me lo paró, el tacsi. Esta es la frase que resuena en la cabeza de la patata bri'ish Isabela cada vez que ve llegar a la zanahoria. Pero bueno, su codicia le ha hecho perder el destino de prácticas, pues se tendrá que conformar con ser la segundona de Tomares, siempre oliendo el culito de nuestra zanahoria en la clasificación. A toma viento"
+      ],
+      "image": "images/day-11/ea.png",
+      "caption": "No pharmacy for me"
+    },
+    {
+      "paragraphs": [
+        "Que vayan calentando motores todos los vendedores de la lonja de Sevilla, que no vea la de pescaíto que se va a derrochar el sábado por la noche. Todo esto va precedido de las declaraciones de nuestra zanahoria, donde indicaba que pretendía arrasar con todas las reservas de arroz y salmón que se encontraran en su paso el día indicado. Sin duda, una declaración de intenciones que asusta a cualquier chino oyente.",
+        "Probablemente estemos ante la ingesta de anisakis más exagerada desde el paleolítico, lo cual seguramente se resuma en 2 nigiris, unos 7 uramakis y 2 bocaditos al canuto de gambas, para después proceder a pedir salmón cocido, mango, fresa, california, o cualquier cosa del estilo. Si pudiera apostar, no apostaría, ole."
+      ],
+      "image": "images/day-11/per.png",
+      "caption": "Pescaíto fito"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-11.js",
+    "title": "Higher or Lower",
+    "description": "Compara los valores de las dos opciones y elige si la segunda es más alta o más baja. Tras cada elección se revelan los valores y se pasa a la siguiente ronda.",
+    "question": "",
+    "options": [
+      { "text": "Miles de habitantes en Tomares(Solo contando el dígito de los miles, p.e: 7234 sería 7)", "image": "images/day-11/game/01.png", "value": 25 },
+      { "text": "Caracteres en el nombre completo de Ángela sin contar espacios(la que está ocupada hasta 2028)", "image": "images/day-11/game/02.png", "value": 23 },
+      { "text": "Millones de euros ganados por la canción 'All I want for Christmas is You' en toda la historia", "image": "images/day-11/game/03.png", "value": 87 },
+      { "text": "Millones de habitantes en Italia(Solo los millones)", "image": "images/day-11/game/04.png", "value": 58 },
+      { "text": "Millones de seguidores de Barbara Palvin en instagram", "image": "images/day-11/game/05.png", "value": 24 },
+      { "text": "Número de países en África", "image": "images/day-11/game/06.png", "value": 54 },
+      { "text": "Número de historias destacadas de Rousi(Historias individuales, no colecciones)", "image": "images/day-11/game/07.png", "value": 117 },
+      { "text": "Número de fechas de la gira 'Sol María Tour 2025' en España", "image": "images/day-11/game/08.png", "value": 11 },
+      { "text": "Número de libros de la saga 'El diario de Greg'", "image": "images/day-11/game/09.png", "value": 21 },
+      { "text": "Días festivos nacionales en España en un año", "image": "images/day-11/game/10.png", "value": 9 },
+      { "text": "Canciones en el álbum 'Sauce Boyz'", "image": "images/day-11/game/11.png", "value": 16 },
+      { "text": "Número de historias destacadas que tiene @peleta12 con Ainhoa", "image": "images/day-11/game/12.png", "value": 0 },
+      { "text": "Años de Belén Esteban", "image": "images/day-11/game/13.png", "value": 53 },
+      { "text": "Porcentaje de excipientes promedio en una pastilla solida de Iburprofeno", "image": "images/day-11/game/14.png", "value": 30 },
+      { "text": "Votos a Podemos en Tomares en las últimas elecciones", "image": "images/day-11/game/15.png", "value": 36 },
+      { "text": "Años que llevan retrasmitiendose las campanadas en la 1", "image": "images/day-11/game/16.png", "value": 64 },
+      { "text": "Miles de seguidores de @europaschoolsevilla en Instagram(Solo los miles como antes)", "image": "images/day-11/game/17.png", "value": 4 },
+      { "text": "Publicaciones de @manoloadame60 en Insta", "image": "images/day-11/game/18.png", "value": 13 },
+      { "text": "Locales de 'María Limones' en Sevilla", "image": "images/day-11/game/19.png", "value": 8 },
+      { "text": "Piezas de Sushi que nos vamos a comer en el Buffe jiji", "image": "images/day-11/game/20.png", "value": 100000000 }
+    ]
+  }
+}
