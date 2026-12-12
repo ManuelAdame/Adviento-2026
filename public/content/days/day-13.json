@@ -1,0 +1,92 @@
+{
+  "title": "Tarta(r) San Marcos(Salmón)",
+  "pages": [
+    {
+      "paragraphs": [
+        "Con mi burriito zabaneeeero voy camino de Belén... Pues nuestro gordito fue con su burrito sabanero(Su peu-e) camino de su zanahoria, para luego disfrutar juntos de un muy bello anochecer(aunque ya era de noche), y así comieron juntos muchas piezas de sushi. Todo esto realmente es una predicción de lo que pasó, pero si pudiera apostar, no apostaría porque va en contra de mis principioz. Bueno en vd apostaría que sí que fueron al sushi jiji.",
+        "Si las miradas mataran, la tuya me dió arroz, turututurututu. Me da a mi que las luces de Sevilla tendrán que esperar un poquillo para ser visitadas por nuestros protagonistas. Nada en contra de Zelu Alcalde, pero por ahora está la agenda bastante ocupada, entschuldigung jiji." 
+      ],
+      "image": "images/day-13/bis.png",
+      "caption": "Another ameisin roudtrip"
+    },
+    {
+      "paragraphs": [
+        "Cumpleaños feeeeli, cumpleaaaaaño feeeeeli. Ayer fue un día superchuli de cumpleaños, tanto de la reina de la estirpe Núñez, doña Amparo; como de la nueva mami, la tata Gertru. Es sabido, gracias a las redes sociales de nuestra zanahoria, que todos los primos confirmaron asistencia al evento, pudiendo juntarse de nuevo la familia entera para poder jugar a las cartas aunque haya que llevar unas 4 barajas para poder jugar.",
+        "De esta forma, nuestra zanahoria aprovechó la jornada para tomarse un descansito y reunirse con seres queridos, como cuando en un episodio de Bob Esponja salía su padre(una galleta con bigote y gafas) y su madre(una galleta con pintalabios). El único problema es que la bruja mala 'Payola' tiene tiempo también para cargar su próximo ataque, pero eso es problema del futuro, porque hoy voy a reeeeiiir, voy a gooooosar, vivir mi viiida, LA LA LA LA."
+      ],
+      "image": "images/day-13/cump.png",
+      "caption": "Zorionak zuri"
+    },
+    {
+      "paragraphs": [
+        "Ya superado el ecuador del candelario, y recuerdo el día que comenzó como si hubiera sido hace tan solo 13 días, que rápido pasa el tiempo, pero que lento cuando se le antoja, como cuando nuestro gordito está todo el día esperando a poder ver a su zanahoria, jopetas. No paza nada, nada de nada, monada, porque lo que bien empieza, bien acaba, y los índices de ilusión y magia cada vez están más altos, cercanos a algo muy lejano.",
+        "Que frío Loli, frase que seguro dijo nuestra zanahoria en algún momento de la noche porque no vea la de fresca que hase hijo. No obstante, conociendo a nuestra zanahoria seguro que se abrigó estupendamente con sus pelitos y su bufandita y sus calcetines gorditos y sus botas de montar a caballo, bueno lo último no, pero la moraleja es: Si me duelen las rodillas es que llueve, y ahora no me duelen pero tengo frío ;)"
+      ],
+      "image": "images/day-13/pat.png",
+      "caption": "Toy arrecío"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-13.js",
+    "title": "Wavelength",
+    "description": "Coloca la respuesta en la escala entre los dos extremos. Cuanto más cerca estés de la zona correcta, más puntos ganas.",
+    "rounds": [
+      {
+        "category": "Profesores",
+        "leftLabel": "Profesores más odiados del colegio",
+        "rightLabel": "Profesores más queridos del colegio",
+        "answer": "Miss Minerva",
+        "scoringRanges": {
+          "5": [68, 72],
+          "3": [65, 75],
+          "1": [62, 78]
+        }
+      },
+      {
+        "category": "Destinos",
+        "leftLabel": "Destinos menos frecuentes cuando te recojo de casa",
+        "rightLabel": "Destinos más frecuentes cuando te recojo de casa",
+        "answer": "Lagoh",
+        "scoringRanges": {
+          "5": [31, 35],
+          "3": [28, 38],
+          "1": [25, 41]
+        }
+      },
+      {
+        "category": "Ropa",
+        "leftLabel": "Color de ropa menos usado por Rousi",
+        "rightLabel": "Color de ropa más usado por Rousi",
+        "answer": "Negro",
+        "scoringRanges": {
+          "5": [91, 95],
+          "3": [88, 98],
+          "1": [85, 100]
+        }
+      },
+      {
+        "category": "Cantantes",
+        "leftLabel": "Cantantes que menos se escuchan en el coche de Lolo con Rousi",
+        "rightLabel": "Cantantes que más se escuchan en el coche de Lolo con Rousi",
+        "answer": "Mora",
+        "scoringRanges": {
+          "5": [48, 52],
+          "3": [43, 57],
+          "1": [40, 60]
+        }
+      },
+      {
+        "category": "Tiendas",
+        "leftLabel": "Tiendas en las que menos entra Rousi",
+        "rightLabel": "Tiendas en las que más entra Rousi",
+        "answer": "Pull & Bear",
+        "scoringRanges": {
+          "5": [75, 79],
+          "3": [72, 82],
+          "1": [69, 85]
+        }
+      }
+    ]
+  }
+}
