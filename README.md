@@ -1,6 +1,6 @@
 # Adviento 2026
 
-Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. Los primeros catorce días incluyen un cuento y un juego distinto.
+Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. Los primeros quince días incluyen un cuento y un juego distinto.
 
 ## Contenido
 
@@ -40,7 +40,8 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │       ├── day-11.json  # Cuento y datos de Higher or Lower
 │   │       ├── day-12.json  # Cuento y datos de Conecta los 5
 │   │       ├── day-13.json  # Cuento y datos de Wavelength
-│   │       └── day-14.json  # Cuento y datos de Completa la cadena
+│   │       ├── day-14.json  # Cuento y datos de Completa la cadena
+│   │       └── day-15.json  # Cuento y datos de La montaña
 │   ├── games/
 │   │   ├── day-01.js        # Mecánica de los cinco vídeos
 │   │   ├── day-02.js        # Juego de cuadrícula de sílabas
@@ -55,7 +56,8 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │   ├── day-11.js        # Juego Higher or Lower
 │   │   ├── day-12.js        # Juego Conecta los 5
 │   │   ├── day-13.js        # Juego Wavelength
-│   │   └── day-14.js        # Juego Completa la cadena
+│   │   ├── day-14.js        # Juego Completa la cadena
+│   │   └── day-15.js        # Juego La montaña
 │   ├── images/
 │   │   ├── day-02/          # Ilustraciones del cuento del día 2
 │   │   ├── day-04/          # Ilustraciones del cuento del día 4
@@ -70,7 +72,8 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │   ├── day-12/
 │   │   │   └── game/        # Las tres imágenes de Conecta los 5
 │   │   ├── day-13/          # Ilustraciones del cuento del día 13
-│   │   └── day-14/          # Ilustraciones del cuento del día 14
+│   │   ├── day-14/          # Ilustraciones del cuento del día 14
+│   │   └── day-15/          # Ilustraciones del cuento del día 15
 │   ├── audio/
 │   │   └── day-03/          # Canciones del juego del día 3
 │   ├── videos/
@@ -105,6 +108,7 @@ Cada día se añade solo cuando esté preparado; no hay que crear de antemano ar
 - **Juego del día 12, Conecta los 5:** en `public/content/days/day-12.json`, configura tres objetos en `game.puzzles`. Cada uno tiene una imagen y cinco elementos en `items`; edita el número, la respuesta y, opcionalmente, sus variantes en `acceptedAnswers`. Añade las imágenes como `01.png`, `02.png` y `03.png` dentro de `public/images/day-12/game/`, o actualiza cada ruta `image`. Se muestra una imagen cada vez: se selecciona un número y se escribe la relación; las respuestas ignoran mayúsculas, tildes y espacios repetidos. Cada imagen tiene tres vidas. Si se agotan, se revelan las respuestas pendientes y se pasa a la siguiente; si se resuelven los cinco números, también se puede avanzar. El botón **Palito** suma un palito cada vez que se pulsa, incluso en la pantalla final, donde se muestra junto a los aciertos. La lógica está en `public/games/day-12.js`.
 - **Juego del día 13, Wavelength:** edita los cinco objetos de `game.rounds` en `public/content/days/day-13.json`: categoría, etiquetas de los extremos, respuesta y `scoringRanges`. La escala va de 0 (extremo izquierdo) a 100 (extremo derecho). En `scoringRanges`, define intervalos inclusivos para `"5"`, `"3"` y `"1"` puntos; el rango de 1 punto es la zona correcta exterior y los rangos de 3 y 5 deben quedar dentro, como en la plantilla. El jugador mueve el control por la escala, resuelve y pasa a la siguiente ronda. Fuera del rango exterior obtiene 0; al final se muestra la puntuación sobre 25 y el detalle de cada ronda. El botón **Palito** suma uno cada vez que se pulsa, durante el juego y también en la pantalla final, donde se muestra junto a la puntuación. La lógica está en `public/games/day-13.js`.
 - **Juego del día 14, Completa la cadena:** en `public/content/days/day-14.json`, rellena las tres listas `game.chains[].words` con exactamente siete palabras en orden: la primera, cinco intermedias y la última. Los extremos se muestran completos y las palabras intermedias comienzan con solo su primera letra. Se puede avanzar adivinando desde cualquiera de los extremos resueltos; cada cadena tiene cinco vidas y cinco pistas, que revelan una letra de la palabra seleccionada. Las respuestas ignoran mayúsculas, tildes y espacios repetidos. Al agotar las vidas se revela la cadena y se permite continuar. El botón **Palito** suma uno durante el juego y en la pantalla final, junto con el total de aciertos. La lógica está en `public/games/day-14.js`.
+- **Juego del día 15, La montaña:** en `public/content/days/day-15.json`, edita las dos montañas y sus listas `questions`. Cada peldaño contiene una `question` y un array `answers` con todas las respuestas que se aceptan. Puedes añadir o quitar peldaños y respuestas; el orden del array va desde la base hasta la cima, alternando izquierda y derecha. Cada pregunta tiene 45 segundos, editables en `timeLimitSeconds`; el contador se reinicia al pasar a la siguiente pregunta. Las respuestas correctas no se pueden repetir dentro de la misma montaña; la comparación ignora mayúsculas, tildes y espacios repetidos. Una respuesta incorrecta no resta vidas, pero el tiempo sigue corriendo. El botón **Palito** suma uno durante la partida y en el resultado final. La lógica está en `public/games/day-15.js`.
 - **Diseño compartido del libro o del calendario:** edita `public/styles.css`; el HTML común está en `public/index.html`.
 
 Cada día se carga automáticamente desde `public/content/days/day-XX.json`; no hace falta añadirlo a `index.html` ni a la lista de días de `public/script.js`. Copia el formato de un JSON existente para el cuento y configura en él el juego y su módulo (`public/games/day-XX.js`). El día 2 ya usa la cuadrícula de sílabas como ejemplo. Los días sin archivo de contenido muestran el aviso de “próximamente” y no suman progreso al abrirlos.

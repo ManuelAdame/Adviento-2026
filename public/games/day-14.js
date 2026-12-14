@@ -114,7 +114,7 @@ export async function mountGame(container, game) {
 
   const completion = createElement("section", "word-chain-completion");
   completion.hidden = true;
-  const completionTitle = createElement("h4", "word-chain-title", "¡Has terminado las cadenas!");
+  const completionTitle = createElement("h4", "word-chain-title", "¡Has terminado las cadenas, ole esa mente encadenada al estudio, que dentro de poco será libre, TEQUIEROOOOO!");
   const completionSummary = createElement("p", "word-chain-final-score");
   completion.append(completionTitle, completionSummary);
   shell.append(header, setupMessage, chainPanel, completion);
