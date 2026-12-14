@@ -3377,6 +3377,240 @@ h1 em {
   text-align: left;
 }
 
+.word-chain-game {
+  padding: 20px;
+  border: 1px solid rgba(53, 88, 71, 0.18);
+  background: rgba(251, 248, 240, 0.92);
+}
+
+.word-chain-header {
+  position: relative;
+  margin-bottom: 18px;
+  text-align: center;
+}
+
+.word-chain-title {
+  margin: 0;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.word-chain-description {
+  max-width: 560px;
+  margin: 6px auto 0;
+  color: #747a70;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.word-chain-progress {
+  margin: 14px 0 0;
+  color: var(--red);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-align: center;
+}
+
+.word-chain-palito-control {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.word-chain-palito-count {
+  color: #747a70;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.word-chain-palito-button,
+.word-chain-hint-button {
+  padding: 6px 10px;
+  border: 1px solid rgba(156, 69, 62, 0.28);
+  border-radius: 2px;
+  color: #82504a;
+  background: rgba(156, 69, 62, 0.05);
+  font: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.word-chain-palito-button:hover,
+.word-chain-hint-button:hover:not(:disabled) {
+  border-color: var(--red);
+  background: rgba(156, 69, 62, 0.1);
+}
+
+.word-chain-palito-button:focus-visible,
+.word-chain-hint-button:focus-visible {
+  outline: 2px solid var(--green);
+  outline-offset: 2px;
+}
+
+.word-chain-setup {
+  max-width: 560px;
+  margin: 14px auto;
+  padding: 13px;
+  border: 1px solid rgba(156, 69, 62, 0.2);
+  color: #82504a;
+  background: rgba(156, 69, 62, 0.05);
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.word-chain-panel {
+  width: min(100%, 640px);
+  margin: 0 auto;
+  padding: 16px;
+  border: 1px solid rgba(53, 88, 71, 0.16);
+  background: rgba(255, 253, 247, 0.76);
+}
+
+.word-chain-list {
+  display: grid;
+  width: min(100%, 430px);
+  gap: 6px;
+  margin: 0 auto;
+}
+
+.word-chain-word {
+  display: flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 7px 12px;
+  border: 1px solid rgba(53, 88, 71, 0.14);
+  color: var(--green-dark);
+  background: rgba(251, 248, 240, 0.82);
+  font: inherit;
+}
+
+button.word-chain-word {
+  cursor: default;
+}
+
+button.word-chain-word--available {
+  border-color: rgba(53, 88, 71, 0.3);
+  cursor: pointer;
+}
+
+button.word-chain-word--available:hover,
+button.word-chain-word--selected {
+  border-color: var(--green);
+  background: rgba(220, 232, 216, 0.7);
+}
+
+button.word-chain-word:disabled {
+  opacity: 0.76;
+}
+
+.word-chain-word--solved {
+  border-color: rgba(53, 88, 71, 0.3);
+  background: rgba(220, 232, 216, 0.58);
+}
+
+.word-chain-word-number {
+  min-width: 20px;
+  color: var(--red);
+  font-size: 9px;
+  font-weight: 700;
+  text-align: right;
+}
+
+.word-chain-word-text {
+  min-width: 110px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 17px;
+  font-weight: 500;
+  letter-spacing: 0.06em;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+
+.word-chain-status {
+  margin: 12px auto;
+  color: #747a70;
+  font-size: 10px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.word-chain-answer-panel {
+  width: min(100%, 470px);
+  margin: 12px auto 0;
+  padding: 14px;
+  border: 1px solid rgba(53, 88, 71, 0.16);
+  background: rgba(251, 248, 240, 0.78);
+}
+
+.word-chain-selected {
+  margin: 0 0 10px;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 18px;
+  font-weight: 500;
+  text-align: center;
+}
+
+.word-chain-answer-form {
+  display: flex;
+  gap: 8px;
+}
+
+.word-chain-answer-form .video-game-input {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.word-chain-hint-button {
+  display: block;
+  margin: 10px auto 0;
+}
+
+.word-chain-hint-button:disabled {
+  cursor: default;
+  opacity: 0.55;
+}
+
+.word-chain-feedback {
+  min-height: 18px;
+  margin: 10px 0 0;
+  color: #66745e;
+  font-size: 11px;
+  line-height: 1.5;
+  text-align: center;
+}
+
+.word-chain-feedback--error {
+  color: #9c453e;
+}
+
+.word-chain-completion {
+  padding: 24px 12px;
+  color: var(--green);
+  text-align: center;
+}
+
+.word-chain-completion .word-chain-palito-control {
+  position: static;
+  justify-content: center;
+  margin: 16px auto 0;
+}
+
+.word-chain-final-score {
+  margin: 12px 0 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 19px;
+}
+
 .higher-lower-game {
   padding: 20px;
   border: 1px solid rgba(53, 88, 71, 0.18);
@@ -3918,6 +4152,35 @@ h1 em {
 
   .wavelength-endpoint {
     font-size: 12px;
+  }
+
+  .word-chain-game {
+    padding: 17px 12px;
+  }
+
+  .word-chain-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .word-chain-header .word-chain-palito-control {
+    position: static;
+    align-self: flex-end;
+    order: 2;
+    margin-top: 8px;
+  }
+
+  .word-chain-panel {
+    padding: 12px 8px;
+  }
+
+  .word-chain-answer-form {
+    flex-direction: column;
+  }
+
+  .word-chain-answer-form .video-game-button {
+    width: 100%;
   }
 
   .exact-game-answer-form {

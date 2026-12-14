@@ -1,0 +1,40 @@
+{
+  "title": "Campana sobre campana",
+  "pages": [
+    {
+      "paragraphs": [
+        "Last Christmas, I gave you my heart, but the very next day turururuuu. Como puede ser una canción de desamor tal rolon navideño, cosas irreverentes en un mundo en el que se están perdiendo las reverencias. No obstante, nuestros protagonistas seguro la cantarán cuando suene aleatoriamente en cualquier local de la calle, jiji.",
+        "Sin embargo, no será como en aquella fiesta de navidad de Ani la Rani, con un sapo llamado 'León' dejándolo todo en la pista de baile. Llega el momento de que nuestra zanahoria saque los pasos prohibidos y nuestro gordito se limite a sacar los permitidos, que no vea el espectáculo bochornoso que nos puede dejar. En cualquier caso, rolón brrrr." 
+      ],
+      "image": "images/day-14/pri.png",
+      "caption": "Laaaast Christmaaas"
+    },
+    {
+      "paragraphs": [
+        "No hay mayor muestra de cariño en esta vida, que nuestra zanahoria, mundialmente conocida por estudiar sin distraerse(ni música, ni malitos con botellas, ni personas con tourette) haya puesto el partido de su gordito al lado suya mientras estudiaba. Y encima, le pone una corona, aiiiiii que iluzión. Que bonito es el espíritu navideño, transforma a los más siesos, en siesos corrientes, pero siguen siendo siesos, ezo ez univerzal.",
+        "Pues sí, nuestra zanahoria hoy se ha tenido que quedar estudiando las estrategias de batalla de la bruja mala 'Gayola'. Pero ahí no concluyen las noticias, pues muchos vecinos de un pueblo en las montañas al este de Frankfurt asseguran haberla visto junto a una granjera, un cabrero y una paralítica. Como puede ser, que Caillou esté calvo y su hermana sea pelirroja? La magia de la tele amigos."
+      ],
+      "image": "images/day-14/bob.png",
+      "caption": "Espectadora #1"
+    },
+    {
+      "paragraphs": [
+        "Ya, día 14, ya si que va siendo hora de que nuestro gordito ponga su árbol de navidad, pero no hace falta, pues el espíritu navideño no decae por no tener un eucalipto iluminado por la noche, ole. Además que nuestra zanahoria todavía tampoco ha puesto su mini-arbolito con alma de súper-arbolito, también en parte por culpa de que Lolo no ha ido a su casa todavía, o ziiiiii, jijijijiji",
+        "Hace ya dos días del último encuentro de nuestros protas, marcado por una organización terrible por culpa de Ani la Rani, y marcado también por un alga traicionera, que se pega más que Carlos de Luis y Carlota, jeje. Ya vienennnn los Reyes Magos, ya vienenn... pues todavía no vienen porque nuestros protas no han hablado con ellos para ver que traen, no vea con nuestro gordito esquivando comprosisos extramatrimoniale, jopetaz, jiji."
+      ],
+      "image": "images/day-14/arb.png",
+      "caption": "Alga perra"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-14.js",
+    "title": "Completa la cadena",
+    "description": "Adivina las palabras que conectan los dos extremos. Puedes avanzar desde la primera palabra o retroceder desde la última.",
+    "chains": [
+      { "words": ["María", "Troncoso", "Leña", "Chimenea", "Papa Noel", "Polo", "Helado"] },
+      { "words": ["Curro", "Expo", "Pabellón", "Municipal", "Policía", "Papeles", "Chonaca"] },
+      { "words": ["Queso", "Oveja", "Cordero", "Biología", "Celular", "Iphone", "Siri"] }
+    ]
+  }
+}
