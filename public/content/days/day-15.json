@@ -1,0 +1,63 @@
+{
+  "title": "",
+  "pages": [
+    {
+      "paragraphs": [
+        "YOoo soy Gigante, el príncipe del baarrrio. Esos eran cantantes de vd, robustos y corpulentos, que parecía que no cabían en pantalones XXL, como Falete, no la Falete, sino Falete. Ahora en cambio se llevan más los mediometros rescatados de una campaña de la ONCE, como la Ruth o Adbedto(que seguro canta también). Gigante es el ejemplo más claro en esta vida de no necesitar prueba de paternidad, porque no veas la madre.",
+        "Si la vida te da naranajas, haz una naranjada, y si la vida te da ensaladilla, hinca el diente. Nuestra zanahoria es más de la segunda parte del refrán, y como consiga entablar contacto visual con un plato ensaladillado, quiténse, dénle la bola y que juegue, porque a partir de ese momento no hay quien la pare. QUE MONA ERE HIJA." 
+      ],
+      "image": "images/day-15/mom.png",
+      "caption": "Takeshi Gouda's mom"
+    },
+    {
+      "paragraphs": [
+        "Nuevo día, nueva aventura de nuestra zanahoria en su camino contra la bruja mala 'Lasola'. Muchas celebrities aseguran haberla visto en un rascacielos de Nueva York junto un calvo gordo y una lagartija bastante grande. Ya no queda nada de nada de nada de nada para poder ver las luces de Zelu Alcalde en Sevilla, y que nuestros protas compren castañas en la calle las cuales nuestro gordito dirá que no quiere pero acabará comiendo más que nuestra queridísima zanahoria, jeje.",
+        "Ayeeer la vi, bailando por ahííííí... Pues ayer nuestro gordito no vió a mi zanahoria, ooooooo, pero pudieron hablar y tener una conversación muy chuli cargadas por respuestas de nuestro gordito a las preguntas de nuestra zanahoria, lo que se resume en: 'Cuentame algo shuliiii?' - 'Esque no me ha pazao na shuliiiiii'; resumidamente resumiendo, una conversación típica de llamada nocturna."
+      ],
+      "image": "images/day-15/kip.png",
+      "caption": "Hey Rousiii"
+    },
+    {
+      "paragraphs": [
+        "25 de diciembre, fun fun funn. Hoy es 15, y por qué el 15 no tiene una canción dedicada, eh, injusticia poética, probablemente estudiada por el comité de igualdad del gobierno en funciones. Gran parte de la razón por la que son 'en funciones'. Ya me cuentan que el líder estafador rojo está haciendo las maletas y recogiendo los fajos de dinerillo de debajo de la loseta suelta del baño, e o no e, e.",
+        "Sea como fuere, nuestros protas ya están más cerca de verse de nuevo las orejas y viajar en una nave ultraciclónica de potencia impredecible(el peu-e), y de ir al destino: 'No se donde tu quieras'. Todo esto mientras son muy felices y disfrutan su compañía como si fuera la de un coche a su autovía o la de un mecánico a su avería, OLE ahí nuestro poeta de la Generación del 04, serio aspirante al premio Emilio Salgari ;)"
+      ],
+      "image": "images/day-15/poe.png",
+      "caption": "Alto poeta"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-15.js",
+    "title": "La montaña",
+    "description": "Responde a las preguntas antes de que se agote el tiempo y sin repetir ninguna respuesta. (Aviso que puede que el juego no sea muy chuli pero bueno, y puede ser complicado, entschuldigung, hoy no estaba brillante, lo ziento)",
+    "timeLimitSeconds": 45,
+    "mountains": [
+      {
+        "title": "Erste Montaña",
+        "questions": [
+          { "question": "Dime un país cuya capital comience con 'M'", "answers": ["Baréin", "Bielorrusia", "Comoras", "España", "Eswatini", "Filipinas", "Guinea Ecuatorial", "Islas Marshall", "Lesoto", "Liberia", "Maldivas", "Mónaco", "Mozambique", "Nicaragua", "Omán", "Rusia", "Somalia", "Uruguay"] },
+          { "question": "Dime un país que hayas visitado", "answers": ["España", "Alemania", "Finlandia", "Portugal", "Estados Unidos", "Francia", "Costa Rica", "Tailandia"] },
+          { "question": "Dime un país con circuito en la F1", "answers": ["Arabia Saudita", "Australia", "Austria", "Azerbaiyán", "Baréin", "Bélgica", "Brasil", "Canadá", "Catar", "China", "Emiratos Árabes Unidos", "España", "Estados Unidos", "Hungría", "Italia", "Japón", "Malasia", "México", "Mónaco", "Países Bajos", "Reino Unido", "Singapur"] },
+          { "question": "Dime el país de nacimiento de algún profesor del colegio que tuvieramos", "answers": ["España", "Canadá", "Reino Unido", "Albania", "Rumanía", "Colombia"] },
+          { "question": "Dime un país en el que hayamos estado juntos desde 2022", "answers": ["España", "Reino Unido", "Inglaterra"] },
+          { "question": "Dime un país europeo que haya ganado el mundial de fútbol", "answers": ["Alemania", "España", "Francia", "Inglaterra", "Italia"] }
+        ]
+      },
+      {
+        "title": "Schule",
+        "questions": [
+          { "question": "Dime un profesor/a de 2º Bachillerato del colegio(Solo Nombre)", "answers": ["Nicolás", "Guada", "Guadalupe", "Cordero", "Sofía", "Geesche", "Montse", "Esther", "Miss Minerva", "minerva", "Carlos", "Navarrete", "Fran", "Fernando"] },
+          { "question": "Dime un profesor/a de 2º Bachillerato que haya sido tutor de alguna generación en la historia", "answers": ["Nicolás", "Cordero", "Navarrete", "Carlos", "Fernando"] },
+          { "question": "Dime un nombre de alguien del grupo del Casoplón de Lolo", "answers": ["Lolo", "Luis", "Rodrigo", "Perico", "Jaime", "León", "Marco", "Pablo", "Papele", "Emilio"] },
+          { "question": "Dime un nombre de alguien del grupo del Casoplón que tenga guerlfren", "answers": ["Lolo", "Perico", "Jaime", "León", "Pablo", "Papele"] },
+          { "question": "Dime un nombre de alguien del grupo del Casoplón de Lolo que haya estado o esté con la chonaca", "answers": ["Luis", "pablo", "papele"] },
+          { "question": "Dime un nombre de alguien del grupo de Marrakech", "answers": ["Angela", "Gonzalo", "Lolo", "Rousi", "Rocío", "Blanca"] },
+          { "question": "Dime un nombre de alguien del grupo de Marrakech que viva en Tomares", "answers": ["Angela", "Rousi", "Rocío", "Blanca"] },
+          { "question": "Dime un profesor/a de 2º Bachillerato del colegio(Solo Nombre) que hayamos visto fuera del colegio", "answers": ["Cordero", "Geesche", "Miss Minerva", "minerva"] },
+          { "question": "Dime un nombre de alguien del grupo de Marrakech que sea la más guapa del mundo mundial, y mi amor platónico", "answers": ["Rousi", "Rocío", "Potousi"] }
+        ]
+      }
+    ]
+  }
+}
