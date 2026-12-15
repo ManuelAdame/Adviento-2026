@@ -4656,3 +4656,217 @@ button.word-chain-word:disabled {
     width: 100%;
   }
 }
+
+.hold-swap-game {
+  padding: 20px;
+  border: 1px solid rgba(53, 88, 71, 0.18);
+  background: rgba(251, 248, 240, 0.94);
+  text-align: center;
+}
+
+.hold-swap-title,
+.hold-swap-theme {
+  margin: 0 0 8px;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 25px;
+}
+
+.hold-swap-description {
+  max-width: 560px;
+  margin: 0 auto 12px;
+  color: #70776e;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.hold-swap-progress {
+  margin: 12px 0;
+  color: #8c7132;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+}
+
+.hold-swap-setup {
+  max-width: 590px;
+  margin: 20px auto;
+  padding: 14px;
+  border: 1px dashed rgba(164, 79, 73, 0.42);
+  color: #76554c;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.hold-swap-theme {
+  margin-bottom: 14px;
+  font-size: 21px;
+}
+
+.hold-swap-instruction {
+  min-height: 22px;
+  margin: 0 auto 14px;
+  color: #687365;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.hold-swap-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 9px;
+  width: min(100%, 620px);
+  margin: 0 auto 18px;
+}
+
+.hold-swap-box {
+  display: grid;
+  min-height: 68px;
+  align-content: center;
+  justify-items: center;
+  gap: 7px;
+  padding: 10px 6px;
+  border: 1px solid rgba(53, 88, 71, 0.3);
+  border-radius: 12px;
+  color: var(--green-dark);
+  background: linear-gradient(145deg, #fffdf6, #f1ead6);
+  box-shadow: 0 4px 10px rgba(49, 61, 43, 0.08);
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 160ms ease, border-color 160ms ease, background 160ms ease;
+}
+
+.hold-swap-box:not(:disabled):hover,
+.hold-swap-box:not(:disabled):focus-visible {
+  border-color: #bd9855;
+  background: #f7edcf;
+  transform: translateY(-2px);
+}
+
+.hold-swap-box:disabled {
+  cursor: default;
+}
+
+.hold-swap-box--used {
+  border-color: rgba(53, 88, 71, 0.14);
+  background: rgba(53, 88, 71, 0.06);
+  box-shadow: none;
+}
+
+.hold-swap-box--selected {
+  border-color: #bd9855;
+  box-shadow: 0 0 0 2px rgba(189, 152, 85, 0.16);
+}
+
+.hold-swap-box-clue {
+  color: #687365;
+  font-size: 9px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.hold-swap-box-value {
+  color: #8c7132;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 12px;
+  line-height: 1.4;
+}
+
+.hold-swap-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: min(100%, 580px);
+  margin: 0 auto 18px;
+}
+
+.hold-swap-card {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 14px;
+  border: 1px solid rgba(189, 152, 85, 0.45);
+  border-radius: 14px;
+  background: linear-gradient(145deg, #fffdf6, #f5efdE);
+  box-shadow: 0 5px 14px rgba(49, 61, 43, 0.08);
+}
+
+.hold-swap-card-number {
+  color: #8c7132;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hold-swap-card-clue {
+  min-height: 34px;
+  margin: 0;
+  color: var(--ink);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.hold-swap-card-value {
+  margin: 0;
+  color: var(--green);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.hold-swap-choice-button {
+  width: 100%;
+  margin-top: auto;
+  font-size: 10px;
+}
+
+.hold-swap-feedback {
+  min-height: 21px;
+  margin: 10px 0 14px;
+  color: var(--green);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.hold-swap-completion {
+  padding: 20px 10px;
+}
+
+@media (max-width: 520px) {
+  .hold-swap-game {
+    padding: 14px 10px;
+  }
+
+  .hold-swap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .hold-swap-box {
+    min-height: 58px;
+  }
+
+  .hold-swap-pair {
+    gap: 8px;
+  }
+
+  .hold-swap-card {
+    padding: 10px;
+  }
+
+  .hold-swap-card-clue {
+    font-size: 10px;
+  }
+
+  .hold-swap-card-value {
+    font-size: 14px;
+  }
+
+  .hold-swap-choice-button {
+    padding: 8px;
+  }
+}
