@@ -1,0 +1,82 @@
+{
+  "title": "La casa de los Gurumelos Vip",
+  "pages": [
+    {
+      "paragraphs": [
+        "Ya entramos en la época de tener el tiktok lleno de cosas sobre la Falete y otro conjunto de malitos mentales que viven en la misma casa. Situaciones que nuestro gordito pasa instatáneamente pero luego su zanahoria, muy amable y con un estilazo brutal, le explica porque conoce al detalle cada una de ellas. Aunque hay que decir que hoy ha zido un día de transición muy duro, a que zi?",
+        "Hoy, la lagartija encargada de dar las letras en el programa 'Cigalas y Fresas' se ha coronado con las letras 'B-C-S-P-O'. Probablemente, historia de la televisión que en 20 años saldrá en un programa presentado por la Maeb que recopila memes y cosas por el estilo de programas viejos. Vaya historia se acaba de montar aquí el locutor, mejor que la de cualquier película navideña de ahora, que reciclan más temas que los DJ de PDI." 
+      ],
+      "image": "images/day-16/mae.png",
+      "caption": "5 vocales por favor"
+    },
+    {
+      "paragraphs": [
+        "Hoy hay pocas noticias de nuestra zanahoria, pero se conoce que está ya rozando la frontera del castillo de la bruja mala 'Poyosa', cerca de una localidad con un cartero muy alargado y 'su gato se llama Jess'. Se supone que recoge el correo todas las mañanas y se va. Un tipo cojonudo, con ganas de trabajar, que enseña valores a la gente y lava su ropa todos los días, porque como no lo haga no vea la peste que tiene que soltar mi colega.' ",
+        "Si, si, si, probando.. probando... Si, ssssi. Vale ya creo que va. Sssssssi. Mira que los micrófonos se pueden probar de muchas formas, pues parece que las generaciones de antes de los 2000 tienen instaurado por obligación seguir esa secuencia para testearlos, mae mía. Nada en contra eh, pero mae mía. Hoy no se que dirá neustra zanahoria que luego aparecerá en este cuento, pero como haya dicho algo de Pat el Cartero o de Cifras y Letras yo recojo mis cosas y me quedo, porque no tengo donde ir, jejej."
+      ],
+      "image": "images/day-16/pat.png",
+      "caption": "1, 2, 3, probando"
+    },
+    {
+      "paragraphs": [
+        "'Ande, ande, ande, la marimoreeeena, ande, ande, ande que es la Noche de una señora muy buena como es nuestra zanahoria.' Esto es lo que se replantea gritar nuestro gordito a todas las señoras gorditas, pero de verdad no metafórico, que se encuentra con el coche y que encima las pobres muchas veces ni llegan a la altura del volante. Olvidemos esta agresividad, que el locutor también tiene problemitas de ira o de hormonas, pedimos perdón en nombre de 'Papa Dios.",
+        "De cualquier forma, seguimos vivos, gracias, de nuevo, a 'Papa Dios'. Este último que realmente todavía no ha nacido, queda un poco más de 1 semana para destaparle la cabeza y llevarnos la sorpresa de que debajo del mantón en el pesebre hay un niño chico, uoooooo. Viva la Navidad, viva la alegría y viva la señora mía(de mi gordito). Ole ahí."
+      ],
+      "image": "images/day-16/cai.png",
+      "caption": "Ande que es la Nochebuena porfavor"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-16.js",
+    "title": "Aguanta o Cambia",
+    "description": "Elige las cajas cuyas pistas te convenzan. ¿Aguantas la que tienes o cambias?",
+    "sets": [
+      {
+        "theme": "Escoge al más listo/a",
+        "boxes": [
+          { "value": "Diego Jiménez", "clue": "Estudio Ingeniería Industrial" },
+          { "value": "Marco Cordero", "clue": "Practico un deporte muy popular" },
+          { "value": "Sole", "clue": "Estudio lejos de mi casa pero no demasiado tampoco" },
+          { "value": "Carlos de Luis", "clue": "En Bach saqué un 10 en Educación Física" },
+          { "value": "Daniel Olaso", "clue": "Soy un rebelde" },
+          { "value": "Alberto Higuero", "clue": "Estoy trabajando actualmente" },
+          { "value": "Miguel Suárez", "clue": "Tengo pelo, bastante" },
+          { "value": "María Soriano", "clue": "Algo he robado en mi vida" },
+          { "value": "Claudia la de los Garbanzo", "clue": "Vivo temporalmente fuera de España pero no trabajo" },
+          { "value": "Rodrigo García", "clue": "He terminado un grado" }
+        ]
+      },
+      {
+        "theme": "Escoge al más alto/a",
+        "boxes": [
+          { "value": "Eladio Maqueda", "clue": "Soy de buen comer" },
+          { "value": "Jorge Mesa", "clue": "Juego a un deporte que es importante la altura" },
+          { "value": "Jaime García", "clue": "Pero menos de 100 kilos" },
+          { "value": "María Troncoso", "clue": "Tengo pareja que trae dinero a casa" },
+          { "value": "La Ruth", "clue": "Canto muy bien" },
+          { "value": "Marc Gasol", "clue": "Mi hermano es más alto que yo" },
+          { "value": "Raquel Carrera", "clue": "Actualmente vivo en USA" },
+          { "value": "Merin", "clue": "Tengo un master" },
+          { "value": "Juanma el de mantenimiento", "clue": "Trabajo en el Colegio" },
+          { "value": "Carlos Navarrete", "clue": "Vapeo a menudo" }
+        ]
+      },
+      {
+        "theme": "Escoge a la pareja más longeva",
+        "boxes": [
+          { "value": "Rousi/Lolo", "clue": "Nos vemos entre 1 y 3 veces por semana de normal." },
+          { "value": "Joaquín/Pipi", "clue": "Ella va a todos los partidos de él" },
+          { "value": "Papeles/Noa", "clue": "Antes de ella, él no tuvo pareja" },
+          { "value": "Carlos/Claudia", "clue": "Ambos trabajamos" },
+          { "value": "Ángela/Gonsa", "clue": "Nos casaremos por la Iglesia seguro" },
+          { "value": "León/Paula", "clue": "Él es mayor que ella" },
+          { "value": "Elena y su novio", "clue": "En verano él suele ir a la playa de ella" },
+          { "value": "Mami Rousi y Papi Manolo", "clue": "Él viaja mucho má que ella" },
+          { "value": "Ani/Fran", "clue": "Él va más a su casa que ella a la de él" },
+          { "value": "Selu/Clara", "clue": "Él es amigo de Lolo y ella de Rousi" }
+        ]
+      }
+    ]
+  }
+}
