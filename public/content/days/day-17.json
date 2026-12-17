@@ -1,0 +1,93 @@
+{
+  "title": "1 día solo jiji",
+  "pages": [
+    {
+      "paragraphs": [
+        "Si bien nuestros protagonistas conocen de primera mano el método de envío de cartas nocturnas(llamadas por la noche), muchos compatriotas extranjeros están tratando de llevar al límite esa técnica. Véase el erizo pelúo 'Ignacio' que encomendó a la tita Chati la redacción de una carta romántica de despedida a una rana guarra que no me acuerdo del nombre. Todo esto, a su vez, encomendado por un ratón guarro del que tampoco me acuerdo del nombre, creo que era Ernesto o Héctor o algo así.",
+        "'Follow the lider, lide, lidel, follow the lidel, amonó.' Este tema se ha proclamado ganador del premio 'Mejor Canción para juegos de Guardería e Infantil' en la gala de los 'Moscars'. Premio totalmente irreverente para el transcurso de la historia de la humanidad, pero también lo fue el disco de Rosalía y no vea si parece que acabámos de inventar la música, o si es la primera vez que escuchamos. En general. Escuchar en general porque no vea." 
+      ],
+      "image": "images/day-17/you.png",
+      "caption": "Cóóóómo me pica la nariii"
+    },
+    {
+      "paragraphs": [
+        "'Aló... Dime bebé!!' Comienzo transcrito de la conversación entre nuestra zanahoria y una fuente de información de una cosa llamada 'gangster' o algo así. Además, podemos estar ante una de las conversaciones más importantes de los últimos 25 años, tratando temas como las comidas de Navidad o los próximos exámenes. Importante, importante, se ha visto a Arthur el de los dibujos estafando al seguro al no indicar bien donde tiene las orejas, véase en la foto anexada, graziaz.",
+        "Si alguna vez queremos igualar el grito de Sully en las 'Sustolimpiadas', es suficiente con conectar con el criadero de pájaros colindante a nuestra zanahoria cuando juege el Sevilla Fc contra un equipo de 3 ligas más para abajo y haya un saque de banda. Podríamos aparecer en la previa para recoger a un canario cantando el himno y continuar con el partido para ver a un macaco metiendo chillíos como si buscara refinar sus cuerdas vocales, guau."
+      ],
+      "image": "images/day-17/art.png",
+      "caption": "Que zuzto"
+    },
+    {
+      "paragraphs": [
+        "17 de Diciembre, uuuuui, ya queda nada de nada para el último día de sufrimiento inmerecido. Nuestra bruja mala 'Cocacola' ya está sacando todo su arsenal para intentar frenar a nuestra zanahoria, pero ella está aprendiendo el camino del Dragón con un panda gordo y una mantis religiosa, evadiendo responsabilidades innecesarias. Viva nuestra zanahoria, ole.",
+        "A nuestro gordito le pica un poco la espalda, que hacía tiempo que no lo decía y estaba a punto de reventar. Seguro que a nuestra zanahoria le pica también y necesita que nuestro gordito le rasque, pero dirá que no hay que rascarse pero bueno, toto esto ya será el sábado, que iluzión. No me pueden joder esta vida gitana que llevaré, jiji."
+      ],
+      "image": "images/day-17/una.png",
+      "caption": "No te rasque"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-17.js",
+    "title": "El precio justo",
+    "description": "Mira cada objeto, coloca el precio que crees que tiene y descubre cuántos puntos consigues. Redondea siempre a los euros, sin céntimos.",
+    "items": [
+      {
+        "name": "Buffet Ocean Fines de Semana",
+        "image": "images/day-17/game/01.png",
+        "price": 22,
+        "min": 0,
+        "max": 50,
+        "scoringRanges": { "5": [22, 22], "3": [21, 23], "1": [19, 25] }
+      },
+      {
+        "name": "1 Kilo de Peras",
+        "image": "images/day-17/game/02.png",
+        "price": 2,
+        "min": 0,
+        "max": 10,
+        "scoringRanges": { "5": [2, 2], "3": [1, 3], "1": [0, 4] }
+      },
+      {
+        "name": "Kia Stonic nuevo",
+        "image": "images/day-17/game/03.png",
+        "price": 20150,
+        "min": 10000,
+        "max": 30000,
+        "scoringRanges": { "5": [20000, 20700], "3": [19000, 21500], "1": [18500, 23000] }
+      },
+      {
+        "name": "10 viajes de metro de San Juan Alto a Nervión (Con la tarjeta del consorcio)",
+        "image": "images/day-17/game/04.png",
+        "price": 12,
+        "min": 0,
+        "max": 20,
+        "scoringRanges": { "5": [12, 12], "3": [11, 13], "1": [10, 14] }
+      },
+      {
+        "name": "Victoria Secret's Bombshell",
+        "image": "images/day-17/game/05.png",
+        "price": 88,
+        "min": 50,
+        "max": 150,
+        "scoringRanges": { "5": [88, 88], "3": [85, 90], "1": [80, 95] }
+      },
+      {
+        "name": "Entrada más barata en el Madison para las finales",
+        "image": "images/day-17/game/06.png",
+        "price": 5400,
+        "min": 3000,
+        "max": 10000,
+        "scoringRanges": { "5": [5200, 5600], "3": [4800, 6000], "1": [4500, 6300] }
+      },
+      {
+        "name": "Una noche en hotel 5 estrellas en Vigo en Navidad",
+        "image": "images/day-17/game/image.png",
+        "price": 164,
+        "min": 10,
+        "max": 500,
+        "scoringRanges": { "5": [158, 170], "3": [152, 176], "1": [146, 182] }
+      }
+    ]
+  }
+}
