@@ -28,7 +28,7 @@ const gameComingSoon = document.querySelector("#game-coming-soon");
 const dayGamePanel = document.querySelector("#day-game-panel");
 
 const STORAGE_KEY = "diciembre-contigo-opened-days";
-const testMode = true;
+const testMode = false;
 const calendarYear = 2026;
 const supportedScenes = new Set(["window", "lantern", "stars"]);
 let currentDayContent;

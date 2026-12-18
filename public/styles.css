@@ -4709,6 +4709,340 @@ button.word-chain-word:disabled {
   }
 }
 
+.hangman-game {
+  padding: 20px;
+  border: 1px solid rgba(53, 88, 71, 0.18);
+  background: rgba(251, 248, 240, 0.92);
+  text-align: center;
+}
+
+.hangman-header {
+  position: relative;
+  margin-bottom: 18px;
+}
+
+.hangman-title {
+  margin: 0;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.hangman-description {
+  margin: 6px 0 0;
+  color: #747a70;
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.hangman-progress {
+  margin: 12px 0 0;
+  color: var(--red);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.hangman-palito-control {
+  position: absolute;
+  top: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.hangman-palito-count {
+  color: #747a70;
+  font-size: 9px;
+  white-space: nowrap;
+}
+
+.hangman-palito-button {
+  padding: 5px 9px;
+  border: 1px solid rgba(156, 69, 62, 0.28);
+  border-radius: 2px;
+  color: #82504a;
+  background: rgba(156, 69, 62, 0.05);
+  font: inherit;
+  font-size: 9px;
+  cursor: pointer;
+}
+
+.hangman-palito-button:hover,
+.hangman-palito-button:focus-visible {
+  border-color: var(--red);
+  background: rgba(156, 69, 62, 0.1);
+}
+
+.hangman-setup {
+  max-width: 560px;
+  margin: 14px auto;
+  padding: 13px;
+  border: 1px solid rgba(156, 69, 62, 0.2);
+  color: #82504a;
+  background: rgba(156, 69, 62, 0.05);
+  font-size: 11px;
+  line-height: 1.6;
+  text-align: left;
+}
+
+.hangman-round {
+  width: min(100%, 600px);
+  margin: 0 auto;
+  padding: 20px 16px;
+  border: 1px solid rgba(53, 88, 71, 0.16);
+  background: rgba(255, 253, 247, 0.76);
+}
+
+.hangman-drawing {
+  position: relative;
+  width: 180px;
+  height: 190px;
+  margin: 0 auto 18px;
+}
+
+.hangman-gallows {
+  position: absolute;
+  inset: 12px 25px 0;
+  border-bottom: 4px solid #735b42;
+}
+
+.hangman-gallows::before {
+  position: absolute;
+  bottom: 0;
+  left: 32px;
+  width: 4px;
+  height: 168px;
+  background: #735b42;
+  content: "";
+}
+
+.hangman-gallows::after {
+  position: absolute;
+  top: 0;
+  left: 34px;
+  width: 80px;
+  height: 4px;
+  background: #735b42;
+  content: "";
+}
+
+.hangman-rope {
+  position: absolute;
+  top: 2px;
+  left: 112px;
+  width: 3px;
+  height: 25px;
+  background: #735b42;
+}
+
+.hangman-figure {
+  position: absolute;
+  inset: 0;
+}
+
+.hangman-part {
+  position: absolute;
+  display: block;
+  background: #355847;
+}
+
+.hangman-part[hidden] {
+  display: none;
+}
+
+.hangman-head {
+  top: 24px;
+  left: 102px;
+  width: 24px;
+  height: 24px;
+  border: 3px solid #355847;
+  border-radius: 50%;
+  background: transparent;
+}
+
+.hangman-torso {
+  top: 48px;
+  left: 112px;
+  width: 4px;
+  height: 48px;
+}
+
+.hangman-left-arm,
+.hangman-right-arm {
+  top: 58px;
+  left: 91px;
+  width: 25px;
+  height: 4px;
+  transform: rotate(-35deg);
+  transform-origin: right center;
+}
+
+.hangman-right-arm {
+  left: 113px;
+  transform: rotate(35deg);
+  transform-origin: left center;
+}
+
+.hangman-left-leg,
+.hangman-right-leg {
+  top: 91px;
+  left: 92px;
+  width: 25px;
+  height: 4px;
+  transform: rotate(-45deg);
+  transform-origin: right center;
+}
+
+.hangman-right-leg {
+  left: 113px;
+  transform: rotate(45deg);
+  transform-origin: left center;
+}
+
+.hangman-hint {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border: 1px dashed rgba(189, 152, 85, 0.55);
+  color: #725a2d;
+  background: rgba(247, 237, 207, 0.54);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.hangman-word {
+  display: flex;
+  min-height: 42px;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 7px;
+  margin: 0 auto 15px;
+}
+
+.hangman-letter {
+  display: grid;
+  width: 30px;
+  height: 38px;
+  place-items: center;
+  border-bottom: 2px solid #355847;
+  color: var(--green-dark);
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.hangman-letter--space {
+  width: 14px;
+  border-bottom-color: transparent;
+}
+
+.hangman-status {
+  min-height: 18px;
+  margin: 8px 0 12px;
+  color: #66745e;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.hangman-status--error {
+  color: #9c453e;
+}
+
+.hangman-status--success {
+  color: var(--green);
+  font-weight: 700;
+}
+
+.hangman-keyboard {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 6px;
+  margin: 0 auto 15px;
+}
+
+.hangman-key {
+  min-width: 0;
+  min-height: 38px;
+  border: 1px solid rgba(53, 88, 71, 0.24);
+  border-radius: 5px;
+  color: var(--green-dark);
+  background: #f3eddb;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.hangman-key:hover:not(:disabled),
+.hangman-key:focus-visible {
+  border-color: #bd9855;
+  background: #f7edcf;
+}
+
+.hangman-key:disabled {
+  cursor: default;
+}
+
+.hangman-key--correct {
+  color: #fff;
+  background: #547b5a;
+}
+
+.hangman-key--wrong {
+  color: #fff;
+  background: #a44f49;
+}
+
+.hangman-hint[hidden],
+.hangman-keyboard[hidden] {
+  display: none;
+}
+
+.hangman-completion {
+  padding: 24px 12px;
+  color: var(--green);
+  text-align: center;
+}
+
+.hangman-final-score {
+  margin: 10px 0 0;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 18px;
+}
+
+.hangman-completion .hangman-palito-control {
+  position: static;
+  justify-content: center;
+  margin: 16px auto 0;
+}
+
+@media (max-width: 520px) {
+  .hangman-game {
+    padding: 17px 12px;
+  }
+
+  .hangman-header .hangman-palito-control {
+    position: static;
+    justify-content: center;
+    margin: 8px auto 0;
+  }
+
+  .hangman-round {
+    padding: 16px 10px;
+  }
+
+  .hangman-keyboard {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 5px;
+  }
+
+  .hangman-key {
+    min-height: 36px;
+  }
+}
+
 .price-game {
   padding: 20px;
   border: 1px solid rgba(53, 88, 71, 0.18);

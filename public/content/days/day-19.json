@@ -1,0 +1,43 @@
+{
+  "title": "Entre zambomba y más cosas",
+  "pages": [
+    {
+      "paragraphs": [
+        "Que me gustan los días 19, días de cumpleaños de zanahorias y familiares de zanahorias y encima número primo. Éshame una mano primo que viene mi novio a veeeerme, me he puezto tan nervioooozo que no ze ni qué poneeerme. Nuestra zanahoria ya es libre, derrotó a los malos malísimos y se ha comprado un chalet en Vera del Mar con los ahorrillos. En resumidas cuentas, viviendo la vida deseada por todo buen ciudadano.",
+        "Llevábamos tanto tiempo esperando este momento, que ya casi sacan la edición de bolsillo del libro de la noche ese. No vea como tienen que estar los chinos del sushi del carrefour viendo que su clientela más fiable lleva semanas sin asomarse por ahí, de hecho, diría que ya no le quedan ni los 4 pelitos transparentes del chino jefe, un muy sincero pésame. Eso va a decir nuestro gordito a la báscula después de Navidad: pésame." 
+      ],
+      "image": "images/day-19/man.png",
+      "caption": "Dont fuck my gitan life"
+    },
+    {
+      "paragraphs": [
+        "Sum, sum, sumbale que sum, súmbale a la pandereeetaaaa. Ya casi Navidad, ya casi villancicos de la Raya Real, ya casi las castañas roías y ya casi los chalecos de renos y colores extrovertidos. Lo único malo es el junte de comidas de nuestro gordito que le impiden enterarse de todos los chismes de su zanahoria, la cual cuentan que está cargadiiita de juguete, cargadiiita de juguete, tururuuuurururu. Ole, ole, mi rousi, ole, tururururuuuu.",
+        "Apuesto a que mi rousi es muy apuesta y gané apostando dicha apuesta. Seguro que nuestra zanahoria también ha concretado alguna comida con sus frens, para chismosear sobre la situación socio-económica de los integrantes, jeje. En dos días escúcharemos la charla de Navidad del sapo Luis Frutos, que este año sí que tiene de qué hablar."
+      ],
+      "image": "images/day-19/al.png",
+      "caption": "Esto sí es música"
+    },
+    {
+      "paragraphs": [
+        "Como noticia noticiera del noticiero de las noticias, traemos en el mundo geimer que se ha anunciado la salida del famoso juego desarrollado por Juan y Medio y amigos, It takes Two 2. Es decir, 'Necesita 2 2', la verdad que la traducción es un poquillo pestosilla, pero lo importante es el interior, como con la ropa en navidad, que por fuera no se ve lo de dentro, y mejor porque casi parece que llevo un chaleco antibalas.",
+        "Me fui de vacacioooness, con muchas servesas y cancioneeees. Casi lo que está cantando ahora nuestra zanahoria, ya que parece que sigue esnortá del siestote molote que se ha tomado. Un poquillo más, y entra en el grupo social de los coma. Y un año más, entre zambomba, palillos y panderos, nos encontramos en el camino final del nacimiento de 'Papa Diós', viva la vida."
+      ],
+      "image": "images/day-19/ped.png",
+      "caption": "Excclusivaaa"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-19.js",
+    "title": "Ahorcado",
+    "description": "Adivina las cinco palabras. Cada error o pista solicitada te quita una vida.",
+    "maxLives": 6,
+    "words": [
+      { "answer": "Uramaki", "hint": "Término extranjero de una comida muy rica" },
+      { "answer": "Rudolph", "hint": "MVP de las navidades para los guiris" },
+      { "answer": "Sushidog", "hint": "Local de comida no existente en España" },
+      { "answer": "Farmacognosia", "hint": "No volverás a escuchar esta palabra en un tiempo, a no ser que te la diga alguna amiga tuya." },
+      { "answer": "Autentico", "hint": "Kibab" }
+    ]
+  }
+}
