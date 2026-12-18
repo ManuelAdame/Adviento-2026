@@ -1,0 +1,47 @@
+{
+  "title": "Feliz 18",
+  "pages": [
+    {
+      "paragraphs": [
+        "BIEEEEEENNN. Ya estamos a 18 por fin, ya se han acabado los examenes y a toma viento la bruja mala 'Lollola'. Que alegría más grande que nuestra zanahoria haya conseguido por fin su tan ansiadas vacaciones, por fin tanto esfuerzo se verá materializado en una cacho siesta que no vea. Benito ahora mismo se está relamiendo porque sabe lo que se viene, mamita linda.",
+        "La vida es una tómbola, ton ton toooommbola, pero ya no hay más sorpresas en cuanto a calificación universitaria, porque nuestra zanahoria se ha tirado a la pisina, en mitad de diciembre, respondiendo las 60 preguntas del tipo test, sin remordimiento, ole. Además, para acabar bien, hemos contemplado historia amigos, el primer examen tipo test de la historia(corta, pero historia) del grado de Farmacia, que alegría más grande guapizima." 
+      ],
+      "image": "images/day-18/man.png",
+      "caption": "Pi pi piiii, final del partido"
+    },
+    {
+      "paragraphs": [
+        "Lamentablemente conocemos que nuestros protas no han podido comunicarse por paloma mensajera últimamente, en parte porque no han encontrado ninguna paloma mensajera, pero eso cambiará mañana, día 19, que se podrán ver por fin las caras sin pensar en ninguna responsabilidad ni ningún inconveniente. En estos momentos merece la pena recordar a los soldados caídos que todavía se tendrán que comer los moquitos con la carrera, que Dios se apiade con Lucía Guarrona, Claudia Garbanzo, Mari Tere y compañía.",
+        "Nuestro gordito en cambio tuvo una situación peculiar, se reporta que fue con otros gorditos más gorditos aún a un sitio donde se reúne la gente a escuchar música basura y perder el conocimiento. Con la intención de irse a buena hora lo consiguió pero no de la manera más óptima, eso sí, se pudo comer una burgezita con los gitanos antes de salir. Secondary Mission Passed."
+      ],
+      "image": "images/day-18/gum.png",
+      "caption": "Absoluto Cine"
+    },
+    {
+      "paragraphs": [
+        "El jamón se empieza con la pezuña para arriba, y nuestra zanahoria comienza sus vacaciones con las patas pa abajo en la raja del sofá. Hay que ver todo lo que hemos pasado para llegar a este día. Lo próximo es atender a los viejitos que vayan a por ibus a la farmacia y decirle que se lo temn cada 8 horas. La mitad ni se acordarán porque la belleza de nuestra zanahoria deslumbra, jeje.",
+        "Feliz día 18, el día más bonito del mes sin duda, ya se cumplen 216 semanas y unas 36.288 horas desde que nuestros protas comenzaron su junte ole. Ya son unas 36.288 horas más de lo que duró Luis Frutos con la novia de su mejor amigo. Todavía no asimila nuestro gordito esta última frase, y mira que es pesado, y que nuestra zanahoria está hasta el tallo, pero esque es acojonante. Viva la Navidad"
+      ],
+      "image": "images/day-18/sin.png",
+      "caption": "Súmbale canijo"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-18.js",
+    "title": "Adivina el familiar de la foto",
+    "description": "Adivina quién está relacionado con la persona de la foto y resuelve. Si fallas ponte palitos, jiji",
+    "logos": [
+      { "id": 1, "question": "¿De quién es madre esta señora?", "image": "images/day-18/game/01.png", "revealImage": "images/day-18/game/01.png", "answer": "Lisandro", "acceptedAnswers": ["Lisi G", "Lisandro Guerrero", "Lisi"] },
+      { "id": 2, "question": "¿Quién es la hija de este señor(que conozcamos, si tiene más no cuenta)?", "image": "images/day-18/game/02.png", "revealImage": "images/day-18/game/02.png", "answer": "María Troncoso", "acceptedAnswers": ["María", "Tronco", "María Tronco"] },
+      { "id": 3, "question": "Adivina el hijo de esta señora", "image": "images/day-18/game/03.png", "revealImage": "images/day-18/game/03.png", "answer": "Selu", "acceptedAnswers": ["José Luis", "Zelu", "Selu Sanz", "José Luis Sanz"] },
+      { "id": 4, "question": "¿Quién es el hijo mayor de este señor?", "image": "images/day-18/game/04.png", "revealImage": "images/day-18/game/04.png", "answer": "León Sobrio", "acceptedAnswers": ["León", "Lion"] },
+      { "id": 5, "question": "¿De quién es hermana esta señora?", "image": "images/day-18/game/05.png", "revealImage": "images/day-18/game/05.png", "answer": "Daniel Olaso", "acceptedAnswers": ["olaso", "dani", "dani olaso", "poiola", "polola"] },
+      { "id": 6, "question": "¿De quién es hermano este señor?", "image": "images/day-18/game/06.png", "revealImage": "images/day-18/game/06.png", "answer": "María Moreno", "acceptedAnswers": ["mery", "meris moren", "maría", "meri"] },
+      { "id": 7, "question": "¿Quién es el hermano de este bandido?", "image": "images/day-18/game/07.png", "revealImage": "images/day-18/game/07.png", "answer": "Diego Jiménez", "acceptedAnswers": ["diego", "diyei", "tienda nendo y tendo", "tendo y nendo", "nendo y tendo"] },
+      { "id": 8, "question": "¿Quién es su hijo?", "image": "images/day-18/game/08.png", "revealImage": "images/day-18/game/08.png", "answer": "Mori", "acceptedAnswers": ["Pablo Morillo", "Mory", "Morillo"] },
+      { "id": 9, "question": "¿Quién es el hijo de esta señora?", "image": "images/day-18/game/09.png", "revealImage": "images/day-18/game/09.png", "answer": "Nanel", "acceptedAnswers": ["Nane", "Nanel Albendea"] },
+      { "id": 10, "question": "Adivina la hermana de esta señora", "image": "images/day-18/game/10.png", "revealImage": "images/day-18/game/10.png", "answer": "Maite", "acceptedAnswers": ["Maitetxu", "san juan", "hospital san juan"] }
+    ]
+  }
+}

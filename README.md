@@ -1,6 +1,6 @@
 # Adviento 2026
 
-Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. Los primeros diecisiete días incluyen un cuento y un juego distinto.
+Un calendario de Adviento web para compartir un detalle navideño con tu pareja. La experiencia comienza en una portada con una ventana invernal y un muérdago; al abrirla se muestra el calendario de 24 casillas, con desbloqueo progresivo y diseño adaptable a móvil y escritorio. Los primeros dieciocho días incluyen un cuento y un juego distinto.
 
 ## Contenido
 
@@ -16,7 +16,7 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 - Casillas en disposición de mosaico, con orden y tamaños variados.
 - Desbloqueo diario automático y modo de prueba para preparar contenido.
 - Progreso y casillas abiertas guardados en el navegador.
-- Cuentos ilustrados y juegos interactivos para los primeros diecisiete días.
+- Cuentos ilustrados y juegos interactivos para los primeros dieciocho días.
 - Diseño adaptable a pantallas pequeñas y grandes.
 - No necesita backend, dependencias ni proceso de compilación.
 
@@ -43,7 +43,8 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │       ├── day-14.json  # Cuento y datos de Completa la cadena
 │   │       ├── day-15.json  # Cuento y datos de La montaña
 │   │       ├── day-16.json  # Cuento y datos de Aguanta o Cambia
-│   │       └── day-17.json  # Cuento y datos de El precio justo
+│   │       ├── day-17.json  # Cuento y datos de El precio justo
+│   │       └── day-18.json  # Cuento y datos de Adivina el familiar
 │   ├── games/
 │   │   ├── day-01.js        # Mecánica de los cinco vídeos
 │   │   ├── day-02.js        # Juego de cuadrícula de sílabas
@@ -61,7 +62,8 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │   ├── day-14.js        # Juego Completa la cadena
 │   │   ├── day-15.js        # Juego La montaña
 │   │   ├── day-16.js        # Juego Aguanta o Cambia
-│   │   └── day-17.js        # Juego El precio justo
+│   │   ├── day-17.js        # Juego El precio justo
+│   │   └── day-18.js        # Juego Adivina el familiar
 │   ├── images/
 │   │   ├── day-02/          # Ilustraciones del cuento del día 2
 │   │   ├── day-04/          # Ilustraciones del cuento del día 4
@@ -79,8 +81,10 @@ Un calendario de Adviento web para compartir un detalle navideño con tu pareja.
 │   │   ├── day-14/          # Ilustraciones del cuento del día 14
 │   │   ├── day-15/          # Ilustraciones del cuento del día 15
 │   │   ├── day-16/          # Ilustraciones del cuento del día 16
-│   │   └── day-17/
-│   │       └── game/        # Las siete imágenes de El precio justo
+│   │   ├── day-17/
+│   │   │   └── game/        # Las siete imágenes de El precio justo
+│   │   └── day-18/
+│   │       └── game/        # Las diez imágenes de Adivina el familiar
 │   ├── audio/
 │   │   └── day-03/          # Canciones del juego del día 3
 │   ├── videos/
@@ -118,6 +122,7 @@ Cada día se añade solo cuando esté preparado; no hay que crear de antemano ar
 - **Juego del día 15, La montaña:** en `public/content/days/day-15.json`, edita las dos montañas y sus listas `questions`. Cada peldaño contiene una `question` y un array `answers` con todas las respuestas que se aceptan. Puedes añadir o quitar peldaños y respuestas; el orden del array va desde la base hasta la cima, alternando izquierda y derecha. Cada pregunta tiene 45 segundos, editables en `timeLimitSeconds`; el contador se reinicia al pasar a la siguiente pregunta. Las respuestas correctas no se pueden repetir dentro de la misma montaña; la comparación ignora mayúsculas, tildes y espacios repetidos. Una respuesta incorrecta no resta vidas, pero el tiempo sigue corriendo. El botón **Palito** suma uno durante la partida y en el resultado final. La lógica está en `public/games/day-15.js`.
 - **Juego del día 16, Aguanta o Cambia:** en `public/content/days/day-16.json`, personaliza las tres tandas de `game.sets`: cada una tiene una `theme` y exactamente diez `boxes`, cada caja con `value` y `clue`. Al principio no se muestran pistas ni valores. En la primera ronda se eligen dos cajas; en las siguientes, una nueva caja para compararla con la que se aguanta. Al elegir, la descartada revela su valor. En la ronda final se revela primero la descartada, después la caja aguantada y al final el contenido y la pista de las diez cajas. La lógica está en `public/games/day-16.js`.
 - **Juego del día 17, El precio justo:** en `public/content/days/day-17.json`, configura los siete objetos de `game.items` con `name`, `image`, `price`, `min`, `max` y sus propios `scoringRanges`. Guarda las imágenes en `public/images/day-17/game/` y actualiza la ruta `image` de cada objeto. Cada objeto tiene su propio mínimo y máximo para la barra; `scoringRanges` define intervalos inclusivos `[mínimo, máximo]` de precios para los niveles de 5, 3 y 1 punto, anidados como en Wavelength. Fuera del intervalo de 1 punto se obtienen 0. Se muestra un objeto cada vez y al final aparece la puntuación y el detalle de las siete estimaciones. El botón **Palito** suma durante el juego y en el resultado final. La lógica está en `public/games/day-17.js`.
+- **Juego del día 18, Adivina el familiar:** configura en `public/content/days/day-18.json` cada una de las diez entradas de `game.logos`: `question` es la pregunta específica de esa foto, `image` y `revealImage` son las rutas de la imagen, y `answer` junto con `acceptedAnswers` determinan las respuestas válidas. Las fotos están en `public/images/day-18/game/`. Se acepta cualquier respuesta configurada, sin distinguir mayúsculas, tildes ni espacios repetidos. Tras cada intento se revela la respuesta y se pasa a la siguiente foto. El botón **Palito** suma palitos durante el juego y también en el resultado final. La lógica está en `public/games/day-18.js`.
 - **Diseño compartido del libro o del calendario:** edita `public/styles.css`; el HTML común está en `public/index.html`.
 
 Cada día se carga automáticamente desde `public/content/days/day-XX.json`; no hace falta añadirlo a `index.html` ni a la lista de días de `public/script.js`. Copia el formato de un JSON existente para el cuento y configura en él el juego y su módulo (`public/games/day-XX.js`). El día 2 ya usa la cuadrícula de sílabas como ejemplo. Los días sin archivo de contenido muestran el aviso de “próximamente” y no suman progreso al abrirlos.
