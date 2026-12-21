@@ -1,0 +1,44 @@
+{
+  "title": "Castañas con tarjeta",
+  "pages": [
+    {
+      "paragraphs": [
+        "Domingo de ilusión y alegría, día del señor y día de poner el super-arbolito de nuestra zanahoria, olee. El único contratiempo es que nuestro compatriota 'Benito el Bendito' ha intentado boicotear el super-arbolito de nuestra mami-zanahoria, tirando por doquier todas las bolas de cristal. Encima son bolas nuevas compradas por nuestra prota principal, jopetaz Beni.",
+        "Hoy, además, nuestro otro protagonista tiene una comida con sus amigos siesos que seguro que no le contarán ningún chisme que luego transmitir a su zanahoria. Lo peor, que se hartarán a comer para que luego nuestro gordito se quede con hambre pero no pida por no ser más gordito. Believe me, I've been here before, unfortunately." 
+      ],
+      "image": "images/day-20/ben.png",
+      "caption": "Beni stop"
+    },
+    {
+      "paragraphs": [
+        "Notisias de úrtima hora garantizan que nuestra zanahoria consiguió establecer contacto con el Tito Balti pese a este estar en la lista negra de inmigración española. En concreto, tramitaron la compraventa de 3 álbumes originales llenos de recuerdos de viajes. Sin embargo, todavía no se ha podido aceptar su solicitud por culpa de que su lil sis no ha terminado su trabajo, fok.",
+        "Mientras tanto, nuestro gordito, evitando compromisos extramatrimoniales se va a cenar con sus amigos a un asturriano, como las campurrianas. Esperemos por lo menos ver a Fernando Alonso y Melendi en el restaurante, cualquier cosa que no incluya eso, no será asturiana. Eso sí, hay que pedir el mojo picón, jiji."
+      ],
+      "image": "images/day-20/fer.png",
+      "caption": "Balti MVP"
+    },
+    {
+      "paragraphs": [
+        "Que poco queda para terminar este viaje que emprendimos hace unos, estimando de manera estimada, 20 días, más o menos. En 20 días hemos visto como Luis se quedaba sin novia, como nuestra zanahoria derrotaba a la ruja mala tras recorrer medio universo y hemos conseguido ver las luces de Zelu Alcalde mientras inhalábamos ingentes cantidades de humo de castañas.",
+        "Lo mejor es lo que viene por delante, que una serie no es buena si su final no merece la pena. Y las finales están para ganarlas, no para jugarlas. Ni que decir tiene la importancia de unos auriculares con cancelación de ruido para hoy a las 14:00 de la tarde, que se viene conjunto de gritíos del vecino, el especial de la casa. jeje."
+      ],
+      "image": "images/day-20/lor.png",
+      "caption": "Noise-cancelling plis"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-20.js",
+    "title": "Adivina quién se esconde",
+    "description": "Descubre la imagen poco a poco y adivina quién se esconde. La persona a adivinar nunca somos tú ni yo, siempre el extra.",
+    "items": [
+      { "image": "images/day-20/game/01.png", "answer": "José Antonio Cordero", "acceptedAnswers": ["Cordero", "José Antonio"] },
+      { "image": "images/day-20/game/02.png", "answer": "Eladio", "acceptedAnswers": ["ela"] },
+      { "image": "images/day-20/game/03.png", "answer": "Claudia", "acceptedAnswers": ["Clau", "Claudia Zafra", "La de los garbanzos"] },
+      { "image": "images/day-20/game/04.png", "answer": "María Soriano", "acceptedAnswers": ["Meris Sorian"] },
+      { "image": "images/day-20/game/05.png", "answer": "Tritonwoman", "acceptedAnswers": ["María", "Tita María"] },
+      { "image": "images/day-20/game/06.png", "answer": "Abu Rajoy", "acceptedAnswers": ["Rajoy", "Mariano Rajoy", "Mariano"] },
+      { "image": "images/day-20/game/07.png", "answer": "Carlos", "acceptedAnswers": ["Carlo", "Carlos Pascual"] }
+    ]
+  }
+}
