@@ -1,0 +1,44 @@
+{
+  "title": "Christmas presents presents new Christmas present",
+  "pages": [
+    {
+      "paragraphs": [
+        "Como bien aventuraba nuestro narrador el día anterior, la cena de Navidad de los 6 tíos del Casoplón resultó en 5 tíos comiendo más que nuestro gordito, para después pagar por igual la cuenta y encima que no contaran ningún chisme nuevo ni interesante. Nuestro gordito ha pedido perdón públicamente por no traer noticias nuevas.",
+        "Sin embargo no todo está perdido, pues nuestra zanahoria ha conseguido contactar con sus guerlis y concretar comidas de navidad. UUUUU que iluzión, jiji. Todo esto mediante videoconferencias tempraneras(audios a las 8 de la mañana). La más afortunadad de este acontecimiento es Celia, que llevaba 1 mes y medio esperando respuesta jaja." 
+      ],
+      "image": "images/day-21/lui.png",
+      "caption": "Sending audio"
+    },
+    {
+      "paragraphs": [
+        "Hoy toca excursión excursionera a un lago un poco grande para visitar a vendedores ambulantes y hablar con el Tito Balti para formalizar regalitos. Seguramente resulte en un total de 4 tiendas visitadas, sin encontrar nada en concreto y volviendo tal y como fuimos. Seguramente me equivoque pero no será en esto, esto seguro que será así, jaja.",
+        "Sueño contiiigo, qué me has daaaado, sin tu cariño no me habría enamoraaaado!!! Ole ahí el cariño tierno de nuestra zanahoria, que ayer despertó del trance inducido para hablar con nuestro gordito y que no durmiera solo en la oscuridad. Incluso resultando en que le cortaran la línea a nuestro gordito y no pueda llamar más en el día de hoy, pero no hay mal que por bien no venga, ole."
+      ],
+      "image": "images/day-21/rou.png",
+      "caption": "Geschenke kaufen"
+    },
+    {
+      "paragraphs": [
+        "Lunes, vuelta al trabajo(en vd no, jiji), final de 'La que se avecina'(eso sí oooooo) y envío del pedido de los álbumes encargados al tito Balti que comenta que podrán llegar sobre la noche del 5 al 6 de Enero, que concreto. Balti sabe lo que hace.",
+        "Ya se acabó el fin de semana, que normalmente sería una afirmación triste, pero esta semana es distinto porque entramos de lleno en el comienzo de las fiestas, del Janucá y de la Navidad, de los pucheros y de los chocolate. Choco choco la la choco choco te te, choco la, choco te, mi mami se toma un té. ole"
+      ],
+      "image": "images/day-21/gar.png",
+      "caption": "Té verde"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-21.js",
+    "title": "Punto en Lápiz",
+    "description": "Completa las nueve categorías antes de que se agote el tiempo.",
+    "timeLimitSeconds": 60,
+    "categories": ["Nombre", "Apellido", "País/Ciudad", "Animal", "Marca", "Deporte", "Restaurante", "Profesor", "Serie/Película"],
+    "rounds": [
+      { "letter": "C", "answers": ["Carlos", "Camino", "Cantabria", "Camello", "", "", "Choza", "Cordero", "Caillou"] },
+      { "letter": "L", "answers": ["Lisandro", "Lag", "", "Libélula", "Lacoste", "", "Lolo", "", "La Promesa"] },
+      { "letter": "H", "answers": ["Héctor", "Hernández", "Hungría", "Oso", "", "Halterofilia", "He Sushi", "Hugo", ""] },
+      { "letter": "O", "answers": ["Óscar", "", "Ourense", "Ornitorrinco", "", "Orientación", "Ocean", "", ""] },
+      { "letter": "A", "answers": ["Ana", "Adame", "Alemania", "", "Adidas", "Ajedrez", "Akira", "Antonio Pinto", "Avatar"] }
+    ]
+  }
+}
