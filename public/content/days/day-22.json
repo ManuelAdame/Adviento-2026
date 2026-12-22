@@ -1,0 +1,79 @@
+{
+  "title": "Two more to go",
+  "pages": [
+    {
+      "paragraphs": [
+        "Un nuevo día amanece sobre los ronquidos de nuestra zanahoria junto con su colega 'Beni'. No hay nada malo, simplemente están intentando imitar el sonido del claxon de un crucero. Hay que ser felices, y no hay nada mejor que demostrar tu capacidad de quedarte dormida ante todo, ole tu.",
+        "Tanto hablamos de comprar la lotería, que ha llegado el día del sorteo y aquí estamos, sin haber ido a Dos Hermanas a comprar nuestro décimo. Obvio que hoy las noticias principales serán 4 familias con el cava brindando y un par de niños que seguro se ponen nerviosos teniendo que decir un numerito, costumbres españolas."
+      ],
+      "image": "images/day-22/bel.png",
+      "caption": "4 millones de leeeeeeeuroooosss"
+    },
+    {
+      "paragraphs": [
+        "A mi me gusta el flowwwwww, de la cucarachaaaaa. A mi la verdad que si me gusta, pero el cucaracha de 'La que se avecina' me da una pereza que no puedo con ella; supongo que era necesaria la diversidad para un futuro mejor. Como recomendación a los creadores, le haría que se callara una mijita no, que no vea compi como larga mi colega, oju.",
+        "Se comenta que el vecino de nuestra zanahoria está enseñándole al canario nuevos villancicos para que empiece a gritar en Nochebuena, en concreto ha mirado videos de una ardilla que echa de menos su hogar. Probablemente veamos al loro en Got Talent más pronto que tarde; que vaya donde quiera pero se aleje de nuestra zanahoria, eh, que por mi zanahoria ma to. MA-TO."
+      ],
+      "image": "images/day-22/are.png",
+      "caption": "Geschenke kaufen"
+    },
+    {
+      "paragraphs": [
+        "Día de noticias tristes en cuanto a emociones sentimentales de personas colindantes, pero solo como dato, nuestro gordito ha hecho una labor de exploración de alto nivel y todavía se ve que conservan las historias juntos. Esperemos que la noticia sea un bulo del PSOE pero, lamentándolo mucho, no tiene pinta.",
+        "Dudo que hoy nuestra zanahoria se haya adelantado al cuento y haya adivinado de que trataba, pero en cualquier caso seguro que hoy no ha mencionado la palabra. 'Colibrí'. Ya me jodería vaya, en vd no me jodería, pero imposible que hoy la diga, ahora, como la digaaa. Te queiro mucho guapa, ya estoy divagando; el espíritu navideño."
+      ],
+      "image": "images/day-22/cas.png",
+      "caption": "Animal que salta"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-22.js",
+    "title": "This or That",
+    "description": "En cada temática tienes 20 € y yo otros 20 €. Irán saliendo cosas una a una: decide cuánto pujas para quedártela o para que me la lleve yo. Si igualas o superas mi puja, ganas tú.",
+    "budgetPerTheme": 20,
+    "playerLabel": "Rousi",
+    "opponentLabel": "Lolo",
+    "themes": [
+      {
+        "title": "Crea tu propio Uramaki",
+        "items": [
+          { "name": "Aguacate", "bid": 2 },
+          { "name": "Salsa Teriyaki", "bid": 1 },
+          { "name": "Salmón", "bid": 7 },
+          { "name": "Queso crema", "bid": 3 },
+          { "name": "Mango", "bid": 1 },
+          { "name": "Arroz negro", "bid": 4 },
+          { "name": "Cebolla Crispy", "bid": 2 },
+          { "name": "Pepino", "bid": 1 }
+        ]
+      },
+      {
+        "title": "Crea tu propio equipo de baloncesto",
+        "items": [
+          { "name": "Blanca Molina", "bid": 1 },
+          { "name": "Joserra", "bid": 1 },
+          { "name": "Adrián Ionut", "bid": 3 },
+          { "name": "Lola Zurita", "bid": 1 },
+          { "name": "Vitin", "bid": 5 },
+          { "name": "Lolo", "bid": 3 },
+          { "name": "Carlos Pascual", "bid": 2 },
+          { "name": "Rousi", "bid": 10 }
+        ]
+      },
+      {
+        "title": "Prepara tu día ideal",
+        "items": [
+          { "name": "Vacaciones", "bid": 3 },
+          { "name": "Vientecito Ligero", "bid": 3 },
+          { "name": "Domingo", "bid": 1 },
+          { "name": "Comida chuli", "bid": 4 },
+          { "name": "Cita con el médico", "bid": 2 },
+          { "name": "Ir al centro", "bid": 2 },
+          { "name": "Caída del móvil", "bid": 1 },
+          { "name": "Dormimos juntos", "bid": 4 }
+        ]
+      }
+    ]
+  }
+}
