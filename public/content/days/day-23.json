@@ -1,0 +1,65 @@
+{
+  "title": "23 como Maik",
+  "pages": [
+    {
+      "paragraphs": [
+        "New day, new me. Pero hoy no soy nuevo, lo que es nuevo es que por fin se han pedido los álbumes a la fábrica neerlandesa y encima el Tito Balti ha conseguido las zapatillas para mami-rousi, ole ahí que maravilla. No obstante, el momento de pánico total existió antes que nada, ya que a nuestros protas se les olvidó ir a mirar al women's secret, maigot.",
+        "Pero miraaa como beeeeben los peces en el río, pero mira como beben por ver a Rousi con frío. Desde luego que ayer poco frío podía pasar envuelta en su abrigo ultrachuli, el problema era abrir la puerta medio milímetro y que entrara toda la ola de congestiones nasales y bacterias procariotas malas para la salud respiratoria, que zuzto."
+      ],
+      "image": "images/day-23/mar.png",
+      "caption": "Brand new day"
+    },
+    {
+      "paragraphs": [
+        "Día de gueeeerliiiiis. Ole. Bueno, día de guerlis y de 'Pedro el Cabrero' que se inmiscuyó en los asuntos de nuestra zanahoria y el resto de hortalizas. Lo bueno, que habrá chismes por doquier para contentar a nuestra prota; lo malo, que nuestro gordito no tendrá muchos chismes porque tendrá que hacer de niñero de las categorías inferiores del club, y encima gratis puñeta.",
+        "Unos comentadores comentan en los comentarios que el sushi para nuestra zanahoria es como el dinero para el tio Gilito, necesario para vivir. Pues bien, ayer hicieron una visita a su chino de los 4 pelos para que le sellaran el pedido y así participar en el sorteo de unas gyozas vegetales, guau. Nuevas noticias enseñan que el algoritmo de Tiktok de nuestro gordito excede el límite de perros por alguna razón."
+      ],
+      "image": "images/day-23/hei.png",
+      "caption": "Soul sister"
+    },
+    {
+      "paragraphs": [
+        "Belén, campanas de belén, que los ángeles mamporrean que nuevas nos traéééééis(chismes). Hoy se rumorea que habrá nueva ronda de chismes múltiples entre las hortalizas de la huerta europea. Mientras eso ocurre, nuestra protagonista seguirá pidiendo a nuestro gordito que le cuente más chismes de sus comidas del otro día, y él, agobiado, entrará en pánico directo porque no tiene nada más que decir, que torpe.",
+        "Queda solo 1 día para que un gordo con barba venga en su trineo repartiendo ilusión a todos los jóvenes de USA; queda solo 1 día para los pucheros y los chocolate. Aunque lo mejor es que queda 1 día para entrar oficialmente en la Natividad, para hacer realidad nuestros sueños e ilusiones gracias a este camino que hemos recorrido juntos, que iluzión."
+      ],
+      "image": "images/day-23/san.png",
+      "caption": "Quedada épica"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-23.js",
+    "title": "Conecta las respuestas",
+    "description": "Lee la pregunta y pulsa la casilla correcta en el tablero 5×5. Tienes 3 vidas para completar las 25 respuestas.",
+    "maxLives": 3,
+    "shuffleBoard": true,
+    "shuffleQuestions": false,
+    "cells": [
+      { "question": "Para comenza marca a 'Carlos Pascual'", "answer": "Carlos Pascual" },
+      { "question": "Que tiene cuántos años","answer": "23" },
+      { "question": "Que era el número de qué deportista", "answer": "Michael Jordan" },
+      { "question": "Que tenía cuántos pelos en la cabeza", "answer": "0" },
+      { "question": "Que es el número de veces que vamos a comer este año en la caseta de quien", "answer": "Blanca Molina" },
+      { "question": "Que llevaba qué número en el baloncesto", "answer": "19" },
+      { "question": "Que es el día del cumpleaños de quién", "answer": "Claudia Lag" },
+      { "question": "Que invitó a cuantos amigos a jugar al Mario Kart", "answer": "2" },
+      { "question": "Que es el número de masters de quien", "answer": "Merin" },
+      { "question": "Que tiene cuantos hermanos", "answer": "1" },
+      { "question": "Que dicho hermano tiene cuántos años", "answer": "22" },
+      { "question": "Que es la misma edad de quien", "answer": "Luis Ramos" },
+      { "question": "Que estudia en qué Universidad", "answer": "Poyola" },
+      { "question": "Que hace cuantos años que tiene el grado de farmacia(a día de hoy)", "answer": "4" },
+      { "question": "Que era el dorsal de qué famoso deportista", "answer": "Sergio Ramos" },
+      { "question": "Que nació en qué municipio", "answer": "Camas" },
+      { "question": "Y cuantas de esas tiene Rousi en su casa", "answer": "3" },
+      { "question": "Que es el número de estados del área en el que vive quien", "answer": "Ferb" },
+      { "question": "Que tiene una amiga que se llama", "answer": "Isabela" },
+      { "question": "Y donde la deja Rousi después de clase", "answer": "Su casa"},
+      { "question": "Que está en qué municipio", "answer": "Tomares" },
+      { "question": "Que era donde estábamos cuando vimos a qué cantante", "answer": "Paco Candela" },
+      { "question": "Que estaba recogiendo qué comida", "answer": "Poke" },
+      { "question": "Que nos gusta comprar donde", "answer": "Sevilla Capital" },
+      { "question": "Que la última vez que fuimos qué vimos", "answer": "Luces de Navidad" }
+    ]
+  }
+}
