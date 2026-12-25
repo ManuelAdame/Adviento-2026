@@ -6046,3 +6046,141 @@ button.word-chain-word:disabled {
     padding: 8px;
   }
 }
+
+body.calendar-completed {
+  --paper: #f7ebd0;
+  --paper-light: #fff7e2;
+  --ink: #473415;
+  --green: #9e7526;
+  --green-dark: #6b4c14;
+  --gold: #d4a63a;
+  --line: rgba(189, 142, 48, 0.34);
+  background:
+    radial-gradient(ellipse at 50% 18%, rgba(255, 245, 204, 0.95), transparent 58%),
+    radial-gradient(circle at 14% 72%, rgba(226, 182, 82, 0.24), transparent 42%),
+    radial-gradient(circle at 86% 68%, rgba(226, 182, 82, 0.24), transparent 42%),
+    linear-gradient(180deg, #fbf0d4 0%, #f3dfb3 100%);
+  transition: background 600ms ease, color 400ms ease;
+}
+
+body.calendar-completed .snow {
+  opacity: 0.72;
+  background-image:
+    radial-gradient(circle, #fff8dc 1.5px, transparent 2.2px),
+    radial-gradient(circle, #e8bf59 1.4px, transparent 2.2px);
+}
+
+body.calendar-completed .calendar-wrap {
+  border-color: rgba(196, 149, 52, 0.55);
+  background: linear-gradient(180deg, rgba(255, 249, 232, 0.92), rgba(250, 236, 202, 0.88));
+  box-shadow:
+    0 20px 55px rgba(168, 122, 32, 0.22),
+    0 0 0 1px rgba(255, 238, 184, 0.8) inset;
+}
+
+body.calendar-completed .calendar-wrap::before,
+body.calendar-completed .calendar-wrap::after {
+  background: repeating-linear-gradient(
+    to bottom,
+    #cfa03a 0,
+    #cfa03a 9px,
+    #fff7e2 9px,
+    #fff7e2 18px
+  );
+}
+
+body.calendar-completed .progress-track {
+  border-color: rgba(196, 149, 52, 0.7);
+  background: linear-gradient(180deg, #f5e5bd, #ebd296);
+  box-shadow: 0 0 18px rgba(212, 166, 58, 0.45);
+}
+
+body.calendar-completed .progress-fill {
+  background: linear-gradient(90deg, #e7c261, #c69228 50%, #f2d479);
+  box-shadow: 0 0 14px rgba(212, 166, 58, 0.75);
+}
+
+body.calendar-completed .progress-star {
+  color: #9e6f14;
+  font-size: 16px;
+  text-shadow: 0 0 12px rgba(242, 204, 96, 0.95);
+}
+
+body.calendar-completed .day {
+  border-color: rgba(196, 149, 52, 0.48);
+  color: #6b4c14;
+  background: linear-gradient(145deg, #fffaf0, #f6e4bc);
+  box-shadow: 0 3px 0 rgba(168, 122, 32, 0.22);
+}
+
+body.calendar-completed .day:nth-child(5n + 2),
+body.calendar-completed .day:nth-child(7n + 4) {
+  color: #9e473c;
+  background: linear-gradient(145deg, #fff5e6, #f5dec0);
+}
+
+body.calendar-completed .day--opened::after {
+  color: #b8841f;
+  content: "✦";
+}
+
+/* Ventana navideña centrada al completar los 24 días */
+.completion-dialog {
+  position: fixed;
+  width: min(calc(100% - 28px), 540px);
+  padding: 34px 24px 28px;
+  border: 1px solid rgba(196, 149, 52, 0.65);
+  border-radius: 6px;
+  color: #5b4010;
+  background:
+    radial-gradient(ellipse at 50% 0%, rgba(255, 250, 232, 0.98), rgba(248, 233, 194, 0.95));
+  box-shadow:
+    0 24px 80px rgba(84, 58, 12, 0.38),
+    0 0 0 2px rgba(255, 240, 194, 0.7) inset;
+  text-align: center;
+  overflow: visible;
+}
+
+.completion-dialog::backdrop {
+  background: rgba(54, 38, 10, 0.62);
+  backdrop-filter: blur(4px);
+}
+
+.completion-sparkles {
+  margin: 0 0 14px;
+  color: #c69228;
+  font-size: 16px;
+  letter-spacing: 0.45em;
+  text-shadow: 0 0 10px rgba(232, 190, 88, 0.7);
+}
+
+.window-entry--celebration {
+  cursor: default;
+}
+
+.window-frame--gold {
+  border-color: rgba(168, 122, 32, 0.85);
+  background:
+    linear-gradient(135deg, rgba(255, 248, 214, 0.45), transparent 28%),
+    linear-gradient(90deg, #8a6420, #c99d3b 22%, #9a7024 50%, #d4ab48 78%, #8a6420);
+  box-shadow:
+    0 6px 0 #705017,
+    0 14px 32px rgba(130, 92, 18, 0.35),
+    inset 0 0 0 3px rgba(255, 241, 194, 0.6),
+    inset 0 0 0 6px rgba(112, 80, 23, 0.35);
+}
+
+.window-message--celebration {
+  width: min(82%, 340px);
+  min-height: 150px;
+  padding: 18px 20px 15px;
+  border-color: rgba(212, 166, 58, 0.75);
+  background: rgba(255, 250, 236, 0.94);
+  box-shadow: 0 10px 30px rgba(112, 80, 23, 0.2);
+}
+
+.window-message-title--celebration {
+  font-size: clamp(18px, 3vw, 23px);
+  line-height: 1.32;
+  letter-spacing: -0.01em;
+}
