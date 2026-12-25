@@ -26,6 +26,10 @@ const gameDescription = document.querySelector("#game-description");
 const gameStartButton = document.querySelector("#game-start-button");
 const gameComingSoon = document.querySelector("#game-coming-soon");
 const dayGamePanel = document.querySelector("#day-game-panel");
+const completionDialog = document.querySelector("#completion-dialog");
+const completionCloseButton = completionDialog?.querySelector(".completion-close");
+let pendingCompletionCelebration = false;
+let completionCelebrationShown = false;
 
 const STORAGE_KEY = "diciembre-contigo-opened-days";
 const testMode = false;
@@ -85,6 +89,15 @@ function getUnlockedDay() {
   return Math.min(24, today.getDate());
 }
 
+function openCompletionCelebration() {
+  if (!completionDialog || completionDialog.open) {
+    return;
+  }
+  completionCelebrationShown = true;
+  pendingCompletionCelebration = false;
+  completionDialog.showModal();
+}
+
 function updateProgress() {
   const completedDays = openedDays.size;
   const progressPercent = (completedDays / 24) * 100;
@@ -92,6 +105,17 @@ function updateProgress() {
   progressTrack.style.setProperty("--progress", `${progressPercent}%`);
   progressCount.textContent = `${completedDays} de 24 días abiertos`;
   progressTrack.setAttribute("aria-valuenow", String(completedDays));
+
+  const isCompleted = completedDays >= 24;
+  document.body.classList.toggle("calendar-completed", isCompleted);
+
+  if (isCompleted && !completionCelebrationShown) {
+    if (storyDialog.open) {
+      pendingCompletionCelebration = true;
+    } else if (!calendarScreen.hidden) {
+      openCompletionCelebration();
+    }
+  }
 }
 
 function markDayAsOpened(day, button) {
@@ -417,4 +441,19 @@ storyNextButton.addEventListener("click", () => {
     currentStoryPage += 1;
     renderStoryPage();
   }
+if (completionCloseButton) {
+  completionCloseButton.addEventListener("click", () => completionDialog.close());
+}
+
+storyDialog.addEventListener("close", () => {
+  if (pendingCompletionCelebration) {
+    openCompletionCelebration();
+  }
+});
+
+openCalendarButton.addEventListener("click", () => {
+  if (openedDays.size >= 24 && !completionCelebrationShown) {
+    openCompletionCelebration();
+  }
+});
 });

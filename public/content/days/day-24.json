@@ -1,0 +1,97 @@
+{
+  "title": "Feliz Navidad Amigos",
+  "pages": [
+    {
+      "paragraphs": [
+        "Tanto que se hizo esperar y ya lo tenemos aquí, llegó la época del fresquito y de la felicidad conjunta compartida. Que ilusión unas vacaciones de dormir juntos, de comer ensaladilla y de arrasar con los jamones que se pongan por delante. Ya comienzan las cenas semi-repetitivas de cada año pero lo mejor todavía por llegar.",
+        "Hoy por fin se le destapa la cara al niño, que comentan que su madre llevaba ya varias horas con las contracciones y no ha sido necesaria la cesárea. No obstante, al padre le pilló en mitad de un trabajo en el campo de su vecino y llegó un poco tarde al parto, por culpa del tráfico en carretera y de la poca velocidad de los mulos y las vacas."
+      ],
+      "image": "images/day-24/por.png",
+      "caption": "Que grande está yaaa"
+    },
+    {
+      "paragraphs": [
+        "El pasado día de guerlis terminó convirtiéndose en una mañanita de guerlis, tarde de guerlis y 'Pirer' y noche de 'No se donde vamos' para terminar esperando 1 horita en un kebab de pueblo a que sirvieran un durum casi vegetariano. Lo más positivo del día, fue la de chismes que consiguió nuestra zanahoria, que ya va sobrada de chismes hasta que empiece el nuevo año, anda que no.",
+        "En estos momentos es bonito recordar a quienes no se lo merecen, como a la fokin bruja mala, que aunque nosotros estemos de vacaciones, seguimos esperando las notas del último examen. Que pasa aquí, que la gente se va de comidas de Navidad y se olvida que todavía dependemos de una calificación para saber si podemos ser felices o no, conchile. Fok u mai frends."
+      ],
+      "image": "images/day-24/gat.png",
+      "caption": "No bad vibes"
+    },
+    {
+      "paragraphs": [
+        "Que bonito ha sido este camino por los valles de la iluzión hasta llegar al nacimiento del niño chico, que no vea si es puntual mi colega. Ahora lo que queda es relajarse, chocolate, comer bien, dormir agusto y regalitis, jaja. Lo único que me falta es un rolón navideño nuevo, que no tengo nada en contra de los Old School pero un rolón actualizado sería top.",
+        "Rousi te quiero mucho mailof, soy Lolo que le he quitado el puesto al narrador, y quería decirte que eres increíble y me hace mucha ilusión lo feliz que te hacen todas estas cosillas navideñas, como si tuvieramos 13 años, jeje. Soy muy feliz viéndote ser feliz y te quiero mucho, tengo mucho más que añadir, pero no hay hueco aquí, así que, sin más dilación, que seamos muy felices, que nos lo merecemos. Merry Christmas Everyone!!"
+      ],
+      "image": "images/day-24/sss.png",
+      "caption": "Happy Holidays Mailof!"
+    }
+  ],
+  "game": {
+    "status": "ready",
+    "module": "games/day-24.js",
+    "title": "El gran cuestionario de Navidad",
+    "description": "10 preguntas una a una. Marca la opción que creas correcta y pulsa el botón de abajo para resolver antes de pasar a la siguiente.",
+    "questions": [
+      {
+        "image": "images/day-24/game/01.png",
+        "question": "En casa de quién pasamos el fin de año de 2022?",
+        "options": ["Perico", "Santi", "Papele", "Cada uno en la suya"],
+        "correctAnswer": "Santi"
+      },
+      {
+        "image": "images/day-24/game/02.png",
+        "question": "Donde fuimos a comer ese día?",
+        "options": ["Lolo", "He Sushi", "Choza", "Akira"],
+        "correctAnswer": "Akira"
+      },
+      {
+        "image": "images/day-24/game/03.png",
+        "question": "Donde nos hicimos esta foto?",
+        "options": ["Carrefour", "Corte Inglés", "MediaMarkt", "Adidas"],
+        "correctAnswer": "Carrefour"
+      },
+      {
+        "image": "images/day-24/game/04.png",
+        "question": "Qué falta en el plato?",
+        "options": ["Chorisitos", "Salchichotas", "Jamonsitos", "Ensaladilla"],
+        "correctAnswer": "Salchichotas"
+      },
+      {
+        "image": "images/day-24/game/05.png",
+        "question": "De qué año es esta foto?",
+        "options": ["2022", "2023", "2024", "2025"],
+        "correctAnswer": "2025"
+      },
+      {
+        "image": "images/day-24/game/06.png",
+        "question": "Donde fue esta foto?",
+        "options": ["Playa Lolo", "Cazorla", "Grazalema", "Casa Rousi"],
+        "correctAnswer": "Grazalema"
+      },
+      {
+        "image": "images/day-24/game/07.png",
+        "question": "De quién era el concierto?",
+        "options": ["Sinfónica", "Baile mini Rocío", "Rosario Flores", "Triana"],
+        "correctAnswer": "Triana"
+      },
+      {
+        "image": "images/day-24/game/08.png",
+        "question": "Cómo se llamaba este local de London?",
+        "options": ["La Giralda", "Sevilla Mía", "Casa Manolo", "El Lolo"],
+        "correctAnswer": "Casa Manolo"
+      },
+      {
+        "image": "images/day-24/game/09.png",
+        "question": "Qué hacíamos en esta foto?",
+        "options": ["Comer un corn dog", "Comprar el lego del autobús", "Comprar M&Ms en la tienda", "Foto feliz en la calle"],
+        "correctAnswer": "Comer un corn dog"
+      },
+      {
+        "image": "images/day-24/game/10.png",
+        "question": "Dónde fue esta foto?",
+        "options": ["London", "Lagoh", "Cazorla", "Rousis Beach"],
+        "correctAnswer": "Lagoh"
+      }
+    ]
+  }
+}
